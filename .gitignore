@@ -1,0 +1,11 @@
+.DS_Store
+.lake/
+*.olean
+*.ilean
+__pycache__/
+*.pyc
+v3/logs/
+v3/bench.log
+v3/depth.log
+
+v5/logs/

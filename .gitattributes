@@ -1,0 +1,4 @@
+* -text
+*.lean linguist-language=Lean
+v3/Articles/*.lean linguist-generated=true
+*.gz binary

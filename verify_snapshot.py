@@ -1,0 +1,116 @@
+"""Recount the public Massachusetts proof register. Uses only the Python standard library."""
+import csv
+import gzip
+import hashlib
+import json
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+BATCH = ROOT / "data"
+if not __debug__:
+    raise RuntimeError("Run Python without -O")
+
+def rows(path):
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        yield from csv.DictReader(f)
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+def unit(p):
+    parts = p.split("/")
+    if parts[1] == "const":
+        return p
+    chapter, = [i for i, part in enumerate(parts) if part.startswith("chapter-")]
+    return "/".join(parts[:chapter + 1])
+
+def main():
+    snapshot = ROOT / "sources.jsonl.gz"
+    assert digest(snapshot) == "c65a2227bc61c4ecb4f1ada7fedcbeee58e6b7d98127c5d23ec60f4726003498"
+    inventory = {}
+    with gzip.open(snapshot, "rt", encoding="utf-8") as f:
+        for i, path, cite, text, h in map(json.loads, f):
+            assert str(i) not in inventory
+            assert hashlib.sha256(text.encode()).hexdigest() == h
+            inventory[str(i)] = (path, cite, bool(text), h)
+    assert len(inventory) == 45338
+    present = {i for i, row in inventory.items() if row[2]}
+    groups = Counter(unit(inventory[i][0]) for i in present)
+    assert len(present) == 42986 and len(groups) == 2336
+    assert {r["chapter"]:int(r["records"]) for r in rows(BATCH/"coverage.csv")} == groups
+    print("Source records", len(inventory), "nonempty", len(present), "groups", len(groups))
+
+    articles = ROOT / "v3"
+    generated = list(rows(articles/"checked.csv"))
+    assert len(generated) == 364
+    assert {articles/r["module"] for r in generated} == set((articles/"Articles").glob("*.lean"))
+    for r in generated:
+        assert r["status"] == "pass" and digest(articles/r["module"]) == r["sha256"], r["module"]
+    assert [sum(int(r[k]) for r in generated) for k in ("articles","entries","candidate","duty_or_ban")] == [42986,500079,315479,182356]
+    indexed = set()
+    for r in rows(articles/"index.csv"):
+        i = r["id"]
+        assert inventory[i] == (r["source"], r["cite"], True, r["source_hash"])
+        indexed.add(i)
+    assert indexed == present
+    print("Generated Lean module hashes verified", len(generated))
+
+    expected = [(19,24,18,219,3479),(428,478,366,234,3698),(743,795,625,245,3965),
+                (1057,1111,940,259,4280),(1383,1448,1260,275,4603),(1395,1461,1274,276,4617)]
+    for n, target in enumerate(expected, 17):
+        data = list(rows(ROOT/"history"/f"batch{n}.csv"))
+        for r in data:
+            assert r["id"] in present and inventory[r["id"]][0] == r["path"]
+            assert (int(r["modules"]), int(r["named_proofs"])) == target[3:]
+        result = (len({unit(r["path"]) for r in data}), len({r["id"] for r in data}), len({r["theorem"] for r in data}))
+        assert result == target[:3], (n,result)
+        print("Batch", n, "groups, linked records, registered theorems", result)
+    assert {(r["id"],r["theorem"]) for r in data} == {(r["id"],r["theorem"]) for r in rows(BATCH/"evidence.csv")}
+    assert len({(r["id"],r["theorem"]) for r in data}) == 1655
+
+    by_group = {}
+    by_proof = {}
+    source_lines = {}
+    evidence = list(rows(BATCH / "evidence.csv"))
+    verified = ROOT / "v5/logs/all/theorems.txt"
+    compiled = set(verified.read_text().splitlines()) if verified.exists() else None
+    for r in evidence:
+        k = r["chapter"]
+        assert inventory[r["id"]][3] == r["sha"]
+        assert unit(inventory[r["id"]][0]) == k
+        assert r["claim"] and r["limit"]
+        f = ROOT/"v5"/r["file"]
+        if f not in source_lines:
+            source_lines[f] = digest(f), f.read_text(encoding="utf-8").splitlines()
+        sha, lines = source_lines[f]
+        assert r["module_sha"] == sha
+        line = lines[int(r["line"])-1].strip()
+        assert line.startswith(("theorem ", "lemma ")) and r["theorem"].split(".")[-1] in line
+        if compiled is not None:
+            assert r["theorem"] in compiled
+        by_group.setdefault(k,set()).add(r["theorem"])
+        by_proof.setdefault(r["theorem"],set()).add(k)
+    assert len(evidence) == 1657 and len(by_proof) == 1274 and len(by_group) == 1395
+    status = Counter()
+    for r in rows(BATCH/"coverage.csv"):
+        proofs = by_group.get(r["chapter"],set())
+        singles = sum(len(by_proof[p])==1 for p in proofs)
+        category = "single" if singles else ("shared" if proofs else "pending")
+        assert r["status"] == category and int(r["proofs"]) == len(proofs)
+        assert int(r["single"]) == singles
+        status[category] += 1
+    assert status == {"single":963,"shared":432,"pending":941}
+    all_modules = list((ROOT/"v5").glob("*/*.lean"))
+    assert len(all_modules) == 276
+    if compiled is not None:
+        assert len(compiled)==4617
+        module_rows=list(rows(verified.parent/"modules.csv"))
+        assert len(module_rows)==len(all_modules)
+        for r in module_rows:
+            assert digest(ROOT/"v5"/r["folder"]/r["module"]) == r["sha256"]
+        print("Verified all registered names against the local Lean build.")
+    print("Coverage", dict(status), "evidence rows", len(evidence))
+
+if __name__ == "__main__":
+    main()

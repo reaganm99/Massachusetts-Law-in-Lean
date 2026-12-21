@@ -1,0 +1,29 @@
+{
+  "sources": {
+    "review": 41832,
+    "actor": 41975,
+    "total": 42986,
+    "parsed": 42100,
+    "nonoperative": 19731,
+    "conditional": 30969,
+    "numeric": 11216,
+    "joint": 5979,
+    "draft": 9194,
+    "exception": 12362,
+    "withheld": 102,
+    "only_draft": 216
+  },
+  "rules": {
+    "review": 297426,
+    "actor": 306695,
+    "nonoperative": 178978,
+    "conditional": 117918,
+    "numeric": 22533,
+    "joint": 9060,
+    "draft": 18053,
+    "exception": 21790,
+    "withheld": 5622
+  },
+  "modules": 364,
+  "spanCount": 500079
+}
