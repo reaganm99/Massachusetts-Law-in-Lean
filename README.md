@@ -8,7 +8,7 @@ To our knowledge, this is the **first public Massachusetts-focused Lean project*
 
 ## What has been proved?
 
-**Snapshot of December 23, 2026 · Batch 31 · Lean 4.24.0**
+**Snapshot of December 23, 2026 · Batch 33 · Lean 4.24.0**
 
 | Source | Units with a proof | Coverage | Pending | Text records linked to proofs |
 |---|---:|---:|---:|---:|
@@ -21,7 +21,23 @@ A unit is a statutory chapter, a regulatory chapter, or one constitutional entry
 
 **6.91% of nonempty text records have a direct proof link.** Whole-provision semantic review is a separate milestone. No provision has yet passed that review. The inventory includes historical material, headings and notes. The project makes no claim that every current Massachusetts law has been collected or verified.
 
-**Additional regulations.** A separate collection contains 675 files or extracts, including alternative editions and supporting materials. We linked 94 agency files to 140 additional checked propositions. [Browse these results](PROGRESS.md#additional-regulations). The chapter percentages and text links above use the original snapshot. The build total includes both collections.
+**Additional regulations.** A separate collection contains 675 files or extracts, including alternative editions and supporting materials. We linked 378 agency files to 479 additional checked propositions. [Browse these results](PROGRESS.md#additional-regulations). The chapter percentages and text links above use the original snapshot. The build total includes both collections.
+
+## One payroll, two amounts
+
+In [830 CMR 63.38.2(3)(b)4, Example 2](https://www.mass.gov/regulations/830-CMR-63382-apportionment-of-income-of-airlines), the Massachusetts Department of Revenue gives two answers for the same share of $20 million in flight payroll. The prose assigns **$12,088,000** to Massachusetts. The calculation uses **$12,084,000**. The $4,000 difference concerns a worked example, not a tax bill.
+
+The [three Lean proofs](v5/taxB33/Apportion.lean#L14-L44) start with the aircraft values and departure counts in Example 1. The weighted share is exactly (90/240) × (1,000/2,000) + (150/240) × (800/1,200) = 29/48. Rounding to the nearest basis point gives 60.42%, which reproduces the calculation. The prose uses 60.44%. Without intermediate rounding the allocated amount lies between $12,083,333 and $12,083,334. We test a rounding convention without assuming it is required.
+
+## Which two numbers go into a readability score?
+
+[211 CMR 143.03, page 2](https://www.mass.gov/doc/211-cmr-14300-credit-insurance-disclosure-requirements/download#page=2) requires a Flesch score of at least 50 for the written credit insurance disclosures it covers. Paragraph (2)(d) asks for a sum of (a) and (b). But (a) determines which text to analyze. The two numerical terms appear in (b) and (c).
+
+The [Lean model](v5/carriers32/Filings.lean#L82-L94) keeps the missing input unresolved. It then tests the two numerical terms specified in [chapter 175, §2B](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter175/Section2B), which the regulation cites. For a complete text of 100 words in five sentences, 161 syllables yield 50.329 and 162 yield 49.483. One syllable changes the unrounded threshold result. This test leaves the wording, any official correction and the separate layout requirements open.
+
+## What happens at exactly $4,000?
+
+[211 CMR 133.07, page 3](https://www.mass.gov/doc/211-cmr-13300-standards-for-the-repair-of-damaged-motor-vehicles/download#page=3) sets minimum intensified appraisal rates for three types of motor vehicle claims. The two brackets cover estimated repairs below $4,000 and above $4,000. The [proof](v5/carriers32/Filings.lean#L41-L49) isolates the missing equality case. It also shows why pooling can undercount. Five vehicles in each bracket require at least two and four appraisals respectively. Adding the fractional requirements before rounding gives just five. The gap alone establishes no exemption.
 
 ## Can a class number survive a change of edition?
 
@@ -82,7 +98,7 @@ Other examples include [the age of caregiver authorization witnesses](v5/accrual
 | [Initial translation](v3/stats.json) | 42,100 records with candidates | The other nonempty records comprise 784 text-only and 102 quarantined records. |
 | [Generated Lean](v3/checked.csv) | 364 modules, 500,079 segments | 315,479 segments contain candidate rules. Generated tests use synthetic facts. |
 | [Topic proofs](PROGRESS.md) | 3,145 distinct registered theorems | 3,947 distinct source–theorem pairs, with assumptions and scope. |
-| [Technical verification](VERIFY.md) | 384 modules, 6,638 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
+| [Technical verification](VERIFY.md) | 407 modules, 6,977 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
 
 For a searchable offline view, download the repository, extract it and open [the HTML index](data/index.html). It contains the linked source texts and Lean declarations. Many explanatory notes are in Chinese. For a machine-readable breakdown see [the progress report](PROGRESS.md).
 

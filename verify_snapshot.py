@@ -56,7 +56,7 @@ def main():
     assert indexed == present
     print("Generated Lean module hashes verified", len(generated))
 
-    expected = [(19, 24, 18, 219, 3479), (428, 478, 366, 234, 3698), (743, 795, 625, 245, 3965), (1057, 1111, 940, 259, 4280), (1383, 1448, 1260, 275, 4603), (1395, 1461, 1274, 276, 4617), (1697, 1776, 1604, 289, 4947), (1970, 2072, 1903, 304, 5247), (2209, 2342, 2188, 318, 5541), (2323, 2546, 2395, 331, 5748), (2323, 2805, 2701, 347, 6054), (2323, 2918, 2910, 360, 6263), (2323, 2929, 3030, 369, 6383), (2324, 2972, 3145, 373, 6498), (2324, 2972, 3145, 384, 6638)]
+    expected = [(19, 24, 18, 219, 3479), (428, 478, 366, 234, 3698), (743, 795, 625, 245, 3965), (1057, 1111, 940, 259, 4280), (1383, 1448, 1260, 275, 4603), (1395, 1461, 1274, 276, 4617), (1697, 1776, 1604, 289, 4947), (1970, 2072, 1903, 304, 5247), (2209, 2342, 2188, 318, 5541), (2323, 2546, 2395, 331, 5748), (2323, 2805, 2701, 347, 6054), (2323, 2918, 2910, 360, 6263), (2323, 2929, 3030, 369, 6383), (2324, 2972, 3145, 373, 6498), (2324, 2972, 3145, 384, 6638), (2324, 2972, 3145, 396, 6812), (2324, 2972, 3145, 407, 6977)]
     for n, target in enumerate(expected, 17):
         data = list(rows(ROOT/"history"/f"batch{n}.csv"))
         for r in data:
@@ -101,9 +101,9 @@ def main():
         status[category] += 1
     assert status == {"single":2324,"shared":0,"pending":12}
     all_modules = list((ROOT/"v5").glob("*/*.lean"))
-    assert len(all_modules) == 384
+    assert len(all_modules) == 407
     if compiled is not None:
-        assert len(compiled)==6638
+        assert len(compiled)==6977
         module_rows=list(rows(verified.parent/"modules.csv"))
         assert len(module_rows)==len(all_modules)
         for r in module_rows:
@@ -123,7 +123,11 @@ def main():
             if compiled is not None:
                 assert name in compiled
             addenda[name] = key
-    assert len(document_keys) == 94 and len(addenda) == 140
+    assert len(document_keys) == 378 and len(addenda) == 479
+    guide = (ROOT / "PROGRESS.md").read_text(encoding="utf-8")
+    originals = re.findall(r"^([a-f0-9]{64})  (m[0-9-]+)$", guide, re.M)
+    assert len(originals) == len(set(h for h,k in originals)) == len(document_keys)
+    assert {k for h,k in originals} == document_keys
     print("Additional regulatory files and linked theorems", len(document_keys), len(addenda))
     print("Coverage", dict(status), "evidence rows", len(evidence))
 
