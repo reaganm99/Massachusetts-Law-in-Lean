@@ -315,7 +315,7 @@ cmr,us-ma/cmr/title-110/chapter-11.00,24,1,1,1,single,5580
 cmr,us-ma/cmr/title-110/chapter-12.00,17,1,1,1,single,5612
 cmr,us-ma/cmr/title-110/chapter-13.00,4,1,1,1,single,5623
 cmr,us-ma/cmr/title-110/chapter-14.00,3,1,1,1,single,5625
-cmr,us-ma/cmr/title-110/chapter-15.00,17,1,2,0,shared,5628
+cmr,us-ma/cmr/title-110/chapter-15.00,17,4,9,1,single,5627 5628 5629 5634
 cmr,us-ma/cmr/title-110/chapter-16.00,5,1,1,1,single,5648
 cmr,us-ma/cmr/title-110/chapter-18.00,16,1,1,1,single,5659
 cmr,us-ma/cmr/title-110/chapter-2.00,1,1,1,1,single,5665
@@ -1731,7 +1731,7 @@ gl,us-ma/gl/part-i/title-ii/chapter-12a,15,1,1,1,single,18999
 gl,us-ma/gl/part-i/title-ii/chapter-12c,27,1,1,0,shared,19023
 gl,us-ma/gl/part-i/title-ii/chapter-13,105,1,1,0,shared,19095
 gl,us-ma/gl/part-i/title-ii/chapter-14,13,1,1,1,single,19156
-gl,us-ma/gl/part-i/title-ii/chapter-15,23,0,0,0,pending,
+gl,us-ma/gl/part-i/title-ii/chapter-15,23,1,2,2,single,19179
 gl,us-ma/gl/part-i/title-ii/chapter-15a,71,2,2,1,single,19277 19297
 gl,us-ma/gl/part-i/title-ii/chapter-15c,35,1,1,0,shared,19326
 gl,us-ma/gl/part-i/title-ii/chapter-15d,29,1,1,0,shared,19354
@@ -1740,7 +1740,7 @@ gl,us-ma/gl/part-i/title-ii/chapter-16,8,1,1,1,single,19396
 gl,us-ma/gl/part-i/title-ii/chapter-17,23,1,1,1,single,19428
 gl,us-ma/gl/part-i/title-ii/chapter-18,50,1,1,0,shared,19439
 gl,us-ma/gl/part-i/title-ii/chapter-18a,10,1,1,1,single,19497
-gl,us-ma/gl/part-i/title-ii/chapter-18b,26,0,0,0,pending,
+gl,us-ma/gl/part-i/title-ii/chapter-18b,26,2,10,4,single,19502 19503
 gl,us-ma/gl/part-i/title-ii/chapter-18c,15,1,1,1,single,19538
 gl,us-ma/gl/part-i/title-ii/chapter-19,28,1,1,1,single,19548
 gl,us-ma/gl/part-i/title-ii/chapter-19a,44,1,1,1,single,19580
@@ -1753,14 +1753,14 @@ gl,us-ma/gl/part-i/title-ii/chapter-21a,64,1,1,0,shared,19831
 gl,us-ma/gl/part-i/title-ii/chapter-21b,15,1,1,1,single,19891
 gl,us-ma/gl/part-i/title-ii/chapter-21c,27,1,1,1,single,19917
 gl,us-ma/gl/part-i/title-ii/chapter-21d,18,1,1,0,shared,19945
-gl,us-ma/gl/part-i/title-ii/chapter-21e,30,0,0,0,pending,
+gl,us-ma/gl/part-i/title-ii/chapter-21e,30,1,1,1,single,19965
 gl,us-ma/gl/part-i/title-ii/chapter-21f,7,1,1,1,single,19980
-gl,us-ma/gl/part-i/title-ii/chapter-21g,20,0,0,0,pending,
+gl,us-ma/gl/part-i/title-ii/chapter-21g,20,1,1,1,single,19990
 gl,us-ma/gl/part-i/title-ii/chapter-21h,21,1,1,1,single,20024
-gl,us-ma/gl/part-i/title-ii/chapter-21i,23,0,0,0,pending,
+gl,us-ma/gl/part-i/title-ii/chapter-21i,23,2,2,2,single,20042 20052
 gl,us-ma/gl/part-i/title-ii/chapter-21j,14,1,1,1,single,20065
 gl,us-ma/gl/part-i/title-ii/chapter-21k,9,1,1,1,single,20072
-gl,us-ma/gl/part-i/title-ii/chapter-21l,4,0,0,0,pending,
+gl,us-ma/gl/part-i/title-ii/chapter-21l,4,2,2,2,single,20076 20079
 gl,us-ma/gl/part-i/title-ii/chapter-21m,9,1,1,1,single,20086
 gl,us-ma/gl/part-i/title-ii/chapter-21n,14,1,1,1,single,20096
 gl,us-ma/gl/part-i/title-ii/chapter-21o,9,1,1,1,single,20105
@@ -1772,7 +1772,7 @@ gl,us-ma/gl/part-i/title-ii/chapter-22e,15,1,1,1,single,20242
 gl,us-ma/gl/part-i/title-ii/chapter-23,29,1,1,0,shared,20298
 gl,us-ma/gl/part-i/title-ii/chapter-23a,69,1,1,1,single,20330
 gl,us-ma/gl/part-i/title-ii/chapter-23b,24,1,1,0,shared,20397
-gl,us-ma/gl/part-i/title-ii/chapter-23d,25,0,0,0,pending,
+gl,us-ma/gl/part-i/title-ii/chapter-23d,25,1,1,1,single,20424
 gl,us-ma/gl/part-i/title-ii/chapter-23e,15,1,1,1,single,20443
 gl,us-ma/gl/part-i/title-ii/chapter-23g,54,1,2,0,shared,20478
 gl,us-ma/gl/part-i/title-ii/chapter-23h,8,1,1,1,single,20518
@@ -1785,7 +1785,7 @@ gl,us-ma/gl/part-i/title-ii/chapter-23n,24,1,1,0,shared,20655
 gl,us-ma/gl/part-i/title-ii/chapter-24a,5,1,1,1,single,20667
 gl,us-ma/gl/part-i/title-ii/chapter-25,36,1,1,1,single,20695
 gl,us-ma/gl/part-i/title-ii/chapter-25a,33,1,1,1,single,20723
-gl,us-ma/gl/part-i/title-ii/chapter-25b,10,0,0,0,pending,
+gl,us-ma/gl/part-i/title-ii/chapter-25b,10,3,2,2,single,20754 20755 20760
 gl,us-ma/gl/part-i/title-ii/chapter-25c,10,1,1,1,single,20764
 gl,us-ma/gl/part-i/title-ii/chapter-26,24,1,1,1,single,20796
 gl,us-ma/gl/part-i/title-ii/chapter-27,6,1,1,1,single,20800
@@ -1870,20 +1870,20 @@ gl,us-ma/gl/part-i/title-vii/chapter-40l,10,1,1,0,shared,24901
 gl,us-ma/gl/part-i/title-vii/chapter-40m,17,1,1,1,single,24925
 gl,us-ma/gl/part-i/title-vii/chapter-40n,27,1,1,0,shared,24947
 gl,us-ma/gl/part-i/title-vii/chapter-40o,10,1,1,1,single,24959
-gl,us-ma/gl/part-i/title-vii/chapter-40p,5,0,0,0,pending,
-gl,us-ma/gl/part-i/title-vii/chapter-40q,4,0,0,0,pending,
+gl,us-ma/gl/part-i/title-vii/chapter-40p,5,2,2,2,single,24965 24966
+gl,us-ma/gl/part-i/title-vii/chapter-40q,4,1,1,1,single,24970
 gl,us-ma/gl/part-i/title-vii/chapter-40r,14,1,1,0,shared,24974
 gl,us-ma/gl/part-i/title-vii/chapter-40s,4,3,8,8,single,24986 24987 24988
 gl,us-ma/gl/part-i/title-vii/chapter-40t,10,1,2,2,single,24991
 gl,us-ma/gl/part-i/title-vii/chapter-40u,18,1,1,1,single,25010
 gl,us-ma/gl/part-i/title-vii/chapter-40v,5,1,1,1,single,25020
 gl,us-ma/gl/part-i/title-vii/chapter-40x,11,1,1,0,shared,25025
-gl,us-ma/gl/part-i/title-vii/chapter-40y,8,0,0,0,pending,
+gl,us-ma/gl/part-i/title-vii/chapter-40y,8,1,1,1,single,25040
 gl,us-ma/gl/part-i/title-vii/chapter-41,287,2,2,1,single,25231 25315
 gl,us-ma/gl/part-i/title-vii/chapter-42,11,1,1,1,single,25347
 gl,us-ma/gl/part-i/title-vii/chapter-43,144,1,1,1,single,25469
 gl,us-ma/gl/part-i/title-vii/chapter-43a,12,1,1,1,single,25514
-gl,us-ma/gl/part-i/title-vii/chapter-43b,21,0,0,0,pending,
+gl,us-ma/gl/part-i/title-vii/chapter-43b,21,1,1,1,single,25519
 gl,us-ma/gl/part-i/title-vii/chapter-43c,15,2,2,2,single,25549 25550
 gl,us-ma/gl/part-i/title-vii/chapter-43d,15,1,1,1,single,25552
 gl,us-ma/gl/part-i/title-vii/chapter-43e,8,1,1,0,shared,25573
@@ -1897,7 +1897,7 @@ gl,us-ma/gl/part-i/title-vii/chapter-48,102,1,1,1,single,25839
 gl,us-ma/gl/part-i/title-vii/chapter-49,41,1,1,1,single,25961
 gl,us-ma/gl/part-i/title-viii/chapter-50,10,1,1,0,shared,25997
 gl,us-ma/gl/part-i/title-viii/chapter-51,81,2,2,2,single,26008 26039
-gl,us-ma/gl/part-i/title-viii/chapter-52,10,0,0,0,pending,
+gl,us-ma/gl/part-i/title-viii/chapter-52,10,1,1,1,single,26104
 gl,us-ma/gl/part-i/title-viii/chapter-53,135,1,1,1,single,26113
 gl,us-ma/gl/part-i/title-viii/chapter-54,189,1,2,1,single,26290
 gl,us-ma/gl/part-i/title-viii/chapter-55,59,1,1,1,single,26495
@@ -1906,9 +1906,9 @@ gl,us-ma/gl/part-i/title-viii/chapter-55c,13,1,1,1,single,26539
 gl,us-ma/gl/part-i/title-viii/chapter-56,63,1,1,0,shared,26598
 gl,us-ma/gl/part-i/title-viii/chapter-57,5,1,1,1,single,26619
 gl,us-ma/gl/part-i/title-x/chapter-66,32,1,1,0,shared,26653
-gl,us-ma/gl/part-i/title-x/chapter-66a,3,0,0,0,pending,
+gl,us-ma/gl/part-i/title-x/chapter-66a,3,1,1,1,single,26656
 gl,us-ma/gl/part-i/title-xi/chapter-67,55,1,1,1,single,26676
-gl,us-ma/gl/part-i/title-xi/chapter-68,32,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xi/chapter-68,32,1,1,1,single,26746
 gl,us-ma/gl/part-i/title-xi/chapter-68a,8,1,1,1,single,26753
 gl,us-ma/gl/part-i/title-xii/chapter-69,43,1,1,1,single,26773
 gl,us-ma/gl/part-i/title-xii/chapter-70,16,1,1,1,single,26814
@@ -1925,8 +1925,8 @@ gl,us-ma/gl/part-i/title-xii/chapter-78,44,1,1,0,shared,27404
 gl,us-ma/gl/part-i/title-xiii/chapter-79,62,1,1,1,single,27482
 gl,us-ma/gl/part-i/title-xiii/chapter-79a,15,1,1,0,shared,27487
 gl,us-ma/gl/part-i/title-xiii/chapter-80,19,1,1,1,single,27519
-gl,us-ma/gl/part-i/title-xiii/chapter-80a,16,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xiv/chapter-81,48,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xiii/chapter-80a,16,1,2,2,single,27527
+gl,us-ma/gl/part-i/title-xiv/chapter-81,48,1,1,1,single,27555
 gl,us-ma/gl/part-i/title-xiv/chapter-82,48,1,1,1,single,27621
 gl,us-ma/gl/part-i/title-xiv/chapter-82a,5,1,1,1,single,27645
 gl,us-ma/gl/part-i/title-xiv/chapter-83,49,1,1,0,shared,27672
@@ -1937,7 +1937,7 @@ gl,us-ma/gl/part-i/title-xiv/chapter-87,14,1,1,1,single,27802
 gl,us-ma/gl/part-i/title-xiv/chapter-88,19,1,1,1,single,27810
 gl,us-ma/gl/part-i/title-xiv/chapter-89,22,1,1,1,single,27830
 gl,us-ma/gl/part-i/title-xiv/chapter-90,283,2,1,1,single,27854 28100
-gl,us-ma/gl/part-i/title-xiv/chapter-90a,4,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xiv/chapter-90a,4,1,1,1,single,28153
 gl,us-ma/gl/part-i/title-xiv/chapter-90b,63,1,1,0,shared,28221
 gl,us-ma/gl/part-i/title-xiv/chapter-90c,13,1,1,1,single,28231
 gl,us-ma/gl/part-i/title-xiv/chapter-90d,49,1,1,1,single,28260
@@ -1949,7 +1949,7 @@ gl,us-ma/gl/part-i/title-xiv/chapter-90j,2,1,1,1,single,28318
 gl,us-ma/gl/part-i/title-xiv/chapter-90k,9,1,7,7,single,28320
 gl,us-ma/gl/part-i/title-xiv/chapter-91,82,1,1,0,shared,28333
 gl,us-ma/gl/part-i/title-xiv/chapter-92,54,1,1,0,shared,28442
-gl,us-ma/gl/part-i/title-xiv/chapter-92a1-2,20,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xiv/chapter-92a1-2,20,1,1,1,single,28505
 gl,us-ma/gl/part-i/title-xiv/chapter-92b,12,1,1,1,single,28522
 gl,us-ma/gl/part-i/title-xix/chapter-128,146,1,2,0,shared,28577
 gl,us-ma/gl/part-i/title-xix/chapter-128a,30,1,1,0,shared,28683
@@ -1972,14 +1972,14 @@ gl,us-ma/gl/part-i/title-xv/chapter-104a,7,1,1,1,single,29364
 gl,us-ma/gl/part-i/title-xv/chapter-105,19,1,1,0,shared,29375
 gl,us-ma/gl/part-i/title-xv/chapter-105a,9,3,3,2,single,29391 29393 29394
 gl,us-ma/gl/part-i/title-xv/chapter-106,605,10,10,10,single,29400 29433 29528 29642 29689 29734 29769 29805 29862 29899
-gl,us-ma/gl/part-i/title-xv/chapter-107,9,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xv/chapter-107,9,1,1,1,single,30014
 gl,us-ma/gl/part-i/title-xv/chapter-108,7,1,1,0,shared,30024
 gl,us-ma/gl/part-i/title-xv/chapter-108a,49,1,1,1,single,30036
 gl,us-ma/gl/part-i/title-xv/chapter-109,69,1,1,1,single,30086
 gl,us-ma/gl/part-i/title-xv/chapter-109a,12,1,1,1,single,30158
 gl,us-ma/gl/part-i/title-xv/chapter-110,23,1,1,0,shared,30178
-gl,us-ma/gl/part-i/title-xv/chapter-110a,31,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xv/chapter-110c,13,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xv/chapter-110a,31,1,1,1,single,30211
+gl,us-ma/gl/part-i/title-xv/chapter-110c,13,1,2,2,single,30224
 gl,us-ma/gl/part-i/title-xv/chapter-110d,8,1,1,0,shared,30235
 gl,us-ma/gl/part-i/title-xv/chapter-110e,7,1,1,0,shared,30243
 gl,us-ma/gl/part-i/title-xv/chapter-110f,4,1,1,1,single,30249
@@ -1987,30 +1987,30 @@ gl,us-ma/gl/part-i/title-xv/chapter-110g,18,1,1,1,single,30252
 gl,us-ma/gl/part-i/title-xv/chapter-110h,17,1,5,2,single,30281
 gl,us-ma/gl/part-i/title-xv/chapter-93,160,1,1,0,shared,30358
 gl,us-ma/gl/part-i/title-xv/chapter-93a,11,2,2,1,single,30466 30470
-gl,us-ma/gl/part-i/title-xv/chapter-93b,18,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xv/chapter-93b,18,1,1,1,single,30475
 gl,us-ma/gl/part-i/title-xv/chapter-93d,8,5,7,7,single,30492 30493 30494 30495 30496
 gl,us-ma/gl/part-i/title-xv/chapter-93e,15,4,4,4,single,30501 30509 30513 30514
 gl,us-ma/gl/part-i/title-xv/chapter-93f,4,2,2,1,single,30517 30518
 gl,us-ma/gl/part-i/title-xv/chapter-93g,11,1,1,1,single,30526
 gl,us-ma/gl/part-i/title-xv/chapter-93h,7,1,2,2,single,30533
 gl,us-ma/gl/part-i/title-xv/chapter-93i,3,1,2,1,single,30538
-gl,us-ma/gl/part-i/title-xv/chapter-93k,6,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xv/chapter-93k,6,1,2,2,single,30545
 gl,us-ma/gl/part-i/title-xv/chapter-93l,9,1,1,0,shared,30553
 gl,us-ma/gl/part-i/title-xv/chapter-94,428,1,1,0,shared,31039
 gl,us-ma/gl/part-i/title-xv/chapter-94a,29,1,1,0,shared,31069
-gl,us-ma/gl/part-i/title-xv/chapter-94b,10,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xv/chapter-94b,10,1,2,2,single,31076
 gl,us-ma/gl/part-i/title-xv/chapter-94c,87,1,1,0,shared,31139
-gl,us-ma/gl/part-i/title-xv/chapter-94d,3,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xv/chapter-94e,2,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xv/chapter-94d,3,3,1,1,single,31171 31172 31173
+gl,us-ma/gl/part-i/title-xv/chapter-94e,2,1,1,1,single,31175
 gl,us-ma/gl/part-i/title-xv/chapter-94f,6,1,1,1,single,31181
 gl,us-ma/gl/part-i/title-xv/chapter-94g,24,1,1,0,shared,31204
 gl,us-ma/gl/part-i/title-xv/chapter-94h,6,1,2,2,single,31209
-gl,us-ma/gl/part-i/title-xv/chapter-94i,8,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xv/chapter-94i,8,1,1,1,single,31218
 gl,us-ma/gl/part-i/title-xv/chapter-95,5,1,1,1,single,31224
 gl,us-ma/gl/part-i/title-xv/chapter-96,6,1,1,0,shared,31227
 gl,us-ma/gl/part-i/title-xv/chapter-97,14,1,1,1,single,31245
 gl,us-ma/gl/part-i/title-xv/chapter-98,67,1,1,1,single,31272
-gl,us-ma/gl/part-i/title-xv/chapter-99,5,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xv/chapter-99,5,1,1,1,single,31317
 gl,us-ma/gl/part-i/title-xvi/chapter-111,510,2,2,1,single,31702 31823
 gl,us-ma/gl/part-i/title-xvi/chapter-111b,15,1,1,0,shared,31883
 gl,us-ma/gl/part-i/title-xvi/chapter-111c,27,1,1,1,single,31907
@@ -2019,39 +2019,39 @@ gl,us-ma/gl/part-i/title-xvi/chapter-111e,19,1,1,0,shared,31959
 gl,us-ma/gl/part-i/title-xvi/chapter-111f,21,1,1,0,shared,31964
 gl,us-ma/gl/part-i/title-xvi/chapter-111g,6,1,1,0,shared,31981
 gl,us-ma/gl/part-i/title-xvi/chapter-111h,46,1,1,1,single,32024
-gl,us-ma/gl/part-i/title-xvi/chapter-111i,7,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xvi/chapter-111i,7,1,3,3,single,32037
 gl,us-ma/gl/part-i/title-xvi/chapter-111j,9,1,1,1,single,32049
 gl,us-ma/gl/part-i/title-xvi/chapter-111k,11,1,1,0,shared,32057
-gl,us-ma/gl/part-i/title-xvi/chapter-111l,10,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xvi/chapter-111l,10,1,1,1,single,32072
 gl,us-ma/gl/part-i/title-xvi/chapter-111m,5,1,1,0,shared,32074
 gl,us-ma/gl/part-i/title-xvi/chapter-111n,9,1,1,1,single,32086
 gl,us-ma/gl/part-i/title-xvi/chapter-111o,4,1,1,1,single,32089
 gl,us-ma/gl/part-i/title-xvi/chapter-112,603,1,1,1,single,32479
-gl,us-ma/gl/part-i/title-xvi/chapter-112a,18,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xvi/chapter-113,5,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xvi/chapter-112a,18,1,1,1,single,32728
+gl,us-ma/gl/part-i/title-xvi/chapter-113,5,1,1,1,single,32738
 gl,us-ma/gl/part-i/title-xvi/chapter-113a,25,1,2,0,shared,32753
 gl,us-ma/gl/part-i/title-xvi/chapter-114,79,1,1,0,shared,32803
 gl,us-ma/gl/part-i/title-xvii/chapter-115,30,1,1,1,single,32853
 gl,us-ma/gl/part-i/title-xvii/chapter-115a,17,1,1,0,shared,32880
-gl,us-ma/gl/part-i/title-xvii/chapter-115b,4,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xvii/chapter-115b,4,1,1,1,single,32900
 gl,us-ma/gl/part-i/title-xvii/chapter-117a,9,1,1,0,shared,32908
 gl,us-ma/gl/part-i/title-xvii/chapter-118,21,1,1,0,shared,32924
 gl,us-ma/gl/part-i/title-xvii/chapter-118a,9,1,1,1,single,32939
-gl,us-ma/gl/part-i/title-xvii/chapter-118c,10,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xvii/chapter-118c,10,1,1,1,single,32948
 gl,us-ma/gl/part-i/title-xvii/chapter-118e,143,3,2,1,single,33049 33051 33080
-gl,us-ma/gl/part-i/title-xvii/chapter-118i,16,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xvii/chapter-118i,16,3,2,2,single,33118 33119 33121
 gl,us-ma/gl/part-i/title-xvii/chapter-119,92,1,1,0,shared,33139
 gl,us-ma/gl/part-i/title-xvii/chapter-119a,25,1,1,1,single,33230
 gl,us-ma/gl/part-i/title-xvii/chapter-120,29,1,1,0,shared,33264
 gl,us-ma/gl/part-i/title-xvii/chapter-120a,20,1,1,0,shared,33297
-gl,us-ma/gl/part-i/title-xvii/chapter-121a,27,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xvii/chapter-121a,27,1,1,1,single,33329
 gl,us-ma/gl/part-i/title-xvii/chapter-121b,84,1,1,0,shared,33398
 gl,us-ma/gl/part-i/title-xvii/chapter-121c,18,1,1,0,shared,33429
-gl,us-ma/gl/part-i/title-xvii/chapter-121d,5,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xvii/chapter-121e,6,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xvii/chapter-121f,6,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xvii/chapter-121g,5,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xvii/chapter-121h,4,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xvii/chapter-121d,5,1,2,1,single,33438
+gl,us-ma/gl/part-i/title-xvii/chapter-121e,6,1,2,1,single,33443
+gl,us-ma/gl/part-i/title-xvii/chapter-121f,6,1,2,1,single,33449
+gl,us-ma/gl/part-i/title-xvii/chapter-121g,5,1,3,3,single,33455
+gl,us-ma/gl/part-i/title-xvii/chapter-121h,4,2,1,1,single,33459 33460
 gl,us-ma/gl/part-i/title-xvii/chapter-122,18,1,1,1,single,33471
 gl,us-ma/gl/part-i/title-xvii/chapter-123,43,1,1,1,single,33483
 gl,us-ma/gl/part-i/title-xvii/chapter-123a,10,1,1,1,single,33534
@@ -2060,17 +2060,17 @@ gl,us-ma/gl/part-i/title-xviii/chapter-124,8,1,1,1,single,33562
 gl,us-ma/gl/part-i/title-xviii/chapter-125,21,1,1,0,shared,33583
 gl,us-ma/gl/part-i/title-xviii/chapter-126,38,1,1,1,single,33612
 gl,us-ma/gl/part-i/title-xviii/chapter-127,191,3,3,2,single,33697 33740 33741
-gl,us-ma/gl/part-i/title-xx/chapter-133,4,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xx/chapter-133,4,1,1,1,single,33860
 gl,us-ma/gl/part-i/title-xx/chapter-134,7,2,2,2,single,33861 33864
 gl,us-ma/gl/part-i/title-xx/chapter-135,9,1,1,1,single,33877
 gl,us-ma/gl/part-i/title-xx/chapter-136,17,1,1,1,single,33881
-gl,us-ma/gl/part-i/title-xx/chapter-137,7,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xx/chapter-137,7,2,1,1,single,33895 33896
 gl,us-ma/gl/part-i/title-xx/chapter-138,133,1,1,1,single,34017
 gl,us-ma/gl/part-i/title-xx/chapter-139,22,6,8,8,single,34042 34047 34048 34054 34057 34058
 gl,us-ma/gl/part-i/title-xx/chapter-140,330,1,1,0,shared,34227
 gl,us-ma/gl/part-i/title-xx/chapter-140b,10,1,1,1,single,34435
-gl,us-ma/gl/part-i/title-xx/chapter-140d,38,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xx/chapter-141,13,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xx/chapter-140d,38,3,2,2,single,34452 34459 34461
+gl,us-ma/gl/part-i/title-xx/chapter-141,13,1,1,1,single,34484
 gl,us-ma/gl/part-i/title-xx/chapter-142,27,1,1,0,shared,34498
 gl,us-ma/gl/part-i/title-xx/chapter-142a,20,1,1,0,shared,34536
 gl,us-ma/gl/part-i/title-xx/chapter-143,98,1,1,0,shared,34655
@@ -2081,8 +2081,8 @@ gl,us-ma/gl/part-i/title-xx/chapter-147,75,1,1,0,shared,34834
 gl,us-ma/gl/part-i/title-xx/chapter-148,99,1,1,0,shared,34929
 gl,us-ma/gl/part-i/title-xx/chapter-148a,5,1,1,0,shared,34977
 gl,us-ma/gl/part-i/title-xxi/chapter-149,325,1,1,1,single,35051
-gl,us-ma/gl/part-i/title-xxi/chapter-149a,21,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xxi/chapter-150,11,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxi/chapter-149a,21,4,5,5,single,35326 35331 35334 35342
+gl,us-ma/gl/part-i/title-xxi/chapter-150,11,1,1,1,single,35355
 gl,us-ma/gl/part-i/title-xxi/chapter-150a,21,1,1,0,shared,35373
 gl,us-ma/gl/part-i/title-xxi/chapter-150b,8,1,1,1,single,35381
 gl,us-ma/gl/part-i/title-xxi/chapter-150c,16,1,1,1,single,35394
@@ -2091,33 +2091,33 @@ gl,us-ma/gl/part-i/title-xxi/chapter-150f,12,1,1,0,shared,35428
 gl,us-ma/gl/part-i/title-xxi/chapter-151,20,1,1,0,shared,35451
 gl,us-ma/gl/part-i/title-xxi/chapter-151a,118,1,1,1,single,35527
 gl,us-ma/gl/part-i/title-xxi/chapter-151b,12,1,1,0,shared,35598
-gl,us-ma/gl/part-i/title-xxi/chapter-151c,7,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxi/chapter-151c,7,1,1,1,single,35610
 gl,us-ma/gl/part-i/title-xxi/chapter-151d,18,1,1,1,single,35618
 gl,us-ma/gl/part-i/title-xxi/chapter-151e,6,2,1,1,single,35635 35636
 gl,us-ma/gl/part-i/title-xxi/chapter-152,167,1,1,0,shared,35787
 gl,us-ma/gl/part-i/title-xxi/chapter-153,9,1,1,1,single,35830
-gl,us-ma/gl/part-i/title-xxi/chapter-154,8,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxi/chapter-154,8,3,2,2,single,35837 35838 35842
 gl,us-ma/gl/part-i/title-xxii/chapter-155,44,1,1,1,single,35846
 gl,us-ma/gl/part-i/title-xxii/chapter-156,63,1,1,1,single,35951
-gl,us-ma/gl/part-i/title-xxii/chapter-156a,19,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-156a,19,1,1,1,single,35972
 gl,us-ma/gl/part-i/title-xxii/chapter-156b,122,1,1,1,single,36025
 gl,us-ma/gl/part-i/title-xxii/chapter-156c,73,1,1,1,single,36116
 gl,us-ma/gl/part-i/title-xxii/chapter-156d,221,1,1,1,single,36187
 gl,us-ma/gl/part-i/title-xxii/chapter-156e,16,1,1,1,single,36406
-gl,us-ma/gl/part-i/title-xxii/chapter-157,19,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-157,19,1,1,1,single,36425
 gl,us-ma/gl/part-i/title-xxii/chapter-157a,11,2,2,2,single,36433 36435
 gl,us-ma/gl/part-i/title-xxii/chapter-157b,13,1,1,1,single,36451
 gl,us-ma/gl/part-i/title-xxii/chapter-158,54,1,1,1,single,36488
 gl,us-ma/gl/part-i/title-xxii/chapter-159,97,1,1,1,single,36527
 gl,us-ma/gl/part-i/title-xxii/chapter-159a,21,1,1,1,single,36621
 gl,us-ma/gl/part-i/title-xxii/chapter-159a1-2,13,1,1,1,single,36644
-gl,us-ma/gl/part-i/title-xxii/chapter-159b,35,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-159b,35,1,1,1,single,36684
 gl,us-ma/gl/part-i/title-xxii/chapter-159c,15,1,1,1,single,36687
 gl,us-ma/gl/part-i/title-xxii/chapter-160,270,1,1,1,single,36891
 gl,us-ma/gl/part-i/title-xxii/chapter-161,166,1,1,0,shared,37087
 gl,us-ma/gl/part-i/title-xxii/chapter-161a,54,1,1,1,single,37190
-gl,us-ma/gl/part-i/title-xxii/chapter-161b,28,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xxii/chapter-161c,8,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-161b,28,1,1,1,single,37208
+gl,us-ma/gl/part-i/title-xxii/chapter-161c,8,1,1,1,single,37238
 gl,us-ma/gl/part-i/title-xxii/chapter-161d,5,1,1,1,single,37242
 gl,us-ma/gl/part-i/title-xxii/chapter-162,18,1,1,1,single,37256
 gl,us-ma/gl/part-i/title-xxii/chapter-163,12,1,1,1,single,37275
@@ -2130,70 +2130,70 @@ gl,us-ma/gl/part-i/title-xxii/chapter-166a,22,1,1,0,shared,37705
 gl,us-ma/gl/part-i/title-xxii/chapter-167,79,1,1,1,single,37752
 gl,us-ma/gl/part-i/title-xxii/chapter-167a,9,1,1,1,single,37816
 gl,us-ma/gl/part-i/title-xxii/chapter-167b,23,1,1,1,single,37826
-gl,us-ma/gl/part-i/title-xxii/chapter-167c,15,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-167c,15,1,1,1,single,37857
 gl,us-ma/gl/part-i/title-xxii/chapter-167d,21,1,1,1,single,37884
 gl,us-ma/gl/part-i/title-xxii/chapter-167e,9,1,1,0,shared,37899
-gl,us-ma/gl/part-i/title-xxii/chapter-167f,9,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xxii/chapter-167g,9,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xxii/chapter-167h,12,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-167f,9,1,1,1,single,37913
+gl,us-ma/gl/part-i/title-xxii/chapter-167g,9,2,2,2,single,37917 37921
+gl,us-ma/gl/part-i/title-xxii/chapter-167h,12,2,1,1,single,37924 37932
 gl,us-ma/gl/part-i/title-xxii/chapter-167i,18,1,2,1,single,37937
 gl,us-ma/gl/part-i/title-xxii/chapter-167j,21,1,2,1,single,37970
 gl,us-ma/gl/part-i/title-xxii/chapter-168,33,1,1,1,single,37995
-gl,us-ma/gl/part-i/title-xxii/chapter-169,16,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-169,16,1,1,1,single,38016
 gl,us-ma/gl/part-i/title-xxii/chapter-169a,13,1,1,0,shared,38034
-gl,us-ma/gl/part-i/title-xxii/chapter-169b,11,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-169b,11,2,3,3,single,38048 38049
 gl,us-ma/gl/part-i/title-xxii/chapter-170,26,1,2,1,single,38074
 gl,us-ma/gl/part-i/title-xxii/chapter-171,98,1,1,1,single,38121
 gl,us-ma/gl/part-i/title-xxii/chapter-172,15,1,1,1,single,38195
 gl,us-ma/gl/part-i/title-xxii/chapter-174a,20,1,1,0,shared,38207
 gl,us-ma/gl/part-i/title-xxii/chapter-174b,12,1,1,1,single,38232
-gl,us-ma/gl/part-i/title-xxii/chapter-174c,6,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-174c,6,2,2,2,single,38239 38240
 gl,us-ma/gl/part-i/title-xxii/chapter-175,621,1,1,1,single,38647
 gl,us-ma/gl/part-i/title-xxii/chapter-175a,22,1,1,0,shared,38916
-gl,us-ma/gl/part-i/title-xxii/chapter-175b,7,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-175b,7,1,2,2,single,38941
 gl,us-ma/gl/part-i/title-xxii/chapter-175c,9,1,1,0,shared,38951
-gl,us-ma/gl/part-i/title-xxii/chapter-175d,2,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xxii/chapter-175e,15,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-175d,2,1,3,3,single,38954
+gl,us-ma/gl/part-i/title-xxii/chapter-175e,15,1,1,1,single,38960
 gl,us-ma/gl/part-i/title-xxii/chapter-175f,18,1,1,1,single,38988
-gl,us-ma/gl/part-i/title-xxii/chapter-175g,7,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-175g,7,1,2,2,single,38993
 gl,us-ma/gl/part-i/title-xxii/chapter-175h,8,3,1,1,single,39001 39002 39003
 gl,us-ma/gl/part-i/title-xxii/chapter-175i,22,1,1,1,single,39018
 gl,us-ma/gl/part-i/title-xxii/chapter-175j,10,1,1,1,single,39029
 gl,us-ma/gl/part-i/title-xxii/chapter-175k,16,1,1,1,single,39050
-gl,us-ma/gl/part-i/title-xxii/chapter-175l,6,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-175l,6,3,1,1,single,39054 39055 39056
 gl,us-ma/gl/part-i/title-xxii/chapter-175m,11,1,2,1,single,39058
 gl,us-ma/gl/part-i/title-xxii/chapter-176,58,1,1,1,single,39123
 gl,us-ma/gl/part-i/title-xxii/chapter-176a,101,1,1,0,shared,39172
 gl,us-ma/gl/part-i/title-xxii/chapter-176b,91,1,1,0,shared,39265
-gl,us-ma/gl/part-i/title-xxii/chapter-176c,18,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-176c,18,1,2,1,single,39341
 gl,us-ma/gl/part-i/title-xxii/chapter-176d,16,1,1,1,single,39353
 gl,us-ma/gl/part-i/title-xxii/chapter-176e,20,1,1,1,single,39384
-gl,us-ma/gl/part-i/title-xxii/chapter-176f,17,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-176f,17,2,2,1,single,39390 39391
 gl,us-ma/gl/part-i/title-xxii/chapter-176g,87,1,1,0,shared,39424
-gl,us-ma/gl/part-i/title-xxii/chapter-176h,20,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-176h,20,3,2,2,single,39500 39504 39510
 gl,us-ma/gl/part-i/title-xxii/chapter-176i,15,1,1,1,single,39521
 gl,us-ma/gl/part-i/title-xxii/chapter-176j,18,1,1,1,single,39546
-gl,us-ma/gl/part-i/title-xxii/chapter-176k,9,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xxii/chapter-176l,13,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-176k,9,1,1,1,single,39552
+gl,us-ma/gl/part-i/title-xxii/chapter-176l,13,1,1,1,single,39573
 gl,us-ma/gl/part-i/title-xxii/chapter-176m,7,1,1,1,single,39577
-gl,us-ma/gl/part-i/title-xxii/chapter-176n,4,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-176n,4,1,2,2,single,39582
 gl,us-ma/gl/part-i/title-xxii/chapter-176o,38,1,1,1,single,39597
 gl,us-ma/gl/part-i/title-xxii/chapter-176p,65,1,1,0,shared,39669
 gl,us-ma/gl/part-i/title-xxii/chapter-176q,17,1,1,0,shared,39688
-gl,us-ma/gl/part-i/title-xxii/chapter-176r,6,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xxii/chapter-176s,6,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xxii/chapter-176t,9,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xxii/chapter-176u,9,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-176r,6,4,2,2,single,39709 39710 39711 39712
+gl,us-ma/gl/part-i/title-xxii/chapter-176s,6,3,1,1,single,39715 39716 39717
+gl,us-ma/gl/part-i/title-xxii/chapter-176t,9,2,2,2,single,39721 39725
+gl,us-ma/gl/part-i/title-xxii/chapter-176u,9,2,1,1,single,39730 39733
 gl,us-ma/gl/part-i/title-xxii/chapter-176v,9,3,4,1,single,39741 39742 39745
 gl,us-ma/gl/part-i/title-xxii/chapter-176w,8,2,3,0,shared,39748 39753
-gl,us-ma/gl/part-i/title-xxii/chapter-176x,4,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xxii/chapter-176y,4,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xxii/chapter-179,40,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-176x,4,2,3,3,single,39757 39758
+gl,us-ma/gl/part-i/title-xxii/chapter-176y,4,1,1,1,single,39762
+gl,us-ma/gl/part-i/title-xxii/chapter-179,40,2,1,1,single,39766 39767
 gl,us-ma/gl/part-i/title-xxii/chapter-180,54,1,1,0,shared,39848
-gl,us-ma/gl/part-i/title-xxii/chapter-180a,9,0,0,0,pending,
-gl,us-ma/gl/part-i/title-xxii/chapter-182,16,0,0,0,pending,
+gl,us-ma/gl/part-i/title-xxii/chapter-180a,9,2,1,1,single,39869 39871
+gl,us-ma/gl/part-i/title-xxii/chapter-182,16,2,2,2,single,39877 39879
 gl,us-ma/gl/part-ii/title-i/chapter-183,85,1,1,1,single,39927
-gl,us-ma/gl/part-ii/title-i/chapter-183a,26,0,0,0,pending,
+gl,us-ma/gl/part-ii/title-i/chapter-183a,26,3,3,3,single,39976 39986 39987
 gl,us-ma/gl/part-ii/title-i/chapter-183b,60,1,1,1,single,40039
 gl,us-ma/gl/part-ii/title-i/chapter-183c,19,2,2,2,single,40073 40077
 gl,us-ma/gl/part-ii/title-i/chapter-184,43,1,1,1,single,40126
@@ -2202,25 +2202,25 @@ gl,us-ma/gl/part-ii/title-i/chapter-184b,4,1,1,0,shared,40138
 gl,us-ma/gl/part-ii/title-i/chapter-185,118,1,1,1,single,40235
 gl,us-ma/gl/part-ii/title-i/chapter-185c,26,1,1,1,single,40280
 gl,us-ma/gl/part-ii/title-i/chapter-186,39,1,1,1,single,40304
-gl,us-ma/gl/part-ii/title-i/chapter-186a,6,0,0,0,pending,
+gl,us-ma/gl/part-ii/title-i/chapter-186a,6,5,3,3,single,40333 40334 40335 40336 40338
 gl,us-ma/gl/part-ii/title-i/chapter-187,6,1,1,1,single,40341
 gl,us-ma/gl/part-ii/title-i/chapter-188,14,1,2,0,shared,40345
 gl,us-ma/gl/part-ii/title-ii/chapter-190b,316,1,1,1,single,40383
 gl,us-ma/gl/part-ii/title-ii/chapter-191,2,1,1,1,single,40722
 gl,us-ma/gl/part-ii/title-ii/chapter-191b,15,1,1,1,single,40728
 gl,us-ma/gl/part-ii/title-ii/chapter-194,16,1,1,1,single,40741
-gl,us-ma/gl/part-ii/title-ii/chapter-196a,1,0,0,0,pending,
-gl,us-ma/gl/part-ii/title-ii/chapter-198,4,0,0,0,pending,
-gl,us-ma/gl/part-ii/title-ii/chapter-199,5,0,0,0,pending,
-gl,us-ma/gl/part-ii/title-ii/chapter-200,12,0,0,0,pending,
+gl,us-ma/gl/part-ii/title-ii/chapter-196a,1,1,1,1,single,40759
+gl,us-ma/gl/part-ii/title-ii/chapter-198,4,4,2,2,single,40761 40762 40763 40765
+gl,us-ma/gl/part-ii/title-ii/chapter-199,5,3,1,1,single,40769 40770 40771
+gl,us-ma/gl/part-ii/title-ii/chapter-200,12,1,1,1,single,40779
 gl,us-ma/gl/part-ii/title-ii/chapter-200a,40,1,1,1,single,40802
 gl,us-ma/gl/part-ii/title-ii/chapter-200b,8,1,1,1,single,40830
 gl,us-ma/gl/part-ii/title-ii/chapter-201a,24,1,1,1,single,40856
 gl,us-ma/gl/part-ii/title-ii/chapter-201d,17,1,1,0,shared,40867
 gl,us-ma/gl/part-ii/title-ii/chapter-201f,6,5,6,4,single,40875 40876 40878 40879 40880
 gl,us-ma/gl/part-ii/title-ii/chapter-202,40,2,2,1,single,40884 40890
-gl,us-ma/gl/part-ii/title-ii/chapter-203,11,0,0,0,pending,
-gl,us-ma/gl/part-ii/title-ii/chapter-203a,7,0,0,0,pending,
+gl,us-ma/gl/part-ii/title-ii/chapter-203,11,3,1,1,single,40921 40924 40929
+gl,us-ma/gl/part-ii/title-ii/chapter-203a,7,3,2,2,single,40940 40942 40943
 gl,us-ma/gl/part-ii/title-ii/chapter-203b,19,1,1,0,shared,40947
 gl,us-ma/gl/part-ii/title-ii/chapter-203c,11,1,1,1,single,40974
 gl,us-ma/gl/part-ii/title-ii/chapter-203d,30,1,1,1,single,40987
@@ -2231,7 +2231,7 @@ gl,us-ma/gl/part-ii/title-ii/chapter-206,16,1,1,1,single,41166
 gl,us-ma/gl/part-ii/title-iii/chapter-207,49,1,1,1,single,41199
 gl,us-ma/gl/part-ii/title-iii/chapter-208,63,1,1,1,single,41259
 gl,us-ma/gl/part-ii/title-iii/chapter-209,33,1,1,0,shared,41343
-gl,us-ma/gl/part-ii/title-iii/chapter-209a,17,0,0,0,pending,
+gl,us-ma/gl/part-ii/title-iii/chapter-209a,17,3,4,4,single,41361 41367 41368
 gl,us-ma/gl/part-ii/title-iii/chapter-209b,15,1,1,1,single,41378
 gl,us-ma/gl/part-ii/title-iii/chapter-209c,46,1,1,0,shared,41398
 gl,us-ma/gl/part-ii/title-iii/chapter-209d,76,1,1,1,single,41437
@@ -2239,52 +2239,52 @@ gl,us-ma/gl/part-ii/title-iii/chapter-210,27,1,1,1,single,41532
 gl,us-ma/gl/part-iii/title-i/chapter-211,32,1,1,0,shared,41553
 gl,us-ma/gl/part-iii/title-i/chapter-211a,17,1,1,0,shared,41588
 gl,us-ma/gl/part-iii/title-i/chapter-211b,28,1,1,0,shared,41598
-gl,us-ma/gl/part-iii/title-i/chapter-211c,11,0,0,0,pending,
+gl,us-ma/gl/part-iii/title-i/chapter-211c,11,2,3,3,single,41626 41636
 gl,us-ma/gl/part-iii/title-i/chapter-211d,19,1,1,0,shared,41648
 gl,us-ma/gl/part-iii/title-i/chapter-211e,4,1,1,0,shared,41661
 gl,us-ma/gl/part-iii/title-i/chapter-211f,8,1,1,0,shared,41665
 gl,us-ma/gl/part-iii/title-i/chapter-212,28,1,1,0,shared,41690
 gl,us-ma/gl/part-iii/title-i/chapter-213,16,1,1,1,single,41722
-gl,us-ma/gl/part-iii/title-i/chapter-214,27,0,0,0,pending,
+gl,us-ma/gl/part-iii/title-i/chapter-214,27,1,1,1,single,41737
 gl,us-ma/gl/part-iii/title-i/chapter-215,65,1,1,0,shared,41755
 gl,us-ma/gl/part-iii/title-i/chapter-217,62,1,1,0,shared,41846
 gl,us-ma/gl/part-iii/title-i/chapter-218,92,1,1,0,shared,41918
-gl,us-ma/gl/part-iii/title-i/chapter-220,19,0,0,0,pending,
+gl,us-ma/gl/part-iii/title-i/chapter-220,19,2,1,1,single,42016 42017
 gl,us-ma/gl/part-iii/title-i/chapter-221,132,1,2,2,single,42097
 gl,us-ma/gl/part-iii/title-i/chapter-221a,12,1,2,0,shared,42190
 gl,us-ma/gl/part-iii/title-i/chapter-221b,11,1,1,0,shared,42198
-gl,us-ma/gl/part-iii/title-i/chapter-221c,7,0,0,0,pending,
+gl,us-ma/gl/part-iii/title-i/chapter-221c,7,4,4,4,single,42209 42210 42211 42212
 gl,us-ma/gl/part-iii/title-i/chapter-222,29,1,1,0,shared,42219
 gl,us-ma/gl/part-iii/title-ii/chapter-223,125,1,1,1,single,42274
 gl,us-ma/gl/part-iii/title-ii/chapter-223a,11,1,1,1,single,42398
 gl,us-ma/gl/part-iii/title-ii/chapter-224,21,1,2,0,shared,42405
 gl,us-ma/gl/part-iii/title-ii/chapter-227,15,1,1,1,single,42440
-gl,us-ma/gl/part-iii/title-ii/chapter-228,17,0,0,0,pending,
+gl,us-ma/gl/part-iii/title-ii/chapter-228,17,1,1,1,single,42457
 gl,us-ma/gl/part-iii/title-ii/chapter-229,12,1,1,1,single,42470
 gl,us-ma/gl/part-iii/title-ii/chapter-230,13,1,1,1,single,42486
 gl,us-ma/gl/part-iii/title-ii/chapter-231,141,2,2,1,single,42503 42638
-gl,us-ma/gl/part-iii/title-ii/chapter-231a,9,0,0,0,pending,
-gl,us-ma/gl/part-iii/title-ii/chapter-231b,4,0,0,0,pending,
-gl,us-ma/gl/part-iii/title-ii/chapter-231c,5,0,0,0,pending,
-gl,us-ma/gl/part-iii/title-ii/chapter-232a,3,0,0,0,pending,
+gl,us-ma/gl/part-iii/title-ii/chapter-231a,9,2,2,2,single,42674 42679
+gl,us-ma/gl/part-iii/title-ii/chapter-231b,4,4,9,9,single,42681 42682 42683 42684
+gl,us-ma/gl/part-iii/title-ii/chapter-231c,5,5,10,10,single,42685 42686 42687 42688 42689
+gl,us-ma/gl/part-iii/title-ii/chapter-232a,3,2,2,1,single,42690 42691
 gl,us-ma/gl/part-iii/title-ii/chapter-233,125,1,1,1,single,42818
 gl,us-ma/gl/part-iii/title-ii/chapter-234a,92,1,1,0,shared,42821
 gl,us-ma/gl/part-iii/title-ii/chapter-235,51,1,2,0,shared,42940
-gl,us-ma/gl/part-iii/title-ii/chapter-236,55,0,0,0,pending,
+gl,us-ma/gl/part-iii/title-ii/chapter-236,55,2,2,2,single,42986 42987
 gl,us-ma/gl/part-iii/title-iii/chapter-237,43,1,1,1,single,43024
 gl,us-ma/gl/part-iii/title-iii/chapter-239,20,1,1,0,shared,43079
 gl,us-ma/gl/part-iii/title-iii/chapter-240,33,1,1,0,shared,43099
 gl,us-ma/gl/part-iii/title-iii/chapter-241,37,1,1,1,single,43140
-gl,us-ma/gl/part-iii/title-iii/chapter-242,11,0,0,0,pending,
+gl,us-ma/gl/part-iii/title-iii/chapter-242,11,1,2,1,single,43165
 gl,us-ma/gl/part-iii/title-iii/chapter-243,6,1,1,1,single,43168
 gl,us-ma/gl/part-iii/title-iii/chapter-244,49,1,1,1,single,43195
 gl,us-ma/gl/part-iii/title-iii/chapter-245,11,1,1,1,single,43231
 gl,us-ma/gl/part-iii/title-iv/chapter-246,86,1,1,1,single,43269
 gl,us-ma/gl/part-iii/title-iv/chapter-247,22,1,1,1,single,43329
 gl,us-ma/gl/part-iii/title-iv/chapter-248,40,1,1,1,single,43345
-gl,us-ma/gl/part-iii/title-iv/chapter-249,8,0,0,0,pending,
+gl,us-ma/gl/part-iii/title-iv/chapter-249,8,1,1,1,single,43387
 gl,us-ma/gl/part-iii/title-iv/chapter-250,1,1,1,0,shared,43395
-gl,us-ma/gl/part-iii/title-iv/chapter-251,20,0,0,0,pending,
+gl,us-ma/gl/part-iii/title-iv/chapter-251,20,3,4,4,single,43403 43404 43405
 gl,us-ma/gl/part-iii/title-iv/chapter-252,32,1,1,1,single,43440
 gl,us-ma/gl/part-iii/title-iv/chapter-253,64,1,1,0,shared,43488
 gl,us-ma/gl/part-iii/title-iv/chapter-254,37,1,1,1,single,43534
@@ -2293,22 +2293,22 @@ gl,us-ma/gl/part-iii/title-iv/chapter-255b,29,1,1,0,shared,43643
 gl,us-ma/gl/part-iii/title-iv/chapter-255c,22,1,1,1,single,43664
 gl,us-ma/gl/part-iii/title-iv/chapter-255d,38,1,1,0,shared,43705
 gl,us-ma/gl/part-iii/title-iv/chapter-255e,12,1,1,0,shared,43717
-gl,us-ma/gl/part-iii/title-iv/chapter-255f,19,0,0,0,pending,
+gl,us-ma/gl/part-iii/title-iv/chapter-255f,19,1,1,1,single,43737
 gl,us-ma/gl/part-iii/title-iv/chapter-256,9,1,1,1,single,43748
 gl,us-ma/gl/part-iii/title-iv/chapter-257,14,1,1,1,single,43758
-gl,us-ma/gl/part-iii/title-iv/chapter-258,15,0,0,0,pending,
+gl,us-ma/gl/part-iii/title-iv/chapter-258,15,1,2,2,single,43774
 gl,us-ma/gl/part-iii/title-iv/chapter-258b,13,1,1,0,shared,43792
 gl,us-ma/gl/part-iii/title-iv/chapter-258c,15,1,1,1,single,43801
-gl,us-ma/gl/part-iii/title-iv/chapter-258d,9,0,0,0,pending,
+gl,us-ma/gl/part-iii/title-iv/chapter-258d,9,2,2,2,single,43810 43811
 gl,us-ma/gl/part-iii/title-iv/chapter-258e,15,1,1,0,shared,43822
-gl,us-ma/gl/part-iii/title-iv/chapter-258f,4,0,0,0,pending,
-gl,us-ma/gl/part-iii/title-v/chapter-259,5,0,0,0,pending,
+gl,us-ma/gl/part-iii/title-iv/chapter-258f,4,3,2,2,single,43833 43834 43835
+gl,us-ma/gl/part-iii/title-v/chapter-259,5,2,1,1,single,43837 43838
 gl,us-ma/gl/part-iii/title-v/chapter-260,48,1,1,0,shared,43885
 gl,us-ma/gl/part-iii/title-vi/chapter-261,32,1,1,0,shared,43917
 gl,us-ma/gl/part-iii/title-vi/chapter-262,72,1,1,1,single,43974
 gl,us-ma/gl/part-iv/title-i/chapter-263,13,1,1,1,single,44010
-gl,us-ma/gl/part-iv/title-i/chapter-263a,13,0,0,0,pending,
-gl,us-ma/gl/part-iv/title-i/chapter-264,21,0,0,0,pending,
+gl,us-ma/gl/part-iv/title-i/chapter-263a,13,2,1,1,single,44032 44033
+gl,us-ma/gl/part-iv/title-i/chapter-264,21,1,1,1,single,44054
 gl,us-ma/gl/part-iv/title-i/chapter-265,98,1,1,1,single,44066
 gl,us-ma/gl/part-iv/title-i/chapter-266,212,1,1,1,single,44216
 gl,us-ma/gl/part-iv/title-i/chapter-267,31,1,1,1,single,44385
@@ -2323,12 +2323,12 @@ gl,us-ma/gl/part-iv/title-i/chapter-271a,3,1,1,1,single,44667
 gl,us-ma/gl/part-iv/title-i/chapter-272,139,1,1,1,single,44820
 gl,us-ma/gl/part-iv/title-i/chapter-273,18,1,1,1,single,44835
 gl,us-ma/gl/part-iv/title-i/chapter-274,8,1,1,1,single,44845
-gl,us-ma/gl/part-iv/title-ii/chapter-275,17,0,0,0,pending,
+gl,us-ma/gl/part-iv/title-ii/chapter-275,17,3,2,2,single,44865 44866 44867
 gl,us-ma/gl/part-iv/title-ii/chapter-276,171,1,1,0,shared,44877
 gl,us-ma/gl/part-iv/title-ii/chapter-276a,10,1,1,1,single,45062
-gl,us-ma/gl/part-iv/title-ii/chapter-276b,5,0,0,0,pending,
+gl,us-ma/gl/part-iv/title-ii/chapter-276b,5,5,5,5,single,45066 45067 45068 45069 45070
 gl,us-ma/gl/part-iv/title-ii/chapter-277,79,6,5,5,single,45132 45133 45134 45141 45142 45143
-gl,us-ma/gl/part-iv/title-ii/chapter-277b,8,0,0,0,pending,
+gl,us-ma/gl/part-iv/title-ii/chapter-277b,8,4,2,2,single,45164 45165 45168 45170
 gl,us-ma/gl/part-iv/title-ii/chapter-278,34,1,1,1,single,45198
 gl,us-ma/gl/part-iv/title-ii/chapter-278a,18,1,1,0,shared,45232
 gl,us-ma/gl/part-iv/title-ii/chapter-279,57,1,1,0,shared,45287

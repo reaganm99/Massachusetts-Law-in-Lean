@@ -56,7 +56,7 @@ def main():
     assert indexed == present
     print("Generated Lean module hashes verified", len(generated))
 
-    expected = [(19, 24, 18, 219, 3479), (428, 478, 366, 234, 3698), (743, 795, 625, 245, 3965), (1057, 1111, 940, 259, 4280), (1383, 1448, 1260, 275, 4603), (1395, 1461, 1274, 276, 4617), (1697, 1776, 1604, 289, 4947), (1970, 2072, 1903, 304, 5247), (2209, 2342, 2188, 318, 5541)]
+    expected = [(19, 24, 18, 219, 3479), (428, 478, 366, 234, 3698), (743, 795, 625, 245, 3965), (1057, 1111, 940, 259, 4280), (1383, 1448, 1260, 275, 4603), (1395, 1461, 1274, 276, 4617), (1697, 1776, 1604, 289, 4947), (1970, 2072, 1903, 304, 5247), (2209, 2342, 2188, 318, 5541), (2323, 2546, 2395, 331, 5748)]
     for n, target in enumerate(expected, 17):
         data = list(rows(ROOT/"history"/f"batch{n}.csv"))
         for r in data:
@@ -66,7 +66,7 @@ def main():
         assert result == target[:3], (n,result)
         print("Batch", n, "groups, linked records, registered theorems", result)
     assert {(r["id"],r["theorem"]) for r in data} == {(r["id"],r["theorem"]) for r in rows(BATCH/"evidence.csv")}
-    assert len({(r["id"],r["theorem"]) for r in data}) == 2690
+    assert len({(r["id"],r["theorem"]) for r in data}) == 2998
 
     by_group = {}
     by_proof = {}
@@ -90,7 +90,7 @@ def main():
             assert r["theorem"] in compiled
         by_group.setdefault(k,set()).add(r["theorem"])
         by_proof.setdefault(r["theorem"],set()).add(k)
-    assert len(evidence) == 2692 and len(by_proof) == 2188 and len(by_group) == 2209
+    assert len(evidence) == 3000 and len(by_proof) == 2395 and len(by_group) == 2323
     status = Counter()
     for r in rows(BATCH/"coverage.csv"):
         proofs = by_group.get(r["chapter"],set())
@@ -99,11 +99,11 @@ def main():
         assert r["status"] == category and int(r["proofs"]) == len(proofs)
         assert int(r["single"]) == singles
         status[category] += 1
-    assert status == {"single":1734,"shared":475,"pending":127}
+    assert status == {"single":1849,"shared":474,"pending":13}
     all_modules = list((ROOT/"v5").glob("*/*.lean"))
-    assert len(all_modules) == 318
+    assert len(all_modules) == 331
     if compiled is not None:
-        assert len(compiled)==5541
+        assert len(compiled)==5748
         module_rows=list(rows(verified.parent/"modules.csv"))
         assert len(module_rows)==len(all_modules)
         for r in module_rows:

@@ -8,18 +8,24 @@ To our knowledge, this is the **first public Massachusetts-focused Lean project*
 
 ## What has been proved?
 
-**Snapshot of December 22, 2026 · Batch 25 · Lean 4.24.0**
+**Snapshot of December 22, 2026 · Batch 26 · Lean 4.24.0**
 
 | Source | Units with a proof | Coverage | Pending | Text records linked to proofs |
 |---|---:|---:|---:|---:|
 | Constitution | 223 / 233 | 95.71% | 10 | 223 / 233 |
-| General Laws | 500 / 615 | 81.30% | 115 | 600 / 24,620 |
-| Regulations | 1,486 / 1,488 | 99.87% | 2 | 1,519 / 18,133 |
-| **All three** | **2,209 / 2,336** | **94.56%** | **127** | **2,342 / 42,986** |
+| General Laws | 614 / 615 | 99.84% | 1 | 801 / 24,620 |
+| Regulations | 1,486 / 1,488 | 99.87% | 2 | 1,522 / 18,133 |
+| **All three** | **2,323 / 2,336** | **99.44%** | **13** | **2,546 / 42,986** |
 
-A unit is a statutory chapter, a regulatory chapter, or one constitutional entry in the snapshot. A unit counts once when at least one substantive proposition or worked example is linked to its text and checked in Lean. Of the 2,209 units, [1,734 have a theorem linked only to that unit and 475 rely exclusively on shared theorems](data/coverage.csv).
+A unit is a statutory chapter, a regulatory chapter, or one constitutional entry in the snapshot. A unit counts once when at least one substantive proposition or worked example is linked to its text and checked in Lean. Of the 2,323 units, [1,849 have a theorem linked only to that unit and 474 rely exclusively on shared theorems](data/coverage.csv).
 
-**5.45% of nonempty text records have a direct proof link.** Whole-provision semantic review is a separate milestone. No provision has yet passed that review. The inventory includes historical material, headings and notes. The project makes no claim that every current Massachusetts law has been collected or verified.
+**5.92% of nonempty text records have a direct proof link.** Whole-provision semantic review is a separate milestone. No provision has yet passed that review. The inventory includes historical material, headings and notes. The project makes no claim that every current Massachusetts law has been collected or verified.
+
+## How many members sit on an area board?
+
+[Chapter 18B, §13](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleII/Chapter18B/Section13) sets the size of a children and families area board at **23**. [110 CMR 15.01 and 15.02(1)](https://www.mass.gov/doc/110-cmr-15-area-boards-and-statewide-advisory-council/download#page=1) cite that section and specify **21**. The regulation distinguishes these boards from the statewide advisory council.
+
+[Lean rules out a common headcount](v5/public26/Public26.lean#L28-L51) for the same fully constituted board if both requirements apply at once. The result depends on those assumptions. Section 15.03(6) allows temporary suspension of some membership requirements. Its reach and any actual authorization need checking. [Section 14](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleII/Chapter18B/Section14) separately calls for 21 appointments from a timely list. Whether those exhaust all seats is a different question.
 
 ## Can a reinstatement applicant meet both conditions?
 
@@ -57,11 +63,13 @@ Other examples include [the age of caregiver authorization witnesses](v5/accrual
 | [Inventory](data/inventory.csv) | 45,338 records | 42,986 have text. 2,352 are empty, including status entries. |
 | [Initial translation](v3/stats.json) | 42,100 records with candidates | The other nonempty records comprise 784 text-only and 102 quarantined records. |
 | [Generated Lean](v3/checked.csv) | 364 modules, 500,079 segments | 315,479 segments contain candidate rules. Generated tests use synthetic facts. |
-| [Topic proofs](PROGRESS.md) | 2,188 distinct registered theorems | 2,690 distinct source–theorem pairs, with assumptions and scope. |
-| [Technical verification](VERIFY.md) | 318 modules, 5,541 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
+| [Topic proofs](PROGRESS.md) | 2,395 distinct registered theorems | 2,998 distinct source–theorem pairs, with assumptions and scope. |
+| [Technical verification](VERIFY.md) | 331 modules, 5,748 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
 
 For a searchable offline view, download the repository, extract it and open [the HTML index](data/index.html). It contains the linked source texts and Lean declarations. Many explanatory notes are in Chinese. For a machine-readable breakdown see [the progress report](PROGRESS.md).
 
-The next priorities are the 115 statutory and 2 regulatory chapters without registered results, independent review of shared proofs, and whole-provision validation. Eight constitutional headings and two notes remain in the denominator. No exhaustive all-pairs conflict search has been performed.
+The open items include a repeal index in chapter 282, a preamble in 252 CMR 1 and an external classification in 950 CMR 65. Eight constitutional headings and two notes remain in the denominator. No exhaustive all-pairs conflict search has been performed.
 
 This research snapshot is unofficial. Check the applicable official version and the assumptions of each model before drawing legal conclusions.
+
+The snapshot includes historical results for chapters 113 and 169. The chapter 175D index appears incomplete. Its §3 entry (38955) resembles [175H §3](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter175H/Section3). Do not rely on that attribution. It is excluded from the proof register.
