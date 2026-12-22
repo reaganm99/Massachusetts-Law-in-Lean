@@ -8,7 +8,7 @@ To our knowledge, this is the **first public Massachusetts-focused Lean project*
 
 ## What has been proved?
 
-**Snapshot of December 23, 2026 · Batch 33 · Lean 4.24.0**
+**Snapshot of December 23, 2026 · Batch 34 · Lean 4.24.0**
 
 | Source | Units with a proof | Coverage | Pending | Text records linked to proofs |
 |---|---:|---:|---:|---:|
@@ -21,7 +21,15 @@ A unit is a statutory chapter, a regulatory chapter, or one constitutional entry
 
 **6.91% of nonempty text records have a direct proof link.** Whole-provision semantic review is a separate milestone. No provision has yet passed that review. The inventory includes historical material, headings and notes. The project makes no claim that every current Massachusetts law has been collected or verified.
 
-**Additional regulations.** A separate collection contains 675 files or extracts, including alternative editions and supporting materials. We linked 378 agency files to 479 additional checked propositions. [Browse these results](PROGRESS.md#additional-regulations). The chapter percentages and text links above use the original snapshot. The build total includes both collections.
+**Additional regulations.** A separate collection contains 675 files or extracts, including alternative editions and supporting materials. We linked 498 agency files to 641 additional checked propositions. [Browse these results](PROGRESS.md#additional-regulations). The chapter percentages and text links above use the original snapshot. The build total includes both collections.
+
+## Can a fuel surcharge formula give a negative number?
+
+Yes, in the [December 2023 towing regulation, 220 CMR 272.05](https://www.mass.gov/doc/220-cmr-27200-rates-for-the-towing-of-motor-vehicles-effective-december-13-2023/download#page=3). Suppose the first three Monday diesel prices are each $3.200 per gallon. The average exceeds the $3.196 trigger. Yet the [formula on page 4](https://www.mass.gov/doc/220-cmr-27200-rates-for-the-towing-of-motor-vehicles-effective-december-13-2023/download#page=4) gives a factor of about **−0.03454%**.
+
+The [Lean proof](v5/utility34/Towing34.lean#L4-L38) identifies every such case when each price is quoted to three decimals. The sum of the three prices must fall between $9.589 and $9.652 inclusive. The formula subtracts 6.8%, slightly more than the embedded $8.92 divided by $132. Subtracting that exact ratio instead would align the sign change with the trigger. This last calculation tests a hypothetical edit.
+
+The regulation makes use of the surcharge voluntary. The model assumes no intermediate rounding or zero floor. It establishes neither an actual negative charge nor a right to a refund. The [later rulemaking proposal, pp. 19–20](https://www.mass.gov/doc/dpu-26-70-order-opening-rulemaking/download#page=20) is separate.
 
 ## One payroll, two amounts
 
@@ -98,7 +106,7 @@ Other examples include [the age of caregiver authorization witnesses](v5/accrual
 | [Initial translation](v3/stats.json) | 42,100 records with candidates | The other nonempty records comprise 784 text-only and 102 quarantined records. |
 | [Generated Lean](v3/checked.csv) | 364 modules, 500,079 segments | 315,479 segments contain candidate rules. Generated tests use synthetic facts. |
 | [Topic proofs](PROGRESS.md) | 3,145 distinct registered theorems | 3,947 distinct source–theorem pairs, with assumptions and scope. |
-| [Technical verification](VERIFY.md) | 407 modules, 6,977 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
+| [Technical verification](VERIFY.md) | 421 modules, 7,139 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
 
 For a searchable offline view, download the repository, extract it and open [the HTML index](data/index.html). It contains the linked source texts and Lean declarations. Many explanatory notes are in Chinese. For a machine-readable breakdown see [the progress report](PROGRESS.md).
 

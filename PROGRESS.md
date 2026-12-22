@@ -1,4 +1,4 @@
-# Progress through batch 33
+# Progress through batch 34
 
 [English overview](README.md) · [中文说明](README.zh-CN.md)
 
@@ -25,10 +25,11 @@ The table counts only groups with a named proof in the corresponding register. T
 | 31 | 2,324 | 2,972 | 3,145 | 384 | 6,638 |
 | 32 | 2,324 | 2,972 | 3,145 | 396 | 6,812 |
 | 33 | 2,324 | 2,972 | 3,145 | 407 | 6,977 |
+| 34 | 2,324 | 2,972 | 3,145 | 421 | 7,139 |
 
 The first count of 2,331 units treated the ten articles of General Laws chapter 106 as separate chapters and collapsed 29 whole-chapter regulatory records into 15 titles. The [recount script](verify_snapshot.py) groups entries by their complete chapter path. Historical counts above use the corrected keys. [Registers by batch](history/) allow the calculation to be repeated.
 
-Relative to batch 22, the register now covers 929 additional groups and 1,511 additional source records. The topic library grew by 131 modules and 2,360 named proofs. 3,949 evidence rows represent 3,947 unique source–theorem pairs.
+Relative to batch 22, the register now covers 929 additional groups and 1,511 additional source records. The topic library grew by 145 modules and 2,522 named proofs. 3,949 evidence rows represent 3,947 unique source–theorem pairs.
 
 ## Remaining work
 
@@ -48,13 +49,13 @@ Relative to batch 22, the register now covers 929 additional groups and 1,511 ad
 
 未登记的 12 组包括 8 个宪法标题、2 条注记、第 282 章的废止索引和 252 CMR 1.00 的序言。
 
-第 17 批开始逐项登记法源和定理。历史数字统一按章重算。与第 22 批相比，新增 929 个有证明的分组、1,511 个直接关联原文、2,360 个具名证明。登记了 3,145 个不同定理。整条语义验收仍为零。
+第 17 批开始逐项登记法源和定理。历史数字统一按章重算。与第 22 批相比，新增 929 个有证明的分组、1,511 个直接关联原文、2,522 个具名证明。登记了 3,145 个不同定理。整条语义验收仍为零。
 
 [按组核对](data/coverage.csv) · [逐命题证据](data/evidence.csv) · [本地复验](VERIFY.md)
 
 ## Additional regulations
 
-**378 supplemental agency files · 479 checked propositions.** The separate source collection has 662 agency items and 13 secondary items. It contains full documents, portions, amendments, older editions and other material. This count records files used in models. It cannot establish the number of current chapters. Links point to the first result for each file. Search the module by key for the rest.
+**498 supplemental agency files · 641 checked propositions.** The separate source collection has 662 agency items and 13 secondary items. It contains full documents, portions, amendments, older editions and other material. This count records files used in models. It cannot establish the number of current chapters. Links point to the first result for each file. Search the module by key for the rest.
 
 **补充规章索引**。每行按文件去重，左列链接机关来源，右列链接首个命题。可在源码内用文件编号查找其余证明。版本、条件和例外请对照原件复核。这里没有将未建模的附件或二手来源计为证明。
 
@@ -158,6 +159,61 @@ Relative to batch 22, the register now covers 929 additional groups and 1,511 ad
 | [211 CMR 155.04(1)(b)–(2)](https://www.mass.gov/doc/risk-bearing-provider-organizations/download) | m211-127 | 1 | [MA.Coverage32.waiver](v5/carriers32/Coverage.lean#L71) |
 | [211 CMR 156.03 Qualified Quality Improvement Activity](https://www.mass.gov/doc/dental-insurance/download) | m211-128 | 1 | [MA.Coverage32.qualityExtension](v5/carriers32/Coverage.lean#L78) |
 | [211 CMR 157.02 Complaint](https://www.mass.gov/doc/licensing-and-regulation-of-pharmacy-benefit-managers-pbms/download) | m211-129 | 1 | [MA.Coverage32.prompt](v5/carriers32/Coverage.lean#L87) |
+| [220 CMR 1.02(4)](https://www.mass.gov/files/220_cmr_1.00_6_17_16.pdf) | m220-51 | 2 | [MA.Procedures34.inversion](v5/energy34/Procedures.lean#L8) |
+| [220 CMR 2.04(3)](https://www.mass.gov/files/220_cmr_2.00_6_17_16_0.pdf) | m220-52 | 1 | [MA.Procedures34.emergency](v5/energy34/Procedures.lean#L26) |
+| [220 CMR 5.02(4)(a)–(b)](https://www.mass.gov/files/220_cmr_5.00_9-8-17_0.pdf) | m220-53 | 1 | [MA.Procedures34.monthCliff](v5/energy34/Procedures.lean#L33) |
+| [220 CMR 6.04,6.11](https://www.mass.gov/files/220_cmr_6.00_6_17_16_0.pdf) | m220-54 | 1 | [MA.Procedures34.winterPacket](v5/energy34/Procedures.lean#L40) |
+| [220 CMR 7.02(1)–(5)](https://www.mass.gov/files/220_cmr_7_00_11_21_14.pdf) | m220-55 | 1 | [MA.Procedures34.priorBalance](v5/energy34/Procedures.lean#L48) |
+| [220 CMR 8.03(1)(c)](https://www.mass.gov/files/220_cmr_8.00_7_10_09.pdf) | m220-56 | 1 | [MA.Procedures34.lag](v5/energy34/Procedures.lean#L53) |
+| [220 CMR 11.03 Transition Cost Recovery](https://www.mass.gov/files/220_cmr_11.00_6_17_16_0.pdf) | m220-57 | 1 | [MA.Procedures34.premium](v5/energy34/Procedures.lean#L60) |
+| [220 CMR 12.03(15)–(17)](https://www.mass.gov/files/220_cmr_12.00_10_3_08.pdf) | m220-58 | 1 | [MA.Procedures34.books](v5/energy34/Procedures.lean#L67) |
+| [220 CMR 14.03(8)(a)1–2](https://www.mass.gov/files/220_cmr_14.00_6_17_16.pdf) | m220-59 | 1 | [MA.Procedures34.lookback](v5/energy34/Procedures.lean#L73) |
+| [220 CMR 17.03(1),17.04(3)](https://www.mass.gov/files/220_cmr_17.00_8_20_10.pdf) | m220-60 | 1 | [MA.Procedures34.cliff](v5/energy34/Procedures.lean#L79) |
+| [220 CMR 18.03(3)–(4)](https://www.mass.gov/doc/220-cmr-1800-net-metering-effective-december-20-2024/download) | m220-61 | 1 | [MA.Procurement34.parity](v5/energy34/Procurement.lean#L8) |
+| [220 CMR 19.04(5)](https://www.mass.gov/files/220_cmr_19.00_1-27-17.pdf) | m220-62 | 1 | [MA.Procurement34.stale](v5/energy34/Procurement.lean#L16) |
+| [220 CMR 20.12(4)](https://www.mass.gov/doc/220-cmr-2000-4-29-22/download) | m220-63 | 1 | [MA.Procurement34.denominators](v5/energy34/Procurement.lean#L24) |
+| [220 CMR 21.05(3)](https://www.mass.gov/files/220_cmr_21.00_5_24_13.pdf) | m220-64 | 1 | [MA.Procurement34.dualCap](v5/energy34/Procurement.lean#L31) |
+| [220 CMR 22.03(1)–(2),22.04](https://www.mass.gov/files/220_cmr_22.00_6_20_14_0_0.pdf) | m220-65 | 1 | [MA.Procurement34.channels](v5/energy34/Procurement.lean#L41) |
+| [220 CMR 23.04(5)](https://www.mass.gov/files/220_cmr_23.00_3_24_17.pdf) | m220-66 | 1 | [MA.Procurement34.transmission](v5/energy34/Procurement.lean#L49) |
+| [220 CMR 24.04(12)](https://www.mass.gov/files/220_cmr_24.00_3_24_17.pdf) | m220-67 | 1 | [MA.Procurement34.filingAnchor](v5/energy34/Procurement.lean#L58) |
+| [220 CMR 25.03(1)](https://www.mass.gov/files/220_cmr_25.00_2_6_09_tel._corr._5_14_12.pdf) | m220-68 | 1 | [MA.Accounts34.birthday](v5/energy34/Accounts.lean#L8) |
+| [220 CMR 26.04](https://www.mass.gov/files/220_cmr_26.00_9-8-17.pdf) | m220-69 | 1 | [MA.Accounts34.lastDay](v5/energy34/Accounts.lean#L16) |
+| [220 CMR 27.00](https://www.mass.gov/files/220_cmr_27.00.pdf) | m220-70 | 1 | [MA.Accounts34.consecutive](v5/energy34/Accounts.lean#L23) |
+| [220 CMR 28.04(1)](https://www.mass.gov/files/220_cmr_28.00.pdf) | m220-71 | 1 | [MA.Accounts34.status](v5/energy34/Accounts.lean#L29) |
+| [220 CMR 29.05(2)–(3)](https://www.mass.gov/files/220_cmr_29.00.pdf) | m220-72 | 1 | [MA.Accounts34.moved](v5/energy34/Accounts.lean#L37) |
+| [220 CMR 31.02–31.03](https://www.mass.gov/files/220_cmr_31.00.pdf) | m220-73 | 1 | [MA.Accounts34.clipped](v5/energy34/Accounts.lean#L44) |
+| [220 CMR 36.08(2)(b),(3)(b)–(c),(4)(b),(e)](https://www.mass.gov/doc/220-cmr-3600-12-11-20/download) | m220-74 | 3 | [MA.Accounts34.countUnit](v5/energy34/Accounts.lean#L52) |
+| [220 CMR 45.03(4)](https://www.mass.gov/doc/220-cmr-4500-12-24-21/download) | m220-75 | 1 | [MA.Accounts34.interim](v5/energy34/Accounts.lean#L78) |
+| [220 CMR 50.00 General Instructions 5](https://www.mass.gov/files/220_cmr_50.00.pdf) | m220-76 | 1 | [MA.Books34.classification](v5/energy34/Books.lean#L8) |
+| [220 CMR 51.03(3)(b)2](https://www.mass.gov/files/220_cmr_51.00.pdf) | m220-77 | 1 | [MA.Books34.netLoss](v5/energy34/Books.lean#L21) |
+| [220 CMR 52.00 账户208 Notes A–B](https://www.mass.gov/files/220_cmr_52.00.pdf) | m220-78 | 1 | [MA.Books34.assumption](v5/energy34/Books.lean#L31) |
+| [220 CMR 69.04(1)–(2)](https://www.mass.gov/doc/220-cmr-6900-12-11-20/download) | m220-79 | 1 | [MA.Books34.secondClock](v5/energy34/Books.lean#L38) |
+| [220 CMR 75.03(5)(a)2](https://www.mass.gov/files/220_cmr_75.00_0.pdf) | m220-80 | 1 | [MA.Books34.titleAlone](v5/energy34/Books.lean#L48) |
+| [220 CMR 77.00(1)–(2)](https://www.mass.gov/files/220_cmr_77.00_6_17_16_0.pdf) | m220-81 | 1 | [MA.Books34.notice](v5/energy34/Books.lean#L56) |
+| [220 CMR 78.00 Sectional Accounting Procedures](https://www.mass.gov/files/220_cmr_78.00_0.pdf) | m220-82 | 1 | [MA.Books34.wholeCents](v5/energy34/Books.lean#L63) |
+| [220 CMR 79.00,79.01,79.04](https://www.mass.gov/files/220_cmr_79.00_6_17_16_0.pdf) | m220-83 | 1 | [MA.Books34.additional](v5/energy34/Books.lean#L74) |
+| [220 CMR 99.10(3)](https://www.mass.gov/doc/220-cmr-9900-2/download) | m220-84 | 1 | [MA.Oversight34.receivedLate](v5/energy34/Oversight.lean#L7) |
+| [220 CMR 100.02](https://www.mass.gov/doc/220-cmr-10000-0/download) | m220-85 | 1 | [MA.Oversight34.restrictedScope](v5/energy34/Oversight.lean#L23) |
+| [220 CMR 101.03(1)–(2)](https://www.mass.gov/doc/220-cmr-10100-1/download) | m220-86 | 1 | [MA.Oversight34.separateClocks](v5/energy34/Oversight.lean#L34) |
+| [220 CMR 105.04(3)](https://www.mass.gov/doc/220-cmr-10500-w-guidelines-link-10-15-21/download) | m220-87 | 1 | [MA.Oversight34.documents](v5/energy34/Oversight.lean#L41) |
+| [220 CMR 107.06(3)](https://www.mass.gov/doc/220-cmr-10700-12-11-20/download) | m220-88 | 1 | [MA.Oversight34.stock](v5/energy34/Oversight.lean#L49) |
+| [220 CMR 109.04(1)–(2)](https://www.mass.gov/doc/220-cmr-10900-12-11-20/download) | m220-89 | 1 | [MA.Oversight34.oldAssets](v5/energy34/Oversight.lean#L59) |
+| [220 CMR 111.01–111.02](https://www.mass.gov/doc/220-cmr-11100-12-11-20/download) | m220-90 | 1 | [MA.Oversight34.easement](v5/energy34/Oversight.lean#L68) |
+| [220 CMR 112.03](https://www.mass.gov/doc/220-cmr-11200-12-11-20/download) | m220-91 | 1 | [MA.Utility34.confirmAfterGrant](v5/utility34/Utility34.lean#L14) |
+| [220 CMR 113.02 与 113.07(3)](https://www.mass.gov/doc/220-cmr-11300-12-11-20/download) | m220-92 | 2 | [MA.Utility34.sheetDifference](v5/utility34/Utility34.lean#L21) |
+| [220 CMR 114.04](https://www.mass.gov/doc/220-cmr-11400-1/download) | m220-93 | 2 | [MA.Utility34.middleEvaluation](v5/utility34/Utility34.lean#L31) |
+| [220 CMR 115.02 与 115.04](https://www.mass.gov/doc/220-cmr-11500-v2/download) | m220-94 | 2 | [MA.Utility34.signSwitch](v5/utility34/Utility34.lean#L43) |
+| [220 CMR 125.20(1)(b)](https://www.mass.gov/files/220_cmr_125.00.pdf) | m220-95 | 1 | [MA.Utility34.latestFirst](v5/utility34/Utility34.lean#L51) |
+| [220 CMR 126.01 Electric Supply Lines](https://www.mass.gov/files/220_cmr_126.00_final_10_3_08_notice_of_cor.pdf) | m220-96 | 2 | [MA.Utility34.signalGap](v5/utility34/Utility34.lean#L61) |
+| [220 CMR 149.02(3)–(4)](https://www.mass.gov/files/220_cmr_149.00.pdf) | m220-97 | 2 | [MA.Utility34.dualFiling](v5/utility34/Utility34.lean#L68) |
+| [220 CMR 151.01(9)](https://www.mass.gov/doc/220-cmr-15100-1/download) | m220-98 | 1 | [MA.Utility34.acknowledgementLag](v5/utility34/Utility34.lean#L74) |
+| [220 CMR 152.02](https://www.mass.gov/files/220_cmr_152.00_final_10_3_08.pdf) | m220-99 | 1 | [MA.Transit34.charterBand](v5/utility34/Transit34.lean#L13) |
+| [220 CMR 155.02](https://www.mass.gov/files/220_cmr_155.00_final_8_7_09.pdf) | m220-100 | 1 | [MA.Transit34.renewalSaving](v5/utility34/Transit34.lean#L18) |
+| [220 CMR 250.06](https://www.mass.gov/files/220_cmr_250.00_3_25_16.pdf) | m220-102 | 1 | [MA.Transit34.appealSplit](v5/utility34/Transit34.lean#L21) |
+| [220 CMR 260.01(4)](https://www.mass.gov/files/220_cmr_260_00_12_5_14.pdf) | m220-103 | 1 | [MA.Transit34.tariffs](v5/utility34/Transit34.lean#L25) |
+| [220 CMR 272.05(1)–(4)](https://www.mass.gov/doc/220-cmr-27200-rates-for-the-towing-of-motor-vehicles-effective-december-13-2023/download) | m220-104 | 7 | [MA.Towing34.positiveBase](v5/utility34/Towing34.lean#L14) |
+| [220 CMR 274.07(1)–(2)](https://www.mass.gov/files/220_cmr_274_00_final_9-22-17_1.pdf) | m220-105 | 2 | [MA.Transit34.splitDriving](v5/utility34/Transit34.lean#L29) |
+| [801 CMR 4.02 部门220 (11)(e)–(f)](https://www.mass.gov/doc/801-cmr-402-fees-for-licenses-permits-and-services-charged-by-the-dpu/download?_ga=2.116251842.555897595.1538051840-168840037.1522095186) | m220-109 | 1 | [MA.Transit34.issueFee](v5/utility34/Transit34.lean#L37) |
 | [264 CMR 2.03](https://www.mass.gov/doc/264-cmr-chapter-2-updated/download) | m264-53 | 1 | [MA.Appraisal31.localYears](v5/licensing31/Appraisal31.lean#L17) |
 | [264 CMR 3.01(7)](https://www.mass.gov/doc/264-cmr-chapter-3-updated/download) | m264-54 | 1 | [MA.Appraisal31.resetError](v5/licensing31/Appraisal31.lean#L23) |
 | [264 CMR 4.01(3)–(4)](https://www.mass.gov/doc/264-cmr-chapter-4-updated/download) | m264-55 | 2 | [MA.Appraisal31.thresholdDay](v5/licensing31/Appraisal31.lean#L29) |
@@ -233,6 +289,24 @@ Relative to batch 22, the register now covers 929 additional groups and 1,511 ad
 | [521 CMR 45.3](https://www.mass.gov/doc/521-cmr-4500-group-2-kitchens-2006-pdf/download) | m521-51-97 | 1 | [MA.Units32.closeSink](v5/access32/Units32.lean#L67) |
 | [521 CMR 46.1–2](https://www.mass.gov/doc/521-cmr-4600-group-1-bedrooms-2006-pdf/download) | m521-51-98 | 1 | [MA.Units32.secondDoor](v5/access32/Units32.lean#L74) |
 | [521 CMR 47.1–2](https://www.mass.gov/doc/521-cmr-4700-group-2-bedrooms-2006-pdf/download) | m521-51-99 | 1 | [MA.Units32.adaptLater](v5/access32/Units32.lean#L79) |
+| [524 CMR 1.08(1)–(3)](https://www.mass.gov/doc/524-cmr-chapter-1-scope-and-administration/download) | m524-53 | 2 | [MA.Lifts34.emergencyTension](v5/utility34/Lifts34.lean#L22) |
+| [524 CMR 4.01(2)(b)–(c)](https://www.mass.gov/doc/524-cmr-chapter-4-accident-and-injury-reporting-requirements/download) | m524-55 | 1 | [MA.Lifts34.lateDiscovery](v5/utility34/Lifts34.lean#L31) |
+| [524 CMR 5.04(1)](https://www.mass.gov/doc/524-cmr-chapter-5-elevator-contracts/download) | m524-56 | 1 | [MA.Lifts34.boardInitiative](v5/utility34/Lifts34.lean#L42) |
+| [524 CMR 8.02(3)–(4)](https://www.mass.gov/doc/524-cmr-chapter-8-practical-tests-and-inspections/download) | m524-57 | 1 | [MA.Lifts34.inspectionOrdinal](v5/utility34/Lifts34.lean#L47) |
+| [524 CMR 9.01(1)](https://www.mass.gov/doc/524-cmr-chapter-9-operation-on-non-automatic-elevators/download) | m524-58 | 1 | [MA.Lifts34.singleExtension](v5/utility34/Lifts34.lean#L51) |
+| [524 CMR 10.02(2)(e)](https://www.mass.gov/doc/524-cmr-chapter-10-requirements-for-permits-and-inspection-of-existing-elevators-undergoing-alterations-and-replacements/download) | m524-59 | 1 | [MA.Lifts34.separatedSteps](v5/utility34/Lifts34.lean#L56) |
+| [524 CMR 11.02(3)](https://www.mass.gov/doc/524-cmr-chapter-11-elevators-replaced-out-of-service-or-decommissioned/download) | m524-60 | 1 | [MA.Lifts34.varianceChoice](v5/utility34/Lifts34.lean#L61) |
+| [524 CMR 26.04](https://www.mass.gov/doc/524-cmr-chapter-26-certain-elevator-equipment-used-as-motor-vehicle-parking-devices/download) | m524-61 | 1 | [MA.Lifts34.parkingMode](v5/utility34/Lifts34.lean#L66) |
+| [524 CMR 29.01](https://www.mass.gov/doc/524-cmr-chapter-29-stage-orchestra-and-organ-console-elevators/download) | m524-62 | 1 | [MA.Lifts34.referenceAxis](v5/utility34/Lifts34.lean#L72) |
+| [524 CMR 31.00](https://www.mass.gov/doc/524-cmr-chapter-31-casket-lifts-installed-at-funeral-homes-memorial-chapels-or-preparation-rooms/download) | m524-63 | 1 | [MA.Lifts34.installationDate](v5/utility34/Lifts34.lean#L75) |
+| [524 CMR 32.02(2)(a)](https://www.mass.gov/doc/524-cmr-chapter-32-vertical-reciprocating-conveyors/download) | m524-64 | 2 | [MA.Lifts34.heightUnits](v5/utility34/Lifts34.lean#L79) |
+| [524 CMR 35.00 §5.10 (5)](https://www.mass.gov/doc/524-cmr-chapter-35-safety-code-for-elevators-and-escalators-a171-2013-and-the-massachusetts-modifications-of-that-code/download) | m524-65 | 1 | [MA.Lifts34.certificateStart](v5/utility34/Lifts34.lean#L84) |
+| [524 CMR 36.00 §17.6.5](https://www.mass.gov/doc/524-cmr-chapter-36-personnel-hoists-and-employee-elevators-on-construction-or-demolition-sites/download) | m524-66 | 1 | [MA.Lifts34.speedUnits](v5/utility34/Lifts34.lean#L87) |
+| [524 CMR 37.00 §§4.3、4.7](https://www.mass.gov/doc/524-cmr-chapter-37-safety-requirements-for-material-hoists/download) | m524-67 | 1 | [MA.Lifts34.bothWitnesses](v5/utility34/Lifts34.lean#L90) |
+| [524 CMR 38.00 §§1.1.1、7](https://www.mass.gov/doc/524-cmr-chapter-38-safety-standards-for-platform-lifts-and-stairway-chairlifts/download) | m524-68 | 1 | [MA.Lifts34.jurisdiction](v5/utility34/Lifts34.lean#L93) |
+| [527 CMR 1.05 §1.1](https://www.mass.gov/doc/massachusetts-527-cmr-100-2021-edition-effective-may-12-2023/download) | m527-54-55 | 1 | [MA.Amendments34.oldButUrgent](v5/utility34/Amendments34.lean#L10) |
+| [527 CMR 12.00 Rule 3](https://www.mass.gov/doc/527-cmr-1200-massachusetts-electrical-code-effective-42426/download) | m527-55-54 | 1 | [MA.Amendments34.broaderDemand](v5/utility34/Amendments34.lean#L18) |
+| [527 CMR 12.00 Article 230.85 (3)–(4)](https://www.mass.gov/doc/emergency-amendment-for-article-23085-emergency-disconnects/download) | m527-55-58 | 1 | [MA.Amendments34.olderTrigger](v5/utility34/Amendments34.lean#L24) |
 | [603 CMR 10.02, 10.04(1)(f)](https://www.doe.mass.edu/lawsregs/603cmr10.html) | m603-17 | 1 | [MA.Schools31.invoice](v5/schools31/Schools.lean#L8) |
 | [603 CMR 1.12(4)–(5)](https://www.doe.mass.edu/lawsregs/603cmr1.html) | m603-143 | 1 | [MA.Schools31.transit](v5/schools31/Schools.lean#L18) |
 | [603 CMR 2.03(3)(b)](https://www.doe.mass.edu/lawsregs/603cmr2.html) | m603-144 | 1 | [MA.Schools31.targeted](v5/schools31/Schools.lean#L26) |
@@ -288,6 +362,53 @@ Relative to batch 22, the register now covers 929 additional groups and 1,511 ad
 | [610 CMR 14.03(2)–(3)](https://www.mass.edu/bhe/documents/Final%20610%20CMR%2014.00%20%2826JUL21%29.pdf) | m610-81 | 1 | [MA.HigherEd31.parties](v5/licensing31/HigherEd31.lean#L84) |
 | [610 CMR 15.03 学生选择](https://www.mass.edu/bhe/documents/CLEAN%20Final__610%20CMR%2015_MAIPSE%20Regulations__Adopted%204.8.25.pdf) | m610-82 | 2 | [MA.HigherEd31.ageBreak](v5/licensing31/HigherEd31.lean#L90) |
 | [610 CMR 16.04](https://www.mass.edu/bhe/documents/610-CMR-16.00-Published-Feb2026.pdf) | m610-83 | 2 | [MA.HigherEd31.limitingRun](v5/licensing31/HigherEd31.lean#L100) |
+| [780 CMR §102 Concurrency Period](https://www.mass.gov/doc/10th-edition-chapter-1-scope-and-administration-of-amendments/download) | m780-51-56-130 | 2 | [MA.Building34.cutover](v5/building34/Building34.lean#L9) |
+| [780 CMR §202 Base Flood Elevation](https://www.mass.gov/doc/10th-edition-chapter-2-definitions/download) | m780-51-57-130 | 1 | [MA.Building34.missingDepth](v5/building34/Building34.lean#L25) |
+| [780 CMR §§310.2, 310.4](https://www.mass.gov/doc/10th-edition-chapter-3-use-and-occupancy-classification/download) | m780-51-58-130 | 1 | [MA.Building34.guestSplit](v5/building34/Building34.lean#L32) |
+| [780 CMR §431.2.1](https://www.mass.gov/doc/10th-edition-chapter-4-special-detailed-requirements-based-on-use-and-occupancy/download) | m780-51-59-130 | 1 | [MA.Building34.windowArea](v5/building34/Building34.lean#L40) |
+| [780 CMR §508.4.1](https://www.mass.gov/doc/10th-edition-chapter-5-general-building-heights-and-areas/download) | m780-51-60-129 | 1 | [MA.Building34.stricter](v5/building34/Building34.lean#L45) |
+| [780 CMR Table 903.2 Note a(1)-(2)](https://www.mass.gov/doc/10th-edition-chapter-9-fire-protection-systems/download) | m780-51-64-130 | 1 | [MA.Building34.distinctAreas](v5/building34/Building34.lean#L53) |
+| [780 CMR §1010.2.8](https://www.mass.gov/doc/10th-edition-chapter-10-means-of-egress/download) | m780-51-65-130 | 1 | [MA.Building34.joinedUnits](v5/building34/Building34.lean#L61) |
+| [780 CMR C405.13 exception 3](https://www.mass.gov/doc/10th-edition-chapter-13-energy-efficiency/download) | m780-51-68-130 | 1 | [MA.Building34.charging](v5/building34/Building34.lean#L68) |
+| [780 CMR ASCE 7 Table 12.2-1 H](https://www.mass.gov/doc/10th-edition-chapter-16-structural-design/download) | m780-51-71-130 | 2 | [MA.Building34.heightRange](v5/building34/Building34.lean#L74) |
+| [780 CMR §§1806.4.2–3](https://www.mass.gov/doc/10th-edition-chapter-18-soils-and-foundations/download) | m780-51-73-130 | 1 | [MA.Building34.granular](v5/building34/Building34.lean#L82) |
+| [780 CMR §1905.1.7 items (d),(e)](https://www.mass.gov/doc/10th-edition-chapter-19-concrete/download) | m780-51-74-130 | 1 | [MA.Building34.dowelNotWaiver](v5/building34/Building34.lean#L89) |
+| [780 CMR §2106.2 TMS 7.5(1)](https://www.mass.gov/doc/10th-edition-chapter-21-masonry/download) | m780-51-76-130 | 2 | [MA.Building34.barDifference](v5/building34/Building34.lean#L96) |
+| [780 CMR §§2211.1.1.3.1, 2211.6.1.1](https://www.mass.gov/doc/10th-edition-chapter-22-steel/download) | m780-51-77-130 | 1 | [MA.Building34.attic](v5/building34/Building34.lean#L111) |
+| [780 CMR §2303.1.14.2](https://www.mass.gov/doc/10th-edition-chapter-23-wood/download) | m780-51-78-129 | 1 | [MA.Building34.lumberSale](v5/building34/Building34.lean#L118) |
+| [780 CMR §2702.1.1](https://www.mass.gov/doc/10th-edition-chapter-27-electrical/download) | m780-51-82-130 | 1 | [MA.Building34.standby](v5/building34/Building34.lean#L125) |
+| [780 CMR §2802 Table 403.3.1.1](https://www.mass.gov/doc/10th-edition-chapter-28-mechanical-systems/download) | m780-51-83-130 | 1 | [MA.Building34.airflowDelta](v5/building34/Building34.lean#L131) |
+| [780 CMR §2901.1](https://www.mass.gov/doc/10th-edition-chapter-29-plumbing-systems/download) | m780-51-84-130 | 1 | [MA.Building34.separateSystems](v5/building34/Building34.lean#L138) |
+| [780 CMR §3001.6](https://www.mass.gov/doc/10th-edition-chapter-30-elevators-and-conveying-systems/download) | m780-51-85-130 | 1 | [MA.Building34.issueSpecific](v5/building34/Building34.lean#L147) |
+| [780 CMR §3116.6(1)–(2)](https://www.mass.gov/doc/10th-edition-chapter-31-special-construction/download) | m780-51-86-130 | 2 | [MA.Building34.shelterAlternative](v5/building34/Building34.lean#L156) |
+| [780 CMR §3303.1](https://www.mass.gov/doc/10th-edition-chapter-33-safeguards-during-construction/download) | m780-51-88-130 | 1 | [MA.Building34.demolition](v5/building34/Building34.lean#L169) |
+| [780 CMR §§302.6,503.9,906.6](https://www.mass.gov/doc/10th-edition-chapter-34-existing-building-code-amendments/download) | m780-51-89-130 | 5 | [MA.Building34.lowerDatum](v5/building34/Building34.lean#L175) |
+| [780 CMR 35.00 introductory paragraph](https://www.mass.gov/doc/10th-edition-chapter-35-referenced-standards/download) | m780-51-90-130 | 1 | [MA.Building34.referenceScope](v5/building34/Building34.lean#L237) |
+| [780 CMR 110.R1.5.3](https://www.mass.gov/doc/10th-edition-chapter-110r1-concrete-testing-laboratories-licensing/download) | m780-51-91-130 | 1 | [MA.Permits34.replacement](v5/residential34/Permits34.lean#L14) |
+| [780 CMR 110.R2.2–3,5](https://www.mass.gov/doc/10th-edition-chapter-110r2-concrete-field-testing-technician-licensing/download) | m780-51-92-130 | 1 | [MA.Permits34.inspection](v5/residential34/Permits34.lean#L20) |
+| [780 CMR 110.R3.1.3](https://www.mass.gov/doc/10th-edition-chapter-110r3-manufactured-buildings/download) | m780-51-93-130 | 2 | [MA.Permits34.oldPlans](v5/residential34/Permits34.lean#L28) |
+| [780 CMR 110.R4.2.2–4](https://www.mass.gov/doc/10th-edition-chapter-110r4-registration-of-native-lumber-producers/download) | m780-51-94-130 | 2 | [MA.Permits34.certificate](v5/residential34/Permits34.lean#L41) |
+| [780 CMR 110.R5.1.2,110.R5.1.3.1](https://www.mass.gov/doc/10th-edition-chapter-110r5-licensing-of-construction-supervisors/download) | m780-51-95-130 | 1 | [MA.Permits34.contractor](v5/residential34/Permits34.lean#L53) |
+| [780 CMR 110.R7.1.7.4(2)–(4),(7)](https://www.mass.gov/doc/10th-edition-chapter-110r7-certification-of-inspectors-of-buildings-building-commissioners-and-local-inspectors/download) | m780-51-96-130 | 2 | [MA.Permits34.schedules](v5/residential34/Permits34.lean#L59) |
+| [780 CMR 115 Appendix C C101.2](https://www.mass.gov/doc/10th-edition-chapter-115-appendices/download) | m780-51-97-130 | 2 | [MA.Permits34.arenaLimit](v5/residential34/Permits34.lean#L70) |
+| [780 CMR 51.00 R102 Concurrency Period](https://www.mass.gov/doc/10th-edition-residential-chapter-1-scope-and-application/download) | m780-51-98-129 | 5 | [MA.Permits34.cutoff](v5/residential34/Permits34.lean#L84) |
+| [780 CMR 51.00 R202 COASTAL A ZONE](https://www.mass.gov/doc/10th-edition-residential-chapter-2-definitions/download) | m780-51-99-130 | 1 | [MA.Envelope34.waveAlone](v5/residential34/Envelope34.lean#L16) |
+| [780 CMR 51.00 R301.2.1.1](https://www.mass.gov/doc/10th-edition-residential-chapter-3-building-planning/download) | m780-51-100-130 | 4 | [MA.Envelope34.limitations](v5/residential34/Envelope34.lean#L23) |
+| [780 CMR 51.00 R401.3](https://www.mass.gov/doc/10th-edition-residential-chapter-4-foundations-amendments/download) | m780-51-101-130 | 1 | [MA.Envelope34.ongoing](v5/residential34/Envelope34.lean#L48) |
+| [780 CMR 51.00 R506.1.1](https://www.mass.gov/doc/10th-edition-residential-chapter-5-floors-amendments/download) | m780-51-102-130 | 1 | [MA.Envelope34.depthFloor](v5/residential34/Envelope34.lean#L55) |
+| [780 CMR 51.00 R602.10](https://www.mass.gov/doc/10th-edition-residential-chapter-6-wall-construction-amendments/download) | m780-51-103-130 | 2 | [MA.Envelope34.exactRoom](v5/residential34/Envelope34.lean#L62) |
+| [780 CMR 51.00 R702.3.5.2](https://www.mass.gov/doc/10th-edition-residential-chapter-7-wall-coverings-amendments/download) | m780-51-104-130 | 1 | [MA.Envelope34.factory](v5/residential34/Envelope34.lean#L75) |
+| [780 CMR 51.00 R802.4.1](https://www.mass.gov/doc/10th-edition-residential-chapter-8-roof-ceiling-construction-amendments/download) | m780-51-105-130 | 1 | [MA.Envelope34.projected](v5/residential34/Envelope34.lean#L81) |
+| [780 CMR 51.00 R901.1,R905.1](https://www.mass.gov/doc/10th-edition-residential-chapter-9-roof-assemblies-amendments/download) | m780-51-106-130 | 1 | [MA.Envelope34.reroof](v5/residential34/Envelope34.lean#L89) |
+| [780 CMR 51.00 R1001.1及图注](https://www.mass.gov/doc/10th-edition-residential-chapter-10-masonry-fireplaces-amendments/download) | m780-51-107-130 | 1 | [MA.Envelope34.legend](v5/residential34/Envelope34.lean#L95) |
+| [780 CMR 51.00 R404.4 Table exceptions 1–2](https://www.mass.gov/doc/10th-edition-residential-chapter-11-energy-efficiency-amendments/download) | m780-51-108-130 | 3 | [MA.Envelope34.parking](v5/residential34/Envelope34.lean#L102) |
+| [780 CMR 51.00 M1201.1](https://www.mass.gov/doc/10th-edition-residential-chapter-12-mechanical-administration/download) | m780-51-109-129 | 1 | [MA.Systems34.express](v5/residential34/Systems34.lean#L13) |
+| [780 CMR 51.00 M1303.2](https://www.mass.gov/doc/10th-edition-residential-chapter-13-general-mechanical-system-requirements/download) | m780-51-110-129 | 1 | [MA.Systems34.stamp](v5/residential34/Systems34.lean#L20) |
+| [780 CMR 51.00 M1401.6](https://www.mass.gov/doc/10th-edition-residential-chapter-14-heating-and-cooling-equipment-and-appliances-amendments/download) | m780-51-111-129 | 1 | [MA.Systems34.appointed](v5/residential34/Systems34.lean#L27) |
+| [780 CMR 51.00 M1601.4.6](https://www.mass.gov/doc/10th-edition-residential-chapter-16-duct-systems-amendments/download) | m780-51-113-129 | 1 | [MA.Systems34.priority](v5/residential34/Systems34.lean#L33) |
+| [780 CMR 51.00 M1701.1](https://www.mass.gov/doc/10th-edition-residential-chapter-17-combustion-air-amendments/download) | m780-51-114-129 | 1 | [MA.Systems34.methods](v5/residential34/Systems34.lean#L39) |
+| [780 CMR 51.00 M1801.12 Exception](https://www.mass.gov/doc/10th-edition-residential-chapter-18-chimneys-and-vents-amendments/download) | m780-51-115-129 | 1 | [MA.Systems34.simultaneous](v5/residential34/Systems34.lean#L45) |
+| [780 CMR 51.00 AJ101.2,AJ102.3.1,AJ112.4.1.1](https://www.mass.gov/doc/10th-edition-residential-appendices-appendix-aa-sizing-and-capacities-of-gas-piping/download) | m780-51-125-129 | 4 | [MA.Systems34.roomVsAddition](v5/residential34/Systems34.lean#L52) |
 | [830 CMR 14.3.1](https://www.mass.gov/regulations/830-CMR-1431-volunteer-personnel) | m830-58 | 1 | [MA.TaxA33.fundedIntern](v5/taxA33/TaxA33.lean#L9) |
 | [830 CMR 18.18A.1(3)(b)2–3](https://www.mass.gov/regulations/830-CMR-1818a1-cooperation-by-applicants-for-and-recipients-of-public-assistance-with-efforts-by-the-child-support-enforcement-division-of-the-department-of-revenue-to-establish-parentage-and-establish-modify-and-enforce-child-support-orders) | m830-59 | 1 | [MA.TaxA33.employerPair](v5/taxA33/TaxA33.lean#L17) |
 | [830 CMR 119A.5.1(3)(b)–(d)](https://www.mass.gov/regulations/830-CMR-119a51-child-support-enforcement-electronic-funds-transfer-program) | m830-60 | 1 | [MA.TaxA33.eftHistory](v5/taxA33/TaxA33.lean#L25) |
@@ -545,6 +666,61 @@ be3deb7bd19440f84aee48b38c4f42b14c8567e45094fe60f0289f88dd64e3df  m211-121
 e08b963b4db83835f657a74dc4fa614b4e11785e966a15f6acc1a68adb219301  m211-127
 48e82232710cdf6f5dfc87df79e0181422d5804f43beb07aa103fb3928279613  m211-128
 fe984ad6ded54785f2cecca11f1f3ee5f4abcabd1718d9f304ab4c40e5a694e1  m211-129
+b79de44267583da39dc1a1e6fa5cb422d170870f03062b9c99ef2dffb9487d85  m220-51
+71fabf8795164fe2160e7cbb3f37f4221b040d7c87d6b4fbed5b226410ac9d04  m220-52
+056d31f1d9b1b392a61714d05ac4864ab908f1e7e823a65ff766e85865a3b353  m220-53
+644eaecdfabea023fc286228b090d64d30478095a2be5daa00c95ca9e0b370c6  m220-54
+ae0967e9dcfc306893e0d7af811cb1a2ba8ebb9350de161b609066d95d2b0892  m220-55
+e9e95e5b4d35e7779cd930db98af41a3d270a028fa251cf910ebfe3dfc486d17  m220-56
+ea0e5761245f5fba33743eddb302b0dedf21ff2a23195cf9eb1e95ea3542978d  m220-57
+9d5b299ce4c8cb33d6a4caf2aa3e6a3c0c0f0de5326ecda6ebe54a117f5ba13a  m220-58
+2f2a0fa00cd5a0684b31b6a93999f0eae6d9ff2a95d06712ba5e0f6ba02bbc94  m220-59
+0adaf06b2d457dc5c87865d46bd8e8b5fe315bd87d7186bddfc41468627b6344  m220-60
+12903dfb661b6211286699ec5f6982f80b8d4fb4dc58d6af98e781781b0f5db6  m220-61
+f39685cad739b53bc4346e48b5f14f44039816144fe42acc370e0c236289695e  m220-62
+92a001c17b660f0b47cbb35128fd19ae3831fa45669fe31ad978bd20d186101a  m220-63
+f765fd9265c3d45768342b61c3d65eb0e0eb4c22183b6d14f72862fa70b859ec  m220-64
+d5cc5addaa254b824100611a321385fb42e81711ad354de0047ce6878a839bc0  m220-65
+a864c03cb784a9835986e3c7e0b4c69819dd5bec275b19fea811fe8c406c8e6e  m220-66
+32cbd312538e5d916faddcc885eef1858bc03944fcc275471246cdfce96fc2f9  m220-67
+20b3f4758557899ab3e69e2f9207a8b6b720131cd4f835cdd716e80920b02202  m220-68
+1a799d0443b079bb291d671aa64eed7a2be6ef04a29ca49af629a7ec28246fce  m220-69
+2ce237df4167120423399acda16fdc0e3226cfb7d64c0fa1fcce5808ea614f36  m220-70
+df43867c3eb43b62a35fd29be4ea006e0d187ed9ed89e8f9f33ece607270bbd7  m220-71
+be91375f7cdb28abe24143c9faf8a940e09c23cd7cfdda176295e96101d8cf9e  m220-72
+28194e51d0167d3aae832a206ff3aaf5aa594b7dcc89fbb507f63289ff3fe984  m220-73
+a94a29fd4a93158a786a4ef77822da48155124ea229b3a76f5a3dd0e61272a59  m220-74
+63ae0d6d5950d8fcd097b9d10a0617bfee616dd6d08542e19db5c6d094ce5f76  m220-75
+545f6c341c2a5e2594ce84653f4668063b1debc3e31b490911144e9182727b23  m220-76
+ed3a6463e11b275eb23101f595d492b4cbfbafbb116eb0cc0d6b7a2a22158042  m220-77
+a75c74e0483349a496cba015217354eee79db7b28f1bf7f45d497217d1841210  m220-78
+ccd88559373489d532bd5ce7930ed480f9791dfc8c60fe154870c5853f654bd5  m220-79
+463ff2929aac1e4c9c4279a665df775652f35d4f45d2c3b3552903e4253aabf3  m220-80
+ca816eddc995bff20ebf26ea57a0a240091ad0f00d52c69b8c8c90e5002601f2  m220-81
+8adf6cfb238bc2db459b89ae34346c38286fd547c78de0df4c45e09099ee8a70  m220-82
+447633fa354c53554ec2a80d74dfff766acc880fab7c67219345fd7457503533  m220-83
+59d55b0f769123779e114775ef7fe98626c0b413f81fa34af03f064cf337f09b  m220-84
+b70a61f50c246fc308c6fc89b2ec55c4c29ab0a9db3b5a0280651507716c3ea8  m220-85
+950721809c22e214b7c60623b414f9e24d0d29b6dad7e4ed6ffa74c895290767  m220-86
+5b783a02d4845c9af481f0526ee5e13bbc06c7fc923fa7901c2e1e067f2d79d3  m220-87
+96a3d28126688b3419859424d2383d6ac0dc679d1ddc83ddce575ee6e39c3eb6  m220-88
+b75fbb083bb8f5bbdae2a67802986bf4ef5c12458e3de48700f0f51951a0db08  m220-89
+97fbf70a809a982a9c04c71cb1bb2d6f509a4e4eb265c1964309ec489022b59e  m220-90
+a74fcfeb5092e819c5fc02394f5c33f7cf55aeb01735e1079ab85e1c03bba767  m220-91
+7229f4b6b9c5e068401385cb915d689eb09ea93a42eb58977f2e3a057a3be034  m220-92
+7d1cc0018fd4fd85f8a11693f1800010ea2a1a833dabd06dc078c70028d09b92  m220-93
+5c8026dbde024944d1d80b4570ea2495d528e1bcacf4ae182c5c5fc4b09c90cf  m220-94
+e1500dcb465ce4cdc75dd10bf566b5bb9a9435aa1f3231d635bb5301fbd8af75  m220-95
+b30e2afef1880981d8d5a65a73d08adee43a3baf5aa09bbc8ceeaf82eac5047c  m220-96
+8891856ff67c58a70c01bd081519ff2db45a7e06e68e4b3de7cb6ba592450106  m220-97
+73373ecfbb837e6b056a85613ef719511eb47fbf7da953ac6ba6af9f274de34b  m220-98
+d12796e03496ac5d7390b1e7194e23ed41a758920ff984ec3ac0d594cf5b3fa0  m220-99
+8b8bb84eb2cbbf601a4714e2212203dd7d1619feec22a6c7c402a355dd5d1cf5  m220-100
+3b89b343b1110d426c8c8fad1ded9ac752dcc42bf162a8b2c316a7dc5e586701  m220-102
+148ff7bf649bd7e390a73162d4f8c274d0c2b39e6b67affb7a2aee75e9d24985  m220-103
+0804571db7d7119face100c0b4a889af436a82dd7c57bb9da52c5c6746f7124e  m220-104
+02577a0368a973275796e97d14f021ced32d23a927afc2e847738a50bd3d8c05  m220-105
+95838e9c1495d7120c0fd9aad892d11bfb12ad40382735fe083a29ac45707773  m220-109
 6c9b717c59f1b872029ccec93e0d795d52eb442d3e3f6919da2ded3e0bae4c5c  m264-53
 96cc1ea1b47e8acb75b1e40b33077e2bea8ee3660401e0f3e08c404be07911cd  m264-54
 a337a1a5a38b5fdb6853292a89f7731e67cb8ff9d2cf05d742f9cf1140011d0f  m264-55
@@ -620,6 +796,24 @@ f614289b2f2e7f3f1fcbaeb20ab7f4616313db87a8274b852f6a85e8e04cfe00  m521-51-79
 0af6ecbe8b54cf0839bc6e63fbab2f25c949db04c2c60d67bc0a32032df9c97a  m521-51-97
 01f1bd85679b898636534bd53fc2858d4e6a90633c6b6775675fbaa830d655f8  m521-51-98
 e8056650567ebc5a73ff2557689b748f00d63e24d4ad0ddf71e0bf2660e4d778  m521-51-99
+cc5a1d01ef88641e854944b86d2b0ef918b26b99ba0389c568779eedde533ade  m524-53
+a6b910dd3c169750589d52f34f9172d8609a748a4996473523ce1caf9f779806  m524-55
+9ab5ab3a800e212a18bd52e381fed931d523e293e8749e5bba6fa4f0187521b7  m524-56
+943d07aa14602de639284f3fb518241ec62fc6a85695a0058019f48bcceeee45  m524-57
+93856cac8d2051c6b848913a0b9a8940574202f81916daeebfd24ccdafc638c2  m524-58
+1c08d018aba4512d7d05796f569e1db7b132a589181153af4a9c8ea580b76dbc  m524-59
+171b6b229fe3076353e88a07da6c37ce2597ed13fc6325adfb57d7d4874eff94  m524-60
+41cdfb9c837077843b0aa314fafbb7437eb137b1b923485f498a50bbf99457c3  m524-61
+e17048511e0b5bf9f1d1bb5685262837f9b8fbe68fc6d82d8ed28153980139e6  m524-62
+d820585f4ebb0e82769ff0a6b40584212d74a617b239fed53aad6dc04ba7e8bc  m524-63
+ccc2da8ba258228f68d13e88a8942cf18d727cc840eea0880e0b6a6be7b52330  m524-64
+243f44cfd59910b4efc85df4218400fd8833ec0c8188223171a2cfcb85c7c4ca  m524-65
+8d0c151a36c064ef95ced83ad81f050f33e224a6844b38d6aa14b542677922ba  m524-66
+8f8aad9e0966af6435d29da6cbd7582b437cbca4c6e3e484a349aaf8ff560191  m524-67
+3b9b5d880fa8fbcbf7bd8a318e52b05279a7cd5a529ca6d103adbcf58e3da047  m524-68
+2096abb22f66daf14520b104dcb3798e9000df9a8f03cdb2c58dd0c0a44d585e  m527-54-55
+ddafaa0ea7f8db8e6a58e398a26ac5b711932ae812b3327b45e9979f5959f76e  m527-55-54
+74f7b2ccc99464146d5708890c90d2b26f5db58df5e077da93a7ee06855c8186  m527-55-58
 1443d4e4556febab794841b47d1d910625133421319d46496bbd9cd3aef31a48  m603-17
 922ed46d42682e2654c7e2f4eeba4ed124ee2ff15a6ba3e4281fbef75319db2f  m603-143
 e218176c6476a30fdf61648a6e93940ba0d475c6ff64644001f54676922733e9  m603-144
@@ -675,6 +869,53 @@ f3ddc2c8a034658c019ed41c677a116c13ea973f6b1138fd2da6f4e26b583763  m610-79
 fee1d54347245943e5d49c2754e20cded82e9cfa04e59f0b3400ce33e6f4f6c5  m610-81
 6892a73e78c358bcf1a893939d1515fb3491cbe8638ef16977e09b96b33e45f8  m610-82
 f1f7fc81b853ad69813bb5baa278aeec26a0db7a082497d92cdc5b10266e230c  m610-83
+9eee29d6968e6ebdddcd576a4b0a19106931e8b145094d8232bdad260bd4097e  m780-51-56-130
+904177512057301dab1f984f34ba55a63ae1422c19d47ef611461f7216fafc59  m780-51-57-130
+2dce60587cb8f1ef98420a78bcadf9110f7976fcf988e063d9dc5ee19b4da386  m780-51-58-130
+7f85d173af5b9d0ff6c41354160fc27cbcdecfe337040c86ac31d66bd75f63ee  m780-51-59-130
+963a11a767db3f552093fa994fa683355ffc50a7cab4069ffe740812b84f8cd1  m780-51-60-129
+9f96b3608f5a37f9ffc046771055b8f77ae0517477189c17d68869c01112035f  m780-51-64-130
+4e241de48d773dfcad4f5708d43a8de3c40e3fd20bcc95666658eeff92138c71  m780-51-65-130
+0eff0ac18302d1d17ba7ae8af7fd2ea64245053f88c4be605662aae786d7a69f  m780-51-68-130
+0b302d73a3be887729ff3ea176b153886a3714fef676d11f6ef0753d8af8b69e  m780-51-71-130
+e44d8f2764e3cf8057e330027e820604ffe393991db90406423da605d7b41cb3  m780-51-73-130
+2c91273921fdfb602f3ea94b43610ade1b6d4d3900b4cfe10a0387d20454fbf0  m780-51-74-130
+1384f341a60418ac00f81511eb17db251488c4a651816ea060d3c970d1b96c2d  m780-51-76-130
+ca44d99a647623a313b417404d372a1dcc1153c0977e7eef3e5ec037fd0a0e6c  m780-51-77-130
+b6f903649238d0a848a10d24ecd5c284c3c2491abf92c355a9b4789689e7baf5  m780-51-78-129
+cf6c391474347c10b15aed473316e1f4e31447d26cba674d5015dc79af5dc259  m780-51-82-130
+3f6fe4f13257cae64cf956bd277144566be76b712de28c95d52abafca86f2646  m780-51-83-130
+5f2849b60bda5a482563631dd4dca47d1c37676abca93189d54a139797c3080e  m780-51-84-130
+93dc2316306d9d551fd228d73dd4ec7538cf0732e1badd64951684352440ec9b  m780-51-85-130
+69acecb2a2dc44c68e107e52985ab20a6a7e193b52dc99a90fa33481edd6f016  m780-51-86-130
+ccb8b84c04afd1ed8ec0fa470bf014d642132a3f5687fc7cc331a2146658a8ae  m780-51-88-130
+85372007b156e9335d28474e6552c0728d3aaa089f7718c3ba1c953734e5b1d2  m780-51-89-130
+a21d393856c792583306437349191da49da7c8cee134aa7ebdd77ff0edca9634  m780-51-90-130
+cffec63a4b14a4e1374298e34d9cdf774bedd260b355349449513a3c667b5975  m780-51-91-130
+2cfee37a14e8f0e221616c97fa72a40721516ded0cefb3007effb6121b912f85  m780-51-92-130
+41c153ce665987532b6854438d9fe79ac0be86a6308bf159f305f78f839fed6f  m780-51-93-130
+9dc53052bdd9c68f624553543d26534cf3d44246f55982f4cdb179991a22c2c3  m780-51-94-130
+879716abebe2dbbbb723d409d7c9b019929d88b5bd7f9014abda3f305b1de23a  m780-51-95-130
+5273ac3831ac8de20322c59ab5e5d698560e582a6d34062a71aada16a4ed4a8c  m780-51-96-130
+42c58bd42cea6c9e4f5b120c269f9b21aeec3960f3d5aeeaeda6d32d7196b418  m780-51-97-130
+b25885596d634ad39a280eb36ecbef6dbc67dbd58943bb36065f0eae4130fa0e  m780-51-98-129
+85f65b5e578b82814df4e87547a8c3c31144232f8728017225cff9baebc87848  m780-51-99-130
+089ff483d03111441bc3927ecbff4be3d603afd7626e28edef9b921a849e888a  m780-51-100-130
+0a31145bb9f127e8f1f351c4b4e02e99cd0bacc77e06da39321a8ff75891416b  m780-51-101-130
+ee0d70c1fb63b5f74f88676798addb4ce2ae4c7a008b6c824dddddd154218638  m780-51-102-130
+cf1bc30ad25de58d3dbdbeba75de79e43b1fb34f7f5f42934eda291585d7c9d6  m780-51-103-130
+ec042c2c5f80767cdb3b86290391917f8a753e468d997b150b1ec3489aa33778  m780-51-104-130
+dcf1685b23bff0b6597b2b008965f8e46735221bd2d68bf3b8ab71fbaa3ceb61  m780-51-105-130
+35cad39111eedade0c497fb2b2c16e97d2c9a5eb4f6720603fe41daf41a7f4c7  m780-51-106-130
+8e508f7f61109c8df3a210cb947da7d78264b930032542f8e740cdd4aedf1833  m780-51-107-130
+d61a0c54bc33f41442a9bca115152e65fc2b365b47bc61f5dec28dd5abcc55eb  m780-51-108-130
+d4d3ce25b176efd6e051af04015c47f7791bb6470778c6312b6c1239089eff8e  m780-51-109-129
+1213db8c776bde12a818efb961fa6bbe73097a3809c412de342402660cd2b47d  m780-51-110-129
+c0d4663bedc03d1bdcb2ad516b3325217258caaca6d8878cb8db867dd665614d  m780-51-111-129
+99afe95f25200b990d79b13642e8ad7e8053a811a5730e97578060bb99add095  m780-51-113-129
+4ac2ac207c23f15d56cddaacd2f899be71eb74e4ef01c06f05ebcd26b12f3a98  m780-51-114-129
+8f8632d499108b950d6f9dce2ae37b9cdd19a8d7243d741d9d4f26d16402fba6  m780-51-115-129
+63871fd2184d78b1b36d96b3118d588ca673a23ac46df8d01e2e4cafc4034fd8  m780-51-125-129
 c561d859a0e7b44cef6e44dc8f2aaa88ee077653e0a460c48c2f57d398de2b7d  m830-58
 73a4911d37a5425167f4638b36ba983c0452d2f6ce507837d4b975e57352d46b  m830-59
 6a2882cd781a26f5ca2d6e2a1c9705e73b6997899e00af5c3929c6c1d92c804f  m830-60
