@@ -8,18 +8,26 @@ To our knowledge, this is the **first public Massachusetts-focused Lean project*
 
 ## What has been proved?
 
-**Snapshot of December 22, 2026 · Batch 29 · Lean 4.24.0**
+**Snapshot of December 23, 2026 · Batch 31 · Lean 4.24.0**
 
 | Source | Units with a proof | Coverage | Pending | Text records linked to proofs |
 |---|---:|---:|---:|---:|
 | Constitution | 223 / 233 | 95.71% | 10 | 223 / 233 |
-| General Laws | 614 / 615 | 99.84% | 1 | 1,051 / 24,620 |
-| Regulations | 1,486 / 1,488 | 99.87% | 2 | 1,655 / 18,133 |
-| **All three** | **2,323 / 2,336** | **99.44%** | **13** | **2,929 / 42,986** |
+| General Laws | 614 / 615 | 99.84% | 1 | 1,068 / 24,620 |
+| Regulations | 1,487 / 1,488 | 99.93% | 1 | 1,681 / 18,133 |
+| **All three** | **2,324 / 2,336** | **99.49%** | **12** | **2,972 / 42,986** |
 
-A unit is a statutory chapter, a regulatory chapter, or one constitutional entry in the snapshot. A unit counts once when at least one substantive proposition or worked example is linked to its text and checked in Lean. [Each of these 2,323 units](data/coverage.csv) has at least one theorem linked only to that unit. Other theorems connect multiple units.
+A unit is a statutory chapter, a regulatory chapter, or one constitutional entry in the snapshot. A unit counts once when at least one substantive proposition or worked example is linked to its text and checked in Lean. [Each of these 2,324 units](data/coverage.csv) has at least one theorem linked only to that unit. Other theorems connect multiple units.
 
-**6.81% of nonempty text records have a direct proof link.** Whole-provision semantic review is a separate milestone. No provision has yet passed that review. The inventory includes historical material, headings and notes. The project makes no claim that every current Massachusetts law has been collected or verified.
+**6.91% of nonempty text records have a direct proof link.** Whole-provision semantic review is a separate milestone. No provision has yet passed that review. The inventory includes historical material, headings and notes. The project makes no claim that every current Massachusetts law has been collected or verified.
+
+**Additional regulations.** A separate collection contains 675 files or extracts, including alternative editions and supporting materials. We linked 94 agency files to 140 additional checked propositions. [Browse these results](PROGRESS.md#additional-regulations). The chapter percentages and text links above use the original snapshot. The build total includes both collections.
+
+## Can a class number survive a change of edition?
+
+[950 CMR 65.00](https://www.mass.gov/regulations/950-CMR-6500-classification-of-goods-and-services) referred to the Nice classification for the former chapter 110B. Compare three services in [WIPO’s eighth edition, PDF p. 32](https://www.wipo.int/export/sites/www/classifications/nice/en/pdf/8_alphabetical_list.pdf#page=32) and [ninth edition, PDF p. 34](https://www.wipo.int/documents/d/classification-nice/docs-en-9engp1.pdf#page=34). Legal services moved from class 42 to 45. Software development stayed in 42 and protective security stayed in 45. [Lean shows why no conversion based solely on the old number can work](v5/nice30/Nice.lean#L4-L77). The model tests two edition inputs. [The 2006 act](https://malegislature.gov/Laws/SessionLaws/Acts/2006/Chapter195) repealed chapter 110B and protected pending matters.
+
+For a separate fee test, keep the [Massachusetts filing rate](https://www.mass.gov/doc/950-cmr-62-trademark-administration-general-provisions-and-definitions/download#page=4) at $50 per class. Replace only the [state table](https://www.sec.state.ma.us/divisions/corporations/filing-by-subject/trademarks/corporations-about-trademarks.htm) with the ninth edition. For a single mark used for legal services and software development, the modeled fee rises from $50 to $100. For legal and protective security services, it falls from $100 to $50. [The proof](v5/nice30/Nice.lean#L80-L157) also shows when the fee stays the same despite a changed class. [Chapter 110H, §10](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter110H/Section10) qualifies conformity to the federal classification by practicability. The substitution is hypothetical.
 
 ## How many members sit on an area board?
 
@@ -73,12 +81,12 @@ Other examples include [the age of caregiver authorization witnesses](v5/accrual
 | [Inventory](data/inventory.csv) | 45,338 records | 42,986 have text. 2,352 are empty, including status entries. |
 | [Initial translation](v3/stats.json) | 42,100 records with candidates | The other nonempty records comprise 784 text-only and 102 quarantined records. |
 | [Generated Lean](v3/checked.csv) | 364 modules, 500,079 segments | 315,479 segments contain candidate rules. Generated tests use synthetic facts. |
-| [Topic proofs](PROGRESS.md) | 3,030 distinct registered theorems | 3,714 distinct source–theorem pairs, with assumptions and scope. |
-| [Technical verification](VERIFY.md) | 369 modules, 6,383 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
+| [Topic proofs](PROGRESS.md) | 3,145 distinct registered theorems | 3,947 distinct source–theorem pairs, with assumptions and scope. |
+| [Technical verification](VERIFY.md) | 384 modules, 6,638 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
 
 For a searchable offline view, download the repository, extract it and open [the HTML index](data/index.html). It contains the linked source texts and Lean declarations. Many explanatory notes are in Chinese. For a machine-readable breakdown see [the progress report](PROGRESS.md).
 
-The open items include a repeal index in chapter 282, a preamble in 252 CMR 1 and an external classification in 950 CMR 65. Eight constitutional headings and two notes remain in the denominator. No exhaustive all-pairs conflict search has been performed.
+The open items include a repeal index in chapter 282 and a preamble in 252 CMR 1. Eight constitutional headings and two notes remain in the denominator. No exhaustive all-pairs conflict search has been performed.
 
 This research snapshot is unofficial. Check the applicable official version and the assumptions of each model before drawing legal conclusions.
 

@@ -56,7 +56,7 @@ def main():
     assert indexed == present
     print("Generated Lean module hashes verified", len(generated))
 
-    expected = [(19, 24, 18, 219, 3479), (428, 478, 366, 234, 3698), (743, 795, 625, 245, 3965), (1057, 1111, 940, 259, 4280), (1383, 1448, 1260, 275, 4603), (1395, 1461, 1274, 276, 4617), (1697, 1776, 1604, 289, 4947), (1970, 2072, 1903, 304, 5247), (2209, 2342, 2188, 318, 5541), (2323, 2546, 2395, 331, 5748), (2323, 2805, 2701, 347, 6054), (2323, 2918, 2910, 360, 6263), (2323, 2929, 3030, 369, 6383)]
+    expected = [(19, 24, 18, 219, 3479), (428, 478, 366, 234, 3698), (743, 795, 625, 245, 3965), (1057, 1111, 940, 259, 4280), (1383, 1448, 1260, 275, 4603), (1395, 1461, 1274, 276, 4617), (1697, 1776, 1604, 289, 4947), (1970, 2072, 1903, 304, 5247), (2209, 2342, 2188, 318, 5541), (2323, 2546, 2395, 331, 5748), (2323, 2805, 2701, 347, 6054), (2323, 2918, 2910, 360, 6263), (2323, 2929, 3030, 369, 6383), (2324, 2972, 3145, 373, 6498), (2324, 2972, 3145, 384, 6638)]
     for n, target in enumerate(expected, 17):
         data = list(rows(ROOT/"history"/f"batch{n}.csv"))
         for r in data:
@@ -66,7 +66,7 @@ def main():
         assert result == target[:3], (n,result)
         print("Batch", n, "groups, linked records, registered theorems", result)
     assert {(r["id"],r["theorem"]) for r in data} == {(r["id"],r["theorem"]) for r in rows(BATCH/"evidence.csv")}
-    assert len({(r["id"],r["theorem"]) for r in data}) == 3714
+    assert len({(r["id"],r["theorem"]) for r in data}) == 3947
 
     by_group = {}
     by_proof = {}
@@ -90,7 +90,7 @@ def main():
             assert r["theorem"] in compiled
         by_group.setdefault(k,set()).add(r["theorem"])
         by_proof.setdefault(r["theorem"],set()).add(k)
-    assert len(evidence) == 3716 and len(by_proof) == 3030 and len(by_group) == 2323
+    assert len(evidence) == 3949 and len(by_proof) == 3145 and len(by_group) == 2324
     status = Counter(single=0, shared=0, pending=0)
     for r in rows(BATCH/"coverage.csv"):
         proofs = by_group.get(r["chapter"],set())
@@ -99,16 +99,32 @@ def main():
         assert r["status"] == category and int(r["proofs"]) == len(proofs)
         assert int(r["single"]) == singles
         status[category] += 1
-    assert status == {"single":2323,"shared":0,"pending":13}
+    assert status == {"single":2324,"shared":0,"pending":12}
     all_modules = list((ROOT/"v5").glob("*/*.lean"))
-    assert len(all_modules) == 369
+    assert len(all_modules) == 384
     if compiled is not None:
-        assert len(compiled)==6383
+        assert len(compiled)==6638
         module_rows=list(rows(verified.parent/"modules.csv"))
         assert len(module_rows)==len(all_modules)
         for r in module_rows:
             assert digest(ROOT/"v5"/r["folder"]/r["module"]) == r["sha256"]
         print("Verified all registered names against the local Lean build.")
+    import re
+    addenda = {}
+    document_keys = set()
+    for path in all_modules:
+        source = path.read_text(encoding="utf-8")
+        for hit in re.finditer(r"^--% (.*)\ntheorem (\w+)", source, re.M):
+            key, cite, claim, limit = map(str.strip, hit[1].split("|"))
+            assert key and cite and claim and limit
+            document_keys.add(key)
+            name = re.findall(r"^namespace (\S+)", source[:hit.start()], re.M)[-1] + "." + hit[2]
+            assert name not in addenda and name not in by_proof
+            if compiled is not None:
+                assert name in compiled
+            addenda[name] = key
+    assert len(document_keys) == 94 and len(addenda) == 140
+    print("Additional regulatory files and linked theorems", len(document_keys), len(addenda))
     print("Coverage", dict(status), "evidence rows", len(evidence))
 
 if __name__ == "__main__":

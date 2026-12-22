@@ -47,8 +47,8 @@ for(const b of list.children){
   ++links
  }
 }
-assert.equal(links,3716)
-for(const [g,counts] of Object.entries({"": [2336, 2323, 2323, 0, 13], "gl": [615, 614, 614, 0, 1], "cmr": [1488, 1486, 1486, 0, 2], "const": [233, 223, 223, 0, 10]})){
+assert.equal(links,3949)
+for(const [g,counts] of Object.entries({"": [2336, 2324, 2324, 0, 12], "gl": [615, 614, 614, 0, 1], "cmr": [1488, 1487, 1487, 0, 1], "const": [233, 223, 223, 0, 10]})){
  kind.value=g
  for(const [i,v] of ['','yes','solo','shared','no'].entries()){
   status.value=v;status.events.input()
