@@ -1,4 +1,4 @@
-# Progress through batch 23
+# Progress through batch 24
 
 [English overview](README.md) · [中文说明](README.zh-CN.md)
 
@@ -15,19 +15,20 @@ The table counts only groups with a named proof in the corresponding register. T
 | 21 | 1,383 | 1,448 | 1,260 | 275 | 4,603 |
 | 22 | 1,395 | 1,461 | 1,274 | 276 | 4,617 |
 | 23 | 1,697 | 1,776 | 1,604 | 289 | 4,947 |
+| 24 | 1,970 | 2,072 | 1,903 | 304 | 5,247 |
 
 The first count of 2,331 units treated the ten articles of General Laws chapter 106 as separate chapters and collapsed 29 whole-chapter regulatory records into 15 titles. The [recount script](verify_snapshot.py) groups entries by their complete chapter path. Historical counts above use the corrected keys. [Registers by batch](history/) allow the calculation to be repeated.
 
-Relative to batch 22, the register now covers 302 additional groups and 315 additional source records. The topic library grew by 13 modules and 330 named proofs. 2,024 evidence rows represent 2,022 unique source–theorem pairs.
+Relative to batch 22, the register now covers 575 additional groups and 611 additional source records. The topic library grew by 28 modules and 630 named proofs. 2,368 evidence rows represent 2,366 unique source–theorem pairs.
 
 ## Remaining work
 
 | Scope | Single-group theorem available | Only shared proofs | No registered proof |
 |---|---:|---:|---:|
-| General Laws | 244 | 160 | 211 |
-| CMR | 953 | 117 | 418 |
+| General Laws | 283 | 169 | 163 |
+| CMR | 1,168 | 127 | 193 |
 | Constitution | 52 | 171 | 10 |
-| **Total** | 1,249 | 448 | 639 |
+| **Total** | 1,503 | 467 | 366 |
 
 - Review the pending chapters and prioritize substantive conditions, exceptions and legal consequences. The ten constitutional entries are eight headings and two notes. Keep them visible in the inventory.
 - Check each shared proof against the facts and exceptions of every linked provision. Strengthen individual worked examples into more general statements where appropriate.
@@ -36,6 +37,6 @@ Relative to batch 22, the register now covers 302 additional groups and 315 addi
 
 ## 进度说明
 
-第 17 批开始逐项登记法源和定理。历史数字统一按章重算。与第 22 批相比，新增 302 个有证明的分组、315 个直接关联原文、330 个具名证明。登记了 1,604 个不同定理。整条语义验收仍为零。
+第 17 批开始逐项登记法源和定理。历史数字统一按章重算。与第 22 批相比，新增 575 个有证明的分组、611 个直接关联原文、630 个具名证明。登记了 1,903 个不同定理。整条语义验收仍为零。
 
 [按组核对](data/coverage.csv) · [逐命题证据](data/evidence.csv) · [本地复验](VERIFY.md)
