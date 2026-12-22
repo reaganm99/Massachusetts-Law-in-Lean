@@ -8,20 +8,51 @@ To our knowledge, this is the **first public Massachusetts-focused Lean project*
 
 ## What has been proved?
 
-**Snapshot of December 23, 2026 · Batch 34 · Lean 4.24.0**
+**Snapshot of December 23, 2026 · Batch 37 · Lean 4.24.0**
 
 | Source | Units with a proof | Coverage | Pending | Text records linked to proofs |
 |---|---:|---:|---:|---:|
 | Constitution | 223 / 233 | 95.71% | 10 | 223 / 233 |
-| General Laws | 614 / 615 | 99.84% | 1 | 1,068 / 24,620 |
-| Regulations | 1,487 / 1,488 | 99.93% | 1 | 1,681 / 18,133 |
-| **All three** | **2,324 / 2,336** | **99.49%** | **12** | **2,972 / 42,986** |
+| General Laws | 614 / 615 | 99.84% | 1 | 1,097 / 24,620 |
+| Regulations | 1,487 / 1,488 | 99.93% | 1 | 1,687 / 18,133 |
+| **All three** | **2,324 / 2,336** | **99.49%** | **12** | **3,007 / 42,986** |
 
 A unit is a statutory chapter, a regulatory chapter, or one constitutional entry in the snapshot. A unit counts once when at least one substantive proposition or worked example is linked to its text and checked in Lean. [Each of these 2,324 units](data/coverage.csv) has at least one theorem linked only to that unit. Other theorems connect multiple units.
 
-**6.91% of nonempty text records have a direct proof link.** Whole-provision semantic review is a separate milestone. No provision has yet passed that review. The inventory includes historical material, headings and notes. The project makes no claim that every current Massachusetts law has been collected or verified.
+**7.00% of nonempty text records have a direct proof link.** Whole-provision semantic review is a separate milestone. No provision has yet passed that review. The inventory includes historical material, headings and notes. The project makes no claim that every current Massachusetts law has been collected or verified.
 
-**Additional regulations.** A separate collection contains 675 files or extracts, including alternative editions and supporting materials. We linked 498 agency files to 641 additional checked propositions. [Browse these results](PROGRESS.md#additional-regulations). The chapter percentages and text links above use the original snapshot. The build total includes both collections.
+**Additional regulations.** A separate collection contains 675 files or extracts, including alternative editions and supporting materials. We linked 609 agency files to 874 additional checked propositions. [Browse these results](PROGRESS.md#additional-regulations). The chapter percentages and text links above use the original snapshot. The build total includes both collections.
+
+## Does exactly 1.5% count?
+
+For affordable housing, [G.L. c. 40B, §20](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40B/Section20) includes land shares of **1.5% or more**. [760 CMR 56.03(3)(b)](https://www.mass.gov/regulations/760-CMR-5600-comprehensive-permit-low-or-moderate-income-housing) introduces its calculation with **more than 1.5%**. The [state calculation guide](https://www.mass.gov/doc/guidelines-for-calculating-general-land-area-minimum-0/download#page=1) reproduces the latter wording.
+
+| Eligible land | Net land | Exact share | Statutory wording | Regulatory wording |
+|---:|---:|---:|---|---|
+| 30 acres | 2,000 acres | 1.5% | Meets threshold | Below required share |
+| 30.01 acres | 2,000 acres | 1.5005% | Meets threshold | Meets threshold |
+
+[The Lean model](v5/zoning37/Housing.lean#L212-L233) holds the acreage definitions constant and tests how each comparison affects the same [§23](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40B/Section23) decision rule. Assume 900 eligible units out of 10,000, one acre of qualifying annual construction, an unreasonable denial and no independent basis for consistency with local needs. Only the first row changes the modeled result. A display rounded to 1.50% cannot distinguish these cases. This isolates a wording difference without deciding how a court would reconcile the texts.
+
+## Can a new legal argument justify a second hearing?
+
+Suppose a taxpayer has already had a pre-assessment conference. At the abatement stage, the taxpayer asks to raise a legal issue that was never discussed. All the facts and precedents were available at the first conference. Assume a timely application, a possible adverse decision and no other procedural obstacle.
+
+Two adjacent paragraphs of [G.L. c. 62C, §37](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIX/Chapter62C/Section37) describe a hearing on request. The second adds conditions after a prior hearing and names new facts or legal precedent. The [Department of Revenue's explanation of the amendment](https://www.mass.gov/technical-information-release/tir-03-18-changes-to-gl-c-62c-contained-in-the-fiscal-year-2004-budget) describes this as a prerequisite. [830 CMR 62C.37.1(7)](https://www.mass.gov/regulations/830-CMR-62c371-abatements) and [AP 627](https://www.mass.gov/administrative-procedure/ap-627-applications-for-abatement) also mention a new issue that was never considered.
+
+[One proof](v5/advance37/Review37.lean) shows what happens if each statutory paragraph is treated as sufficient on its own. The broader one then controls every result. [A second proof](v5/hearings37/Hearing37.lean) compares the narrower paragraph with the regulation. Their lists of grounds differ exactly when the new issue stands alone after a prior hearing. Whether a particular argument qualifies as a new issue remains a question of interpretation. Failure to meet a sufficient condition does not establish a prohibition.
+
+## What if seven of 125 gas meters fail?
+
+In the [Massachusetts sampling table, page 7](https://www.mass.gov/doc/220-cmr-3600-12-11-20/download#page=7), a lot of 1,201 to 3,200 new meters calls for a sample of 125. Six defective meters is the maximum for acceptance. Eight is the minimum that requires rejection under the table. **Seven exceeds the first threshold and falls short of the second.**
+
+[Lean checks all eleven rows](v5/defects36/MeterPlan.lean) and identifies exactly one such combination of row and count. The note counts defective meters, so a meter with two defects still counts once. The gap concerns the two numerical tests alone. Section 36.05 addresses lots that are not accepted, and §36.08(6)(c) separately addresses critical defects. Seven does not authorize acceptance.
+
+## How many months enter a penalty comparison?
+
+An [expired February 2026 amendment](https://www.mass.gov/regulations/830-CMR-62c16b1-advance-payments-of-sales-and-use-tax-and-room-occupancy-excise-emergency-regulation-expired) compares assessed penalties with a hypothetical twelve months of zero advance payments. Under the [ordinary formula in §(6)(a)–(c)](https://www.mass.gov/regulations/830-CMR-62c16b1-advance-payments-of-sales-and-use-tax-and-room-occupancy-excise), increasing a timely advance cannot increase the penalty when tax obligations are fixed. [Lean proves](v5/hardship36/Hardship36.lean) that the strict comparison cannot succeed if both sides use the same twelve months and there are no other adjustments.
+
+Using a longer assessment period changes the answer. In a hypothetical ledger, thirteen months yield $1,200 against a twelve-month benchmark of $600. If $900 of the penalties has been paid, the $600 difference exceeds the $300 outstanding balance. The example tests whether the difference and the cap can both apply literally. It leaves the agency's interpretation, separate evidence of hardship and discretion over relief open.
 
 ## Can a fuel surcharge formula give a negative number?
 
@@ -36,6 +67,8 @@ The regulation makes use of the surcharge voluntary. The model assumes no interm
 In [830 CMR 63.38.2(3)(b)4, Example 2](https://www.mass.gov/regulations/830-CMR-63382-apportionment-of-income-of-airlines), the Massachusetts Department of Revenue gives two answers for the same share of $20 million in flight payroll. The prose assigns **$12,088,000** to Massachusetts. The calculation uses **$12,084,000**. The $4,000 difference concerns a worked example, not a tax bill.
 
 The [three Lean proofs](v5/taxB33/Apportion.lean#L14-L44) start with the aircraft values and departure counts in Example 1. The weighted share is exactly (90/240) × (1,000/2,000) + (150/240) × (800/1,200) = 29/48. Rounding to the nearest basis point gives 60.42%, which reproduces the calculation. The prose uses 60.44%. Without intermediate rounding the allocated amount lies between $12,083,333 and $12,083,334. We test a rounding convention without assuming it is required.
+
+**Why checking only the final answer misses the discrepancy.** Add $10 million of Massachusetts nonflight payroll and divide by $45 million of total payroll. Both figures give **0.4908** to four decimal places. In fact, [every whole-dollar amount from $12,083,750 through $12,088,249](v5/flight36/Flight36.lean) gives that result when ties round up. The two figures separate at five places, 0.49076 and 0.49084. Keeping 29/48 exact until the last step gives 53/108, which rounds to **0.4907** at four places.
 
 ## Which two numbers go into a readability score?
 
@@ -105,8 +138,8 @@ Other examples include [the age of caregiver authorization witnesses](v5/accrual
 | [Inventory](data/inventory.csv) | 45,338 records | 42,986 have text. 2,352 are empty, including status entries. |
 | [Initial translation](v3/stats.json) | 42,100 records with candidates | The other nonempty records comprise 784 text-only and 102 quarantined records. |
 | [Generated Lean](v3/checked.csv) | 364 modules, 500,079 segments | 315,479 segments contain candidate rules. Generated tests use synthetic facts. |
-| [Topic proofs](PROGRESS.md) | 3,145 distinct registered theorems | 3,947 distinct source–theorem pairs, with assumptions and scope. |
-| [Technical verification](VERIFY.md) | 421 modules, 7,139 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
+| [Topic proofs](PROGRESS.md) | 3,245 distinct registered theorems | 4,117 distinct source–theorem pairs, with assumptions and scope. |
+| [Technical verification](VERIFY.md) | 448 modules, 7,472 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
 
 For a searchable offline view, download the repository, extract it and open [the HTML index](data/index.html). It contains the linked source texts and Lean declarations. Many explanatory notes are in Chinese. For a machine-readable breakdown see [the progress report](PROGRESS.md).
 

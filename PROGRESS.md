@@ -1,4 +1,4 @@
-# Progress through batch 34
+# Progress through batch 37
 
 [English overview](README.md) · [中文说明](README.zh-CN.md)
 
@@ -26,10 +26,13 @@ The table counts only groups with a named proof in the corresponding register. T
 | 32 | 2,324 | 2,972 | 3,145 | 396 | 6,812 |
 | 33 | 2,324 | 2,972 | 3,145 | 407 | 6,977 |
 | 34 | 2,324 | 2,972 | 3,145 | 421 | 7,139 |
+| 35 | 2,324 | 2,972 | 3,145 | 431 | 7,281 |
+| 36 | 2,324 | 2,972 | 3,145 | 441 | 7,367 |
+| 37 | 2,324 | 3,007 | 3,245 | 448 | 7,472 |
 
 The first count of 2,331 units treated the ten articles of General Laws chapter 106 as separate chapters and collapsed 29 whole-chapter regulatory records into 15 titles. The [recount script](verify_snapshot.py) groups entries by their complete chapter path. Historical counts above use the corrected keys. [Registers by batch](history/) allow the calculation to be repeated.
 
-Relative to batch 22, the register now covers 929 additional groups and 1,511 additional source records. The topic library grew by 145 modules and 2,522 named proofs. 3,949 evidence rows represent 3,947 unique source–theorem pairs.
+Relative to batch 22, the register now covers 929 additional groups and 1,546 additional source records. The topic library grew by 172 modules and 2,855 named proofs. 4,119 evidence rows represent 4,117 unique source–theorem pairs.
 
 ## Remaining work
 
@@ -49,13 +52,36 @@ Relative to batch 22, the register now covers 929 additional groups and 1,511 ad
 
 未登记的 12 组包括 8 个宪法标题、2 条注记、第 282 章的废止索引和 252 CMR 1.00 的序言。
 
-第 17 批开始逐项登记法源和定理。历史数字统一按章重算。与第 22 批相比，新增 929 个有证明的分组、1,511 个直接关联原文、2,522 个具名证明。登记了 3,145 个不同定理。整条语义验收仍为零。
+第 17 批开始逐项登记法源和定理。历史数字统一按章重算。与第 22 批相比，新增 929 个有证明的分组、1,546 个直接关联原文、2,855 个具名证明。登记了 3,245 个不同定理。整条语义验收仍为零。
 
 [按组核对](data/coverage.csv) · [逐命题证据](data/evidence.csv) · [本地复验](VERIFY.md)
 
+## Two texts of the same rule · 同一规定的两个版本
+
+For physician review under 452 CMR 9.03(2), the stored [agency webpage](https://www.mass.gov/regulations/452-CMR-900-other-agency-administrative-proceedings) ends a sentence at “receipt”. The [agency PDF on page 1](https://www.mass.gov/doc/452-cmr-900-adjudicatory-procedures-for-departmental-administrative-hearings/download#page=1) continues with “of a documented request for review.” [The model](v5/labor36/Labor36.lean) keeps the request date separate from the documented receipt date. When the latter is unknown, it leaves the decision deadline unconfirmed. Parallel sources can change what a model can infer even when the number of days is unchanged.
+
+医师申请复核时，留存网页第 9.03(2) 项写到“收到”就结束，PDF 第一页还说明收到的是附有文件的复核申请。模型区分提出请求与收到有文件支持的申请。收件日缺证时，认定期限保留未确认。这个例子也说明，即使两版都写三十日，仍须对照起算事件。
+
+
+## Supplemental files still open · 未登记补件
+
+The 66 files below have no separate theorem in the supplemental register. Each file appears once. Parallel texts may still contain differences. 本表按文件去重。平行版本仍可能存在文本差异，未登记不表示没有规则。
+
+| Review category | 核查分类 | Files · 件数 |
+|---|---|---:|
+| Parallel versions, translations or older editions | 平行版本、译本或旧版 | 9 |
+| Drafts or repealed texts | 草案或已废止文本 | 7 |
+| Building code chapters marked as having no amendments | 标明无修订的建筑规范章节 | 13 |
+| Index, map, purpose, report, reservation or no rules on file | 目录、地图、目的、报告、保留条或无规章 | 7 |
+| Severability provisions pending separate analysis | 可分性条款待分析 | 4 |
+| Incorporation, external standards or targeted amendments pending analysis | 规范援引、外部标准或局部修订待分析 | 12 |
+| Scan awaiting verified transcription | 扫描件待核录 | 1 |
+| Secondary sources held apart | 二手来源另置 | 13 |
+
+
 ## Additional regulations
 
-**498 supplemental agency files · 641 checked propositions.** The separate source collection has 662 agency items and 13 secondary items. It contains full documents, portions, amendments, older editions and other material. This count records files used in models. It cannot establish the number of current chapters. Links point to the first result for each file. Search the module by key for the rest.
+**609 supplemental agency files · 874 checked propositions.** The separate source collection has 662 agency items and 13 secondary items. It contains full documents, portions, amendments, older editions and other material. This count records files used in models. It cannot establish the number of current chapters. Links point to the first result for each file. Search the module by key for the rest.
 
 **补充规章索引**。每行按文件去重，左列链接机关来源，右列链接首个命题。可在源码内用文件编号查找其余证明。版本、条件和例外请对照原件复核。这里没有将未建模的附件或二手来源计为证明。
 
@@ -182,7 +208,7 @@ Relative to batch 22, the register now covers 929 additional groups and 1,511 ad
 | [220 CMR 28.04(1)](https://www.mass.gov/files/220_cmr_28.00.pdf) | m220-71 | 1 | [MA.Accounts34.status](v5/energy34/Accounts.lean#L29) |
 | [220 CMR 29.05(2)–(3)](https://www.mass.gov/files/220_cmr_29.00.pdf) | m220-72 | 1 | [MA.Accounts34.moved](v5/energy34/Accounts.lean#L37) |
 | [220 CMR 31.02–31.03](https://www.mass.gov/files/220_cmr_31.00.pdf) | m220-73 | 1 | [MA.Accounts34.clipped](v5/energy34/Accounts.lean#L44) |
-| [220 CMR 36.08(2)(b),(3)(b)–(c),(4)(b),(e)](https://www.mass.gov/doc/220-cmr-3600-12-11-20/download) | m220-74 | 3 | [MA.Accounts34.countUnit](v5/energy34/Accounts.lean#L52) |
+| [220 CMR 36.08(1)(d)–(e),(2)(b),(3)(c),(7)](https://www.mass.gov/doc/220-cmr-3600-12-11-20/download) | m220-74 | 30 | [MA.MeterCounts36.accounting](v5/defects36/MeterCounts.lean#L14) |
 | [220 CMR 45.03(4)](https://www.mass.gov/doc/220-cmr-4500-12-24-21/download) | m220-75 | 1 | [MA.Accounts34.interim](v5/energy34/Accounts.lean#L78) |
 | [220 CMR 50.00 General Instructions 5](https://www.mass.gov/files/220_cmr_50.00.pdf) | m220-76 | 1 | [MA.Books34.classification](v5/energy34/Books.lean#L8) |
 | [220 CMR 51.03(3)(b)2](https://www.mass.gov/files/220_cmr_51.00.pdf) | m220-77 | 1 | [MA.Books34.netLoss](v5/energy34/Books.lean#L21) |
@@ -242,6 +268,7 @@ Relative to batch 22, the register now covers 929 additional groups and 1,511 ad
 | [452 CMR 7.04(1)–(2)](https://www.mass.gov/regulations/452-CMR-700-practices-by-insurers) | m452-55 | 2 | [MA.Review31.activePriority](v5/labor31/Review31.lean#L39) |
 | [452 CMR 8.03–8.05](https://www.mass.gov/regulations/452-CMR-800-office-of-investigations) | m452-56 | 3 | [MA.Review31.orderVsFine](v5/labor31/Review31.lean#L55) |
 | [452 CMR 9.02(1)–(3)](https://www.mass.gov/regulations/452-CMR-900-other-agency-administrative-proceedings) | m452-57 | 2 | [MA.Review31.transit](v5/labor31/Review31.lean#L69) |
+| [452 CMR 9.03(2)](https://www.mass.gov/doc/452-cmr-900-adjudicatory-procedures-for-departmental-administrative-hearings/download) | m452-57-51 | 22 | [MA.Labor36.documentedClock](v5/labor36/Labor36.lean#L52) |
 | [521 CMR 1.2](https://www.mass.gov/doc/521-cmr-100-authority-2006-pdf/download) | m521-51-53 | 1 | [MA.Scope32.carry](v5/access32/Scope32.lean#L19) |
 | [521 CMR 2.3.2](https://www.mass.gov/doc/521-cmr-200-purpose-and-scope-2006-pdf/download) | m521-51-54 | 2 | [MA.Scope32.excessDays](v5/access32/Scope32.lean#L25) |
 | [521 CMR 3.3.1(b)](https://www.mass.gov/doc/521-cmr-300-jurisdiction-2006-pdf/download) | m521-51-55 | 2 | [MA.Scope32.maintenance](v5/access32/Scope32.lean#L32) |
@@ -337,6 +364,7 @@ Relative to batch 22, the register now covers 929 additional groups and 1,511 ad
 | [603 CMR 53.02 In-school Suspension](https://www.doe.mass.edu/lawsregs/603cmr53.html) | m603-171 | 1 | [MA.Plans31.activityDays](v5/schools31/Plans.lean#L36) |
 | [603 CMR 54.03(3)(a)–(b)](https://www.doe.mass.edu/lawsregs/603cmr54.html) | m603-172 | 1 | [MA.Plans31.receiptDelay](v5/schools31/Plans.lean#L45) |
 | [603 CMR 55.03(2)(c), 55.04](https://www.doe.mass.edu/lawsregs/603cmr55.html) | m603-173 | 1 | [MA.Plans31.localTargets](v5/schools31/Plans.lean#L54) |
+| [603 CMR 56.01、56.02(1)](https://www.doe.mass.edu/lawsregs/603cmr56.html) | m603-174 | 4 | [MA.Transition36.carryNotCreate](v5/transition36/Transition36.lean#L17) |
 | [603 CMR 57.03(3)–(4), 57.06(1)](https://www.doe.mass.edu/lawsregs/603cmr57.html) | m603-175 | 2 | [MA.Plans31.endorsement](v5/schools31/Plans.lean#L65) |
 | [605 CMR 2.01–2.02](https://mblc.state.ma.us/about-us/laws-and-regulations/605cmr2.php) | m605-66 | 2 | [MA.Library31.memberRoute](v5/licensing31/Library31.lean#L13) |
 | [605 CMR 3.03](https://mblc.state.ma.us/about-us/laws-and-regulations/605cmr3.php) | m605-72 | 1 | [MA.Library31.historicFees](v5/licensing31/Library31.lean#L21) |
@@ -362,6 +390,7 @@ Relative to batch 22, the register now covers 929 additional groups and 1,511 ad
 | [610 CMR 14.03(2)–(3)](https://www.mass.edu/bhe/documents/Final%20610%20CMR%2014.00%20%2826JUL21%29.pdf) | m610-81 | 1 | [MA.HigherEd31.parties](v5/licensing31/HigherEd31.lean#L84) |
 | [610 CMR 15.03 学生选择](https://www.mass.edu/bhe/documents/CLEAN%20Final__610%20CMR%2015_MAIPSE%20Regulations__Adopted%204.8.25.pdf) | m610-82 | 2 | [MA.HigherEd31.ageBreak](v5/licensing31/HigherEd31.lean#L90) |
 | [610 CMR 16.04](https://www.mass.edu/bhe/documents/610-CMR-16.00-Published-Feb2026.pdf) | m610-83 | 2 | [MA.HigherEd31.limitingRun](v5/licensing31/HigherEd31.lean#L100) |
+| [700 CMR 9.03(1)(l)、9.04(2)(o)](https://www.mass.gov/doc/700-cmr-9-driving-on-state-highways/download) | m720-54-80 | 1 | [MA.Dates35.signs](v5/teachers35/Dates35.lean#L36) |
 | [780 CMR §102 Concurrency Period](https://www.mass.gov/doc/10th-edition-chapter-1-scope-and-administration-of-amendments/download) | m780-51-56-130 | 2 | [MA.Building34.cutover](v5/building34/Building34.lean#L9) |
 | [780 CMR §202 Base Flood Elevation](https://www.mass.gov/doc/10th-edition-chapter-2-definitions/download) | m780-51-57-130 | 1 | [MA.Building34.missingDepth](v5/building34/Building34.lean#L25) |
 | [780 CMR §§310.2, 310.4](https://www.mass.gov/doc/10th-edition-chapter-3-use-and-occupancy-classification/download) | m780-51-58-130 | 1 | [MA.Building34.guestSplit](v5/building34/Building34.lean#L32) |
@@ -409,6 +438,27 @@ Relative to batch 22, the register now covers 929 additional groups and 1,511 ad
 | [780 CMR 51.00 M1701.1](https://www.mass.gov/doc/10th-edition-residential-chapter-17-combustion-air-amendments/download) | m780-51-114-129 | 1 | [MA.Systems34.methods](v5/residential34/Systems34.lean#L39) |
 | [780 CMR 51.00 M1801.12 Exception](https://www.mass.gov/doc/10th-edition-residential-chapter-18-chimneys-and-vents-amendments/download) | m780-51-115-129 | 1 | [MA.Systems34.simultaneous](v5/residential34/Systems34.lean#L45) |
 | [780 CMR 51.00 AJ101.2,AJ102.3.1,AJ112.4.1.1](https://www.mass.gov/doc/10th-edition-residential-appendices-appendix-aa-sizing-and-capacities-of-gas-piping/download) | m780-51-125-129 | 4 | [MA.Systems34.roomVsAddition](v5/residential34/Systems34.lean#L52) |
+| [807 CMR 2.08(3)](https://mtrs.state.ma.us/about-us/807-cmr-2-00-rules-election/) | m807-18 | 2 | [MA.Membership35.receiptClock](v5/teachers35/Membership35.lean#L17) |
+| [807 CMR 3.02 与3.04(1)(a)–(c)](https://mtrs.state.ma.us/about-us/807-cmr-3-00-retirement-credit-service/) | m807-19 | 1 | [MA.Membership35.disabilityCredit](v5/teachers35/Membership35.lean#L25) |
+| [807 CMR 4.02(1),(2)(c)](https://mtrs.state.ma.us/about-us/807-cmr-4-00-eligibility-membership/) | m807-20 | 2 | [MA.Membership35.reducedPost](v5/teachers35/Membership35.lean#L32) |
+| [807 CMR 5.02(1)–(3)](https://mtrs.state.ma.us/about-us/807-cmr-5-00-employer-reporting-requirements/) | m807-21 | 2 | [MA.Membership35.waiverAndTime](v5/teachers35/Membership35.lean#L42) |
+| [807 CMR 6.01–6.02(2)(b)](https://mtrs.state.ma.us/about-us/807-cmr-6-00-regular-compensation/) | m807-22 | 1 | [MA.Membership35.multiYear](v5/teachers35/Membership35.lean#L50) |
+| [807 CMR 7.02(1)–(2)](https://mtrs.state.ma.us/about-us/807-cmr-7-00-documentation-obtained-ordinary-accidental-disability-retirement/) | m807-23 | 1 | [MA.Membership35.completeForms](v5/teachers35/Membership35.lean#L53) |
+| [807 CMR 9.06(2)](https://mtrs.state.ma.us/about-us/807-cmr-9-00-elective-payroll-deduction-retirementplus-807-cmr-9-00-elective-payroll-deductions-retirementplus-accelerated-contributions-m-g-l-c-32-%c2%a7-5/) | m807-24 | 2 | [MA.Membership35.earliestStop](v5/teachers35/Membership35.lean#L59) |
+| [807 CMR 10.02、10.04(1)](https://mtrs.state.ma.us/about-us/807-cmr-10-00-maternity-service-purchases/) | m807-25 | 2 | [MA.Membership35.spanningLeave](v5/teachers35/Membership35.lean#L75) |
+| [807 CMR 12.01 与12.02](https://mtrs.state.ma.us/about-us/807-cmr-12-00-rollover-distributions-trust-trust-transfers/) | m807-26 | 1 | [MA.Payments35.directional](v5/teachers35/Payments35.lean#L19) |
+| [807 CMR 13.04(1)–(3)](https://mtrs.state.ma.us/about-us/807-cmr-13-00-transfer-membership-retirementplus-members/) | m807-27 | 2 | [MA.Payments35.missedElection](v5/teachers35/Payments35.lean#L27) |
+| [807 CMR 14.02–14.04](https://mtrs.state.ma.us/about-us/807-cmr-14-00-purchase-creditable-service-prior-vocational-work-experience/) | m807-28 | 2 | [MA.Payments35.orderOfScreening](v5/teachers35/Payments35.lean#L36) |
+| [807 CMR 15.01–15.03](https://mtrs.state.ma.us/about-us/807-cmr-15-00-confidentiality-information/) | m807-29 | 1 | [MA.Payments35.candidateFields](v5/teachers35/Payments35.lean#L44) |
+| [807 CMR 16.01](https://mtrs.state.ma.us/about-us/807-cmr-16-00-qualified-excess-benefit-arrangement/) | m807-30 | 1 | [MA.Payments35.restoreAmount](v5/teachers35/Payments35.lean#L48) |
+| [807 CMR 17.02(b)](https://mtrs.state.ma.us/about-us/807-cmr-17-00-workers-compensation-benefit-offset-verification/) | m807-31 | 2 | [MA.Payments35.holdProcess](v5/teachers35/Payments35.lean#L55) |
+| [807 CMR 18.01–18.03](https://mtrs.state.ma.us/about-us/807-cmr-18-00-mandatory-direct-deposit/) | m807-32 | 2 | [MA.Payments35.paperDiscretion](v5/teachers35/Payments35.lean#L65) |
+| [807 CMR 19.04](https://mtrs.state.ma.us/about-us/807-cmr-19-00-eligibility-state-service-purchase/) | m807-33 | 1 | [MA.Payments35.supplemental](v5/teachers35/Payments35.lean#L74) |
+| [807 CMR 20.01](https://mtrs.state.ma.us/about-us/807-cmr-20-00-employer-qualified-governmental-plan/) | m807-34 | 1 | [MA.Payments35.federalFilter](v5/teachers35/Payments35.lean#L80) |
+| [807 CMR 21.04(2)–(5)](https://mtrs.state.ma.us/about-us/807-cmr-21-00-maternity-service-credit/) | m807-35 | 2 | [MA.Membership35.aggregateMonths](v5/teachers35/Membership35.lean#L83) |
+| [807 CMR 22.01–22.03](https://mtrs.state.ma.us/about-us/807-cmr-22-00-interest-incorrect-payments/) | m807-36 | 1 | [MA.Dates35.compound](v5/teachers35/Dates35.lean#L13) |
+| [807 CMR 23.02–23.03](https://mtrs.state.ma.us/about-us/807-cmr-23-00-effective-date-service-purchase-interest-rate/) | m807-37 | 2 | [MA.Dates35.reversal](v5/teachers35/Dates35.lean#L17) |
+| [807 CMR 24.01–24.03](https://mtrs.state.ma.us/about-us/807-cmr-24-00-shared-employees/) | m807-38 | 1 | [MA.Payments35.splitHalf](v5/teachers35/Payments35.lean#L84) |
 | [830 CMR 14.3.1](https://www.mass.gov/regulations/830-CMR-1431-volunteer-personnel) | m830-58 | 1 | [MA.TaxA33.fundedIntern](v5/taxA33/TaxA33.lean#L9) |
 | [830 CMR 18.18A.1(3)(b)2–3](https://www.mass.gov/regulations/830-CMR-1818a1-cooperation-by-applicants-for-and-recipients-of-public-assistance-with-efforts-by-the-child-support-enforcement-division-of-the-department-of-revenue-to-establish-parentage-and-establish-modify-and-enforce-child-support-orders) | m830-59 | 1 | [MA.TaxA33.employerPair](v5/taxA33/TaxA33.lean#L17) |
 | [830 CMR 119A.5.1(3)(b)–(d)](https://www.mass.gov/regulations/830-CMR-119a51-child-support-enforcement-electronic-funds-transfer-program) | m830-60 | 1 | [MA.TaxA33.eftHistory](v5/taxA33/TaxA33.lean#L25) |
@@ -448,7 +498,8 @@ Relative to batch 22, the register now covers 929 additional groups and 1,511 ad
 | [830 CMR 62C.8.2(1)(b)、(3)(c)](https://www.mass.gov/regulations/830-CMR-62c82-motor-vehicle-insurer-annual-information-returns) | m830-112 | 1 | [MA.TaxA33.repairCopy](v5/taxA33/TaxA33.lean#L282) |
 | [830 CMR 62C.11.1(3)(a)–(b)](https://www.mass.gov/regulations/830-CMR-62c111-return-due-dates-for-s-corporations-included-in-a-combined-group) | m830-113 | 1 | [MA.Returns33.returnType](v5/taxB33/Returns.lean#L9) |
 | [830 CMR 62C.16.2(4)(b)–(e)](https://www.mass.gov/regulations/830-CMR-62c162-sales-and-use-tax-returns-and-payments) | m830-114 | 1 | [MA.Returns33.mealExclusion](v5/taxB33/Returns.lean#L18) |
-| [830 CMR 62C.16B.1(5)(a)](https://www.mass.gov/regulations/830-CMR-62c16b1-advance-payments-of-sales-and-use-tax-and-room-occupancy-excise) | m830-115 | 2 | [MA.Returns33.crossTax](v5/taxB33/Returns.lean#L25) |
+| [830 CMR 62C.16B.1(6)(a)–(c)](https://www.mass.gov/regulations/830-CMR-62c16b1-advance-payments-of-sales-and-use-tax-and-room-occupancy-excise) | m830-115 | 4 | [MA.Hardship36.monotoneAdvance](v5/hardship36/Hardship36.lean#L21) |
+| [830 CMR 62C.16B.1(6)(e)iii.a 与(6)(a)–(c)](https://www.mass.gov/regulations/830-CMR-62c16b1-advance-payments-of-sales-and-use-tax-and-room-occupancy-excise-emergency-regulation-expired) | m830-116 | 6 | [MA.Hardship36.sameWindow](v5/hardship36/Hardship36.lean#L27) |
 | [830 CMR 62C.21.1(4)(a)2](https://www.mass.gov/regulations/830-CMR-62c211-confidentiality-of-tax-information) | m830-117 | 1 | [MA.Returns33.fiduciary](v5/taxB33/Returns.lean#L42) |
 | [830 CMR 62C.22.1(4)–(5)(a)](https://www.mass.gov/regulations/830-CMR-62c221-exchange-of-information-with-other-taxing-authorities) | m830-119 | 1 | [MA.Returns33.exchange](v5/taxB33/Returns.lean#L50) |
 | [830 CMR 62C.24A.1(4)(e),(g)](https://www.mass.gov/regulations/830-CMR-62c24a1-unified-audit-procedures-for-pass-through-entities) | m830-120 | 1 | [MA.Returns33.conference](v5/taxB33/Returns.lean#L57) |
@@ -459,7 +510,7 @@ Relative to batch 22, the register now covers 929 additional groups and 1,511 ad
 | [830 CMR 62C.30A.1(3)](https://www.mass.gov/regulations/830-CMR-62c30a1-changes-in-tax-due-to-any-other-united-states-or-canadian-jurisdiction) | m830-128 | 1 | [MA.Returns33.priorClaim](v5/taxB33/Returns.lean#L98) |
 | [830 CMR 62C.31A.1(8)(b)](https://www.mass.gov/regulations/830-CMR-62c31a1-responsible-persons) | m830-131 | 1 | [MA.Assess33.delay](v5/taxB33/Assess.lean#L9) |
 | [830 CMR 62C.33.1(2)](https://www.mass.gov/regulations/830-CMR-62c331-interest-penalties-and-application-of-payments) | m830-132 | 1 | [MA.Assess33.splitRate](v5/taxB33/Assess.lean#L17) |
-| [830 CMR 62C.37.1(6)(a)3–5](https://www.mass.gov/regulations/830-CMR-62c371-abatements) | m830-134 | 1 | [MA.Assess33.renewal](v5/taxB33/Assess.lean#L23) |
+| [830 CMR 62C.37.1(7) 对照第62C章第37条](https://www.mass.gov/regulations/830-CMR-62c371-abatements) | m830-134 | 6 | [MA.Hearing37.exceptionDelta](v5/hearings37/Hearing37.lean#L21) |
 | [830 CMR 62C.47A.1(2)(a)](https://www.mass.gov/regulations/830-CMR-62c47a1-lists-of-licenses-and-providers) | m830-136 | 1 | [MA.Assess33.provider](v5/taxB33/Assess.lean#L31) |
 | [830 CMR 62C.50.1(5)(b)](https://www.mass.gov/regulations/830-CMR-62c501-lien-on-property) | m830-138 | 1 | [MA.Assess33.relation](v5/taxB33/Assess.lean#L38) |
 | [830 CMR 62C.55A.1(3)(d)–(e)](https://www.mass.gov/regulations/830-CMR-62c55a1-determination-of-amount-exempt-from-levy) | m830-140 | 1 | [MA.Assess33.periodic](v5/taxB33/Assess.lean#L44) |
@@ -474,7 +525,7 @@ Relative to batch 22, the register now covers 929 additional groups and 1,511 ad
 | [830 CMR 63.31N.1(3)(a)](https://www.mass.gov/regulations/830-CMR-6331n1-massachusetts-property-basis-adjustments) | m830-153 | 1 | [MA.Entity33.reversal](v5/taxB33/Entity.lean#L45) |
 | [830 CMR 63.32B.2(2) Common Ownership (a)](https://www.mass.gov/regulations/830-CMR-6332b2-combined-reporting) | m830-155 | 1 | [MA.Entity33.tier](v5/taxB33/Entity.lean#L52) |
 | [830 CMR 63.38.1(9)(d)4.c.ii(B)2.d](https://www.mass.gov/regulations/830-CMR-63381-apportionment-of-income) | m830-157 | 1 | [MA.Apportion33.customer](v5/taxB33/Apportion.lean#L8) |
-| [830 CMR 63.38.2(3)(a)5,(b)3–4](https://www.mass.gov/regulations/830-CMR-63382-apportionment-of-income-of-airlines) | m830-159 | 3 | [MA.Apportion33.wingit](v5/taxB33/Apportion.lean#L21) |
+| [830 CMR 63.38.2(3)(b)4 例2](https://www.mass.gov/regulations/830-CMR-63382-apportionment-of-income-of-airlines) | m830-159 | 7 | [MA.Flight36.interval](v5/flight36/Flight36.lean#L11) |
 | [830 CMR 63.38.3(2),(3)(a)3](https://www.mass.gov/regulations/830-CMR-63383-apportionment-of-income-of-motor-carriers) | m830-161 | 1 | [MA.Apportion33.twoStates](v5/taxB33/Apportion.lean#L50) |
 | [830 CMR 63.38.4(5)](https://www.mass.gov/regulations/830-CMR-63384-apportionment-of-income-of-courier-and-package-delivery-services) | m830-163 | 1 | [MA.Apportion33.mixed](v5/taxB33/Apportion.lean#L58) |
 | [830 CMR 63.38.7(5)(a)5–6](https://www.mass.gov/regulations/830-CMR-63387-apportionment-of-income-of-mutual-fund-service-corporations) | m830-165 | 1 | [MA.Apportion33.transition](v5/taxB33/Apportion.lean#L66) |
@@ -545,6 +596,9 @@ Relative to batch 22, the register now covers 929 additional groups and 1,511 ad
 | [930 CMR 5.05](https://www.mass.gov/regulations/930-CMR-5) | m930-81 | 4 | [MA.Disclosure31.recipientsBound](v5/labor31/Disclosure31.lean#L10) |
 | [930 CMR 6.09(2)–(3)](https://www.mass.gov/regulations/930-CMR-6) | m930-107 | 3 | [MA.Disclosure31.wrongRecipient](v5/labor31/Disclosure31.lean#L35) |
 | [930 CMR 7.00(b)–(c)](https://www.mass.gov/regulations/930-CMR-7) | m930-163 | 2 | [MA.Disclosure31.directBasis](v5/labor31/Disclosure31.lean#L56) |
+| [935 CMR 500.002、500.103](https://masscannabiscontrol.com/document/935-cmr-500-000-adult-use-of-marijuana-effective-09-11-26-pdf/) | m935-19 | 1 | [MA.Dates35.permittedMove](v5/teachers35/Dates35.lean#L26) |
+| [935 CMR 501.002、501.103](https://masscannabiscontrol.com/document/935-cmr-501-000-medical-use-of-marijuana-effective-09-11-26-pdf/) | m935-20 | 1 | [MA.Dates35.medical](v5/teachers35/Dates35.lean#L30) |
+| [940 CMR 39.02](https://www.mass.gov/doc/940-cmr-39-shared-appreciation-mortgages/download) | m940-ext88-96 | 1 | [MA.Dates35.difference](v5/teachers35/Dates35.lean#L41) |
 | [957 CMR 2.02 Public Health Care Payer](https://www.chiamass.gov/wp-content/uploads/docs/g/chia-regs/957-2.pdf) | m957-151 | 1 | [MA.HealthData32.municipalBoundary](v5/other32/HealthData32.lean#L21) |
 | [957 CMR 3.06(1)–(2)](https://www.chiamass.gov/wp-content/uploads/docs/g/chia-regs/957-3.pdf) | m957-160 | 2 | [MA.HealthData32.successorAge](v5/other32/HealthData32.lean#L36) |
 | [957 CMR 4.05(1)](https://www.chiamass.gov/wp-content/uploads/2026/06/957-4.pdf) | m957-163 | 2 | [MA.HealthData32.responseGate](v5/other32/HealthData32.lean#L43) |
@@ -556,6 +610,89 @@ Relative to batch 22, the register now covers 929 additional groups and 1,511 ad
 | [957 CMR 10.03(3)](https://www.chiamass.gov/wp-content/uploads/docs/g/chia-regs/957-10.pdf) | m957-212 | 2 | [MA.HealthData32.affiliateOnly](v5/other32/HealthData32.lean#L82) |
 | [957 CMR 11.03(3)](https://www.chiamass.gov/wp-content/uploads/957-11.pdf) | m957-215 | 1 | [MA.HealthData32.overrides](v5/other32/HealthData32.lean#L92) |
 | [957 CMR 12.03(1)(b)](https://www.chiamass.gov/wp-content/uploads/docs/g/chia-regs/957-12.pdf) | m957-217 | 1 | [MA.HealthData32.businessLimit](v5/other32/HealthData32.lean#L97) |
+| [963 CMR 2.03(4)(a)](https://www.massschoolbuildings.org/wp-content/uploads/2026/08/Regulations-FINAL-for-Website-.pdf) | m963-118 | 1 | [MA.Dates35.pool](v5/teachers35/Dates35.lean#L34) |
+| [974 CMR 1.01 Precedence](https://devensec.com/rules-regs/decregs101.html) | m974-0 | 1 | [MA.DevensA35.planPriority](v5/devensA35/DevensA35.lean#L10) |
+| [974 CMR 1.02 Accessory Use](https://devensec.com/rules-regs/decregs102.html) | m974-1 | 1 | [MA.DevensA35.denominator](v5/devensA35/DevensA35.lean#L18) |
+| [974 CMR 1.03 Submission](https://devensec.com/rules-regs/decregs103.html) | m974-2 | 2 | [MA.DevensA35.transfer](v5/devensA35/DevensA35.lean#L26) |
+| [974 CMR 1.04(1)(d)](https://devensec.com/rules-regs/decregs104.html) | m974-3 | 1 | [MA.DevensA35.exampleEdges](v5/devensA35/DevensA35.lean#L33) |
+| [974 CMR 1.05 Voting Process](https://devensec.com/rules-regs/decregs105.html) | m974-4 | 3 | [MA.DevensA35.quorum](v5/devensA35/DevensA35.lean#L49) |
+| [974 CMR 1.06 Monumentation (d)](https://devensec.com/rules-regs/decregs106.html) | m974-5 | 1 | [MA.DevensA35.remainder](v5/devensA35/DevensA35.lean#L62) |
+| [974 CMR 1.07 Unified Permit Fees (c) + 1.05](https://devensec.com/rules-regs/decregs107.html) | m974-6 | 3 | [MA.DevensA35.feeClock](v5/devensA35/DevensA35.lean#L68) |
+| [974 CMR 1.08 Table 3](https://devensec.com/rules-regs/decregs108.html) | m974-7 | 1 | [MA.DevensA35.longest](v5/devensA35/DevensA35.lean#L93) |
+| [974 CMR 1.09 Extensions](https://devensec.com/rules-regs/decregs109.html) | m974-8 | 1 | [MA.DevensA35.suspension](v5/devensA35/DevensA35.lean#L101) |
+| [974 CMR 1.10(b)](https://devensec.com/rules-regs/decregs110.html) | m974-9 | 1 | [MA.DevensA35.ancillary](v5/devensA35/DevensA35.lean#L107) |
+| [974 CMR 1.11 Variances](https://devensec.com/rules-regs/decregs111.html) | m974-10 | 1 | [MA.DevensA35.varianceSequence](v5/devensA35/DevensA35.lean#L115) |
+| [974 CMR 1.12(1)(b)–(c) + 1.08 Table 3](https://devensec.com/rules-regs/decregs112.html) | m974-11 | 2 | [MA.DevensA35.reconsideration](v5/devensA35/DevensA35.lean#L123) |
+| [974 CMR 1.13 Certificates of Occupancy](https://devensec.com/rules-regs/decregs113.html) | m974-12 | 1 | [MA.DevensA35.occupancySplit](v5/devensA35/DevensA35.lean#L132) |
+| [974 CMR 1.14 Enforcement Powers (b)](https://devensec.com/rules-regs/decregs114.html) | m974-13 | 1 | [MA.DevensA35.separateOffenses](v5/devensA35/DevensA35.lean#L138) |
+| [974 CMR 1.15 Abandonment (d)](https://devensec.com/rules-regs/decregs115.html) | m974-14 | 1 | [MA.DevensA35.rebuttable](v5/devensA35/DevensA35.lean#L147) |
+| [974 CMR 2.01 + 1.05, 1.08](https://devensec.com/rules-regs/decregs201.html) | m974-16 | 1 | [MA.DevensA35.subdivisionWindow](v5/devensA35/DevensA35.lean#L168) |
+| [974 CMR 2.02 Endorsement](https://devensec.com/rules-regs/decregs202.html) | m974-17 | 1 | [MA.DevensA35.signatures](v5/devensA35/DevensA35.lean#L179) |
+| [974 CMR 2.04 Conditions (d)](https://devensec.com/rules-regs/decregs204.html) | m974-19 | 1 | [MA.DevensA35.outerBoundary](v5/devensA35/DevensA35.lean#L188) |
+| [974 CMR 2.05 Consent and Recordation](https://devensec.com/rules-regs/decregs205.html) | m974-20 | 1 | [MA.DevensA35.grantee](v5/devensA35/DevensA35.lean#L197) |
+| [974 CMR 2.06 Conveyance (c)–(d)](https://devensec.com/rules-regs/decregs206.html) | m974-21 | 2 | [MA.DevensA35.retainTitle](v5/devensA35/DevensA35.lean#L205) |
+| [974 CMR 2.07 Highest Standard Sidewalks](https://devensec.com/rules-regs/decregs207.html) | m974-22 | 2 | [MA.DevensA35.sidewalkBand](v5/devensA35/DevensA35.lean#L218) |
+| [974 CMR 2.09 Appendix B Figures A, B notes](https://devensec.com/rules-regs/decregs209.html) | m974-24 | 1 | [MA.DevensA35.tactile](v5/devensA35/DevensA35.lean#L232) |
+| [974 CMR 3.01 + 1.03, 1.05](https://devensec.com/rules-regs/decregs301.html) | m974-25 | 1 | [MA.DevensA35.siteHearing](v5/devensA35/DevensA35.lean#L239) |
+| [974 CMR 3.02(1)(e)](https://devensec.com/rules-regs/decregs302.html) | m974-26 | 1 | [MA.DevensA35.smallSite](v5/devensA35/DevensA35.lean#L247) |
+| [974 CMR 3.03 Review + 3.01, 1.04](https://devensec.com/rules-regs/decregs303.html) | m974-27 | 2 | [MA.DevensA35.literalConflict](v5/devensA35/DevensA35.lean#L255) |
+| [974 CMR 3.04(3)(a)1.b,2.f](https://devensec.com/rules-regs/decregs304.html) | m974-28 | 9 | [MA.Parking36.sameWidth](v5/devens36/Parking36.lean#L12) |
+| [974 CMR 3.05 × 5.02(1)(b)–(d)](https://devensec.com/rules-regs/decregs305.html) | m974-29 | 2 | [MA.Incorporation36.election](v5/devens36/Incorporation36.lean#L71) |
+| [974 CMR 3.06 General Requirements (a)–(c)](https://devensec.com/rules-regs/decregs306.html) | m974-30 | 2 | [MA.Site35.outerBand](v5/devensB35/Site.lean#L9) |
+| [974 CMR 3.07(1),(4) List I, List IV](https://devensec.com/rules-regs/decregs307.html) | m974-31 | 1 | [MA.Site35.partialList](v5/devensB35/Site.lean#L28) |
+| [974 CMR 3.08(2)图B(a),(b) × 3.04(3)(a)1.e](https://devensec.com/rules-regs/Appendix_B_Figures.PDF) | m974-32 | 2 | [MA.Parking36.bothCaptions](v5/devens36/Parking36.lean#L35) |
+| [974 CMR 4.01 × 4.03(3)(b) × 4.04 External Impacts](https://devensec.com/rules-regs/decregs401.html) | m974-33 | 1 | [MA.Incorporation36.beyondBoundary](v5/devens36/Incorporation36.lean#L97) |
+| [974 CMR 4.02 Complaint & Enforcement Process (b)](https://devensec.com/rules-regs/decregs402.html) | m974-34 | 1 | [MA.Site35.parallel](v5/devensB35/Site.lean#L46) |
+| [974 CMR 4.03(3)(a)–(b)](https://devensec.com/rules-regs/decregs403.html) | m974-35 | 1 | [MA.Site35.dualDevice](v5/devensB35/Site.lean#L54) |
+| [974 CMR 4.04 Illumination Standards – Internal Impacts (e)](https://devensec.com/rules-regs/decregs404.html) | m974-36 | 1 | [MA.Site35.headroom](v5/devensB35/Site.lean#L61) |
+| [974 CMR 4.05 Noise Limits and Standards (a)–(b)](https://devensec.com/rules-regs/decregs405.html) | m974-37 | 1 | [MA.Site35.holiday](v5/devensB35/Site.lean#L69) |
+| [974 CMR 4.06 When Permits are not Required (b)](https://devensec.com/rules-regs/decregs406.html) | m974-38 | 1 | [MA.Environment35.fastCompletion](v5/devensB35/Environment.lean#L8) |
+| [974 CMR 4.07 Removal near high groundwater](https://devensec.com/rules-regs/decregs407.html) | m974-39 | 1 | [MA.Environment35.gradeBoundary](v5/devensB35/Environment.lean#L16) |
+| [974 CMR 4.08 Constructed Stormwater Wetlands](https://devensec.com/rules-regs/decregs408.html) | m974-40 | 1 | [MA.Environment35.allocation](v5/devensB35/Environment.lean#L22) |
+| [974 CMR 4.09 Registration of Hazardous Materials in WRPs, Updating and Facility Closure](https://devensec.com/rules-regs/decregs409.html) | m974-41 | 1 | [MA.Environment35.compatibleDates](v5/devensB35/Environment.lean#L29) |
+| [974 CMR 4.10 Permitted uses (a)–(b)](https://devensec.com/rules-regs/decregs410.html) | m974-42 | 2 | [MA.Environment35.solarOverlap](v5/devensB35/Environment.lean#L40) |
+| [974 CMR 4.11(2)(b)](https://devensec.com/rules-regs/decregs411.html) | m974-43 | 2 | [MA.Environment35.missingRectangle](v5/devensB35/Environment.lean#L58) |
+| [974 CMR 5.01 RDP General Requirements (c), Lot Sizes](https://devensec.com/rules-regs/decregs501.html) | m974-44 | 1 | [MA.Housing35.easementLot](v5/devensB35/Housing.lean#L9) |
+| [974 CMR 5.02(1)(j)1.a,c](https://devensec.com/rules-regs/decregs502.html) | m974-45 | 2 | [MA.Housing35.exactProject](v5/devensB35/Housing.lean#L17) |
+| [974 CMR 5.03 Yard sales](https://devensec.com/rules-regs/decregs503.html) | m974-46 | 1 | [MA.Housing35.notCumulative](v5/devensB35/Housing.lean#L37) |
+| [974 CMR 5.04 Home Occupations and Home Businesses](https://devensec.com/rules-regs/decregs504.html) | m974-47 | 2 | [MA.Housing35.storage](v5/devensB35/Housing.lean#L44) |
+| [974 CMR 5.05](https://devensec.com/rules-regs/decregs505.html) | m974-48 | 1 | [MA.Housing35.denominator](v5/devensB35/Housing.lean#L59) |
+| [974 CMR 5.06 Historic District (b), Residential Districts](https://devensec.com/rules-regs/decregs506.html) | m974-49 | 1 | [MA.Housing35.shedLimit](v5/devensB35/Housing.lean#L68) |
+| [974 CMR 5.07 Severability（网页标题误作5.06）](https://devensec.com/rules-regs/decregs507.html) | m974-50 | 1 | [MA.Housing35.independentGround](v5/devensB35/Housing.lean#L74) |
+| [974 CMR 6.02 Administration](https://devensec.com/rules-regs/decregs602.html) | m974-52 | 2 | [MA.District35.unified](v5/devensB35/District.lean#L8) |
+| [974 CMR 6.03 General Regulations (f)](https://devensec.com/rules-regs/decregs603.html) | m974-53 | 2 | [MA.District35.curfew](v5/devensB35/District.lean#L22) |
+| [974 CMR 6.04(2)(a) 对照 6.02 Administration](https://devensec.com/rules-regs/decregs604.html) | m974-54 | 2 | [MA.District35.exceptionBoundary](v5/devensB35/District.lean#L39) |
+| [974 CMR 6.05 Severability](https://devensec.com/rules-regs/decregs605.html) | m974-55 | 1 | [MA.District35.commute](v5/devensB35/District.lean#L63) |
+| [974 CMR 7.02 Applicability](https://devensec.com/rules-regs/decregs702.html) | m974-57 | 1 | [MA.District35.deemed](v5/devensB35/District.lean#L71) |
+| [974 CMR 7.03 Exterior Architectural Feature](https://devensec.com/rules-regs/decregs703.html) | m974-58 | 1 | [MA.District35.visibilityGap](v5/devensB35/District.lean#L78) |
+| [974 CMR 7.04(e)–(g)](https://devensec.com/rules-regs/decregs704.html) | m974-59 | 1 | [MA.District35.samples](v5/devensB35/District.lean#L86) |
+| [974 CMR 7.05(2)(a)–(e)](https://devensec.com/rules-regs/decregs705.html) | m974-60 | 1 | [MA.District35.massing](v5/devensC35/District35.lean#L18) |
+| [974 CMR 7.06 × 7.02,7.05,1.03,1.04](https://devensec.com/rules-regs/decregs706.html) | m974-61 | 3 | [MA.Process36.assign](v5/devens36/Process36.lean#L17) |
+| [974 CMR 7.07(1)(f),(2)](https://devensec.com/rules-regs/decregs707.html) | m974-62 | 2 | [MA.District35.disaster](v5/devensC35/District35.lean#L25) |
+| [974 CMR 8.01](https://devensec.com/rules-regs/decregs801.html) | m974-65 | 1 | [MA.District35.service](v5/devensC35/District35.lean#L39) |
+| [974 CMR 8.02(1)(a)–(b)](https://devensec.com/rules-regs/decregs802.html) | m974-66 | 1 | [MA.District35.suffixCode](v5/devensC35/District35.lean#L51) |
+| [974 CMR 8.03 Soil Management](https://devensec.com/rules-regs/decregs803.html) | m974-67 | 1 | [MA.District35.stages](v5/devensC35/District35.lean#L59) |
+| [974 CMR 8.04(2)(a)–(b)](https://devensec.com/rules-regs/decregs804.html) | m974-68 | 2 | [MA.District35.edge](v5/devensC35/District35.lean#L66) |
+| [974 CMR 8.05(1),(3)](https://devensec.com/rules-regs/decregs805.html) | m974-69 | 1 | [MA.District35.promotion](v5/devensC35/District35.lean#L79) |
+| [974 CMR 8.06 × 310 CMR 19.006,19.017(3)](https://devensec.com/rules-regs/decregs806.html) | m974-70 | 3 | [MA.Incorporation36.addedStream](v5/devens36/Incorporation36.lean#L50) |
+| [974 CMR 8.07](https://devensec.com/rules-regs/decregs807.html) | m974-71 | 1 | [MA.District35.twoThresholds](v5/devensC35/District35.lean#L86) |
+| [974 CMR 8.08(3)(a)–(c)](https://devensec.com/rules-regs/decregs808.html) | m974-72 | 1 | [MA.District35.choices](v5/devensC35/District35.lean#L99) |
+| [974 CMR 8.09 Public Notification (a)–(b)](https://devensec.com/rules-regs/decregs809.html) | m974-73 | 3 | [MA.District35.separateClocks](v5/devensC35/District35.lean#L106) |
+| [974 CMR 8.10(6)(l)](https://devensec.com/rules-regs/decregs810.html) | m974-74 | 4 | [MA.District35.chlorine](v5/devensC35/District35.lean#L124) |
+| [974 CMR 9.00 × 5.06 × 780 CMR 51.00 R105.2(2)](https://devensec.com/rules-regs/decregs900.html) | m974-76 | 3 | [MA.Incorporation36.fenceGap](v5/devens36/Incorporation36.lean#L25) |
+| [974 CMR 10.01 × 10.04 × 10.10末段 × 10.11](https://devensec.com/rules-regs/decregs1001.html) | m974-77 | 1 | [MA.Incorporation36.discretion](v5/devens36/Incorporation36.lean#L88) |
+| [974 CMR 10.02](https://devensec.com/rules-regs/decregs1002.html) | m974-78 | 1 | [MA.Radio35.independent](v5/devensC35/Radio35.lean#L18) |
+| [974 CMR 10.03 CO-LOCATION](https://devensec.com/rules-regs/decregs1003.html) | m974-79 | 2 | [MA.Radio35.mounts](v5/devensC35/Radio35.lean#L25) |
+| [974 CMR 10.04(3)(a)–(b)](https://devensec.com/rules-regs/decregs1004.html) | m974-80 | 2 | [MA.Radio35.boundary](v5/devensC35/Radio35.lean#L38) |
+| [974 CMR 10.05(3)–(4)](https://devensec.com/rules-regs/decregs1005.html) | m974-81 | 1 | [MA.Radio35.tiers](v5/devensC35/Radio35.lean#L52) |
+| [974 CMR 10.06(1)](https://devensec.com/rules-regs/decregs1006.html) | m974-82 | 2 | [MA.Radio35.distinctDistricts](v5/devensC35/Radio35.lean#L59) |
+| [974 CMR 10.07(1)–(3)](https://devensec.com/rules-regs/decregs1007.html) | m974-83 | 1 | [MA.Radio35.exceptional](v5/devensC35/Radio35.lean#L70) |
+| [974 CMR 10.08(3)(a)–(b)](https://devensec.com/rules-regs/decregs1008.html) | m974-84 | 1 | [MA.Radio35.interim](v5/devensC35/Radio35.lean#L77) |
+| [974 CMR 10.09 Lighting](https://devensec.com/rules-regs/decregs1009.html) | m974-85 | 1 | [MA.Radio35.boundaryLight](v5/devensC35/Radio35.lean#L84) |
+| [974 CMR 10.10(5)](https://devensec.com/rules-regs/decregs1010.html) | m974-86 | 1 | [MA.Radio35.integerVolume](v5/devensC35/Radio35.lean#L91) |
+| [974 CMR 10.11](https://devensec.com/rules-regs/decregs1011.html) | m974-87 | 1 | [MA.Radio35.goodFaith](v5/devensC35/Radio35.lean#L98) |
+| [974 CMR 10.12](https://devensec.com/rules-regs/decregs1012.html) | m974-88 | 1 | [MA.Radio35.coveredLoss](v5/devensC35/Radio35.lean#L106) |
+| [974 CMR 10.13(1)–(2)](https://devensec.com/rules-regs/decregs1013.html) | m974-89 | 2 | [MA.Radio35.earlierDeadline](v5/devensC35/Radio35.lean#L113) |
 | [995 CMR 2.08(1)(i)2](https://www.masspilotage.com/_files/ugd/eb45d8_0097336e2f324b079590f998fc6d0570.pdf) | m995-10 | 3 | [MA.Pilots32.distinctReports](v5/other32/Pilots32.lean#L13) |
 | [995 CMR 4.10(2)(a)–(d)](https://www.masspilotage.com/_files/ugd/978a04_7f8cbd1ea864439c9f15e11110aada6c.pdf) | m995-11 | 2 | [MA.Pilots32.reserveShortfall](v5/other32/Pilots32.lean#L42) |
 | [995 CMR 3.08(1)(i)2](https://www.masspilotage.com/_files/ugd/eb45d8_7d726eb54d9c4809916e2e6072561207.pdf) | m995-15 | 2 | [MA.Pilots32.majorityDifference](v5/other32/Pilots32.lean#L17) |
@@ -749,6 +886,7 @@ f382e302eb196a0c254c21b87849c1916a2171a845966d437e2f4d7cfd957d7b  m452-53
 a2e02daffdad941a677cf3e84988ef2e37b9732dc885b26cd06903d4556f3196  m452-55
 e966888a2095f151e9291c8700f47a80238a712fb34dd537ae780e88db7d2f80  m452-56
 e974576f39dca3aba9d877c432e5277b98f5e6193c507eaec8a243465c20161c  m452-57
+2e53ae805d00b8bc46ac2718da5b5c4e967457d39e2ecf1a230134f08a9bea59  m452-57-51
 a150e7c882a3cbef8ad4fdb90fe3879fa6e41099797b17a622539c80fcaa0d19  m521-51-53
 ce2ebe671b712f5698b2edda617a72339bc1ad9ea28cf0b55cd5b6bc56ab74fb  m521-51-54
 5a8f8d8f568794603087eb787974e9a270aa1dc4659bbaa2f36900c737cb0d66  m521-51-55
@@ -844,6 +982,7 @@ ee3b4d86cb202515c5b075726169052bf7cd32830a1a47111e9bcfca826d2c16  m603-168
 f7a3e84446298c9397d6f0cc6a46d271011a6ab472502ad81d2f4be09265ce12  m603-171
 62b1f7f30f41b48f4fa332054f80f7350e42b67b3fb78b1654942da7988ca50b  m603-172
 914607dcde0165643b63c937bb563f1b1276c8a5ed90006998623cc51273a593  m603-173
+f4f8d5695fb12b8ca8a4c9c70f6a9982c297601583caaba2d82c003c09e294b0  m603-174
 4be38c2a00ab7e11bf3961980b561345bbad6490c3f0c5b5209e2b743b6d38ab  m603-175
 129293f998b3c406dd6b51a743a549d11009d0476f98420ea94654ed5afa9e56  m605-66
 2852ed5f500d3bafe8c6d1ff2f3a86043ef9475eb8179146a50c81d641db1722  m605-72
@@ -869,6 +1008,7 @@ f3ddc2c8a034658c019ed41c677a116c13ea973f6b1138fd2da6f4e26b583763  m610-79
 fee1d54347245943e5d49c2754e20cded82e9cfa04e59f0b3400ce33e6f4f6c5  m610-81
 6892a73e78c358bcf1a893939d1515fb3491cbe8638ef16977e09b96b33e45f8  m610-82
 f1f7fc81b853ad69813bb5baa278aeec26a0db7a082497d92cdc5b10266e230c  m610-83
+89eebb90272c7061d5c59f60493eedd978c145020e21aeb6d5a6eab7d0ecff9d  m720-54-80
 9eee29d6968e6ebdddcd576a4b0a19106931e8b145094d8232bdad260bd4097e  m780-51-56-130
 904177512057301dab1f984f34ba55a63ae1422c19d47ef611461f7216fafc59  m780-51-57-130
 2dce60587cb8f1ef98420a78bcadf9110f7976fcf988e063d9dc5ee19b4da386  m780-51-58-130
@@ -916,6 +1056,27 @@ c0d4663bedc03d1bdcb2ad516b3325217258caaca6d8878cb8db867dd665614d  m780-51-111-12
 4ac2ac207c23f15d56cddaacd2f899be71eb74e4ef01c06f05ebcd26b12f3a98  m780-51-114-129
 8f8632d499108b950d6f9dce2ae37b9cdd19a8d7243d741d9d4f26d16402fba6  m780-51-115-129
 63871fd2184d78b1b36d96b3118d588ca673a23ac46df8d01e2e4cafc4034fd8  m780-51-125-129
+aa79eb2f590e912088adfb10a62a4d12695753124239ccb7d8c22192e485ad0e  m807-18
+3652e3a967ac76e2b352de6cf3c3c4ac39fe3a29594a4aab5b9971c67e907def  m807-19
+8706a606b0f10724aa2b7597dc9a2513a85f7f55a205f2bde8dd3fef3d755259  m807-20
+2cd8f807152ae8709360b1beef90988921a4c478db06a2f0f66267fd0aebc6a8  m807-21
+e6e518c930ffc2feca7f47f9dc9b11602cdc082da580ae62a517854f2bfcf0cc  m807-22
+42c9133fb43a66d0e0064545c8e0855af8e7d989ab84d29e4eaaff83207f4fe2  m807-23
+870dd75be1da4975689054ba8ca57891156412682cefd613a86869d975971189  m807-24
+166e8ed8fbf7dfabfd0971b6065f431589c293330af160cd126b92df619bf9ef  m807-25
+1ccbd502e5271eb0c927a9e09f7a5accf3d6150821e83935e164479002bd6f69  m807-26
+79817f17e4df8335458b8fa9698a38b3085144e42b9a6dc67dcc853fe902fe3a  m807-27
+725c1bf62c803a4afdfb90b2fa70dfa7924241ee1a3a87af615f98ef06092c55  m807-28
+1c00dc71336e2cf0d23df3b86145759b28da40b20454ec85c910e9274f9c180a  m807-29
+62761002d35f5b74171fb652fe305fecef7350e2a300bdb78ceb2f20064516df  m807-30
+75ad4339be742210762819bd2a3f6db5c0302890292030e40e69a6c123a29cb4  m807-31
+ed7b5a668ce812bcdeba68ff2802c5710083a67755151b3f5b50ec96a000f739  m807-32
+bcdd067702974d2146fbc9a27708abd9ff35cbdf8c80c1e64748d9a314bf42a9  m807-33
+fe231650c3ac19594ad235963d7a58dc95066cb13bce0eba527f04182afd5a79  m807-34
+6d4cd98a7b4554f84a034c537f15cb4f4455202a16383504507d9fbcffd2c820  m807-35
+5c379e954915ca35bc07744c6511007d6ff1bf3447a42ac36977fd89eb2cba4a  m807-36
+c6cc82228b175a2d6e22dfe4ed35e17f71b4d52241f5a50aa0707b63614c4f1d  m807-37
+2f4a91ad722bed1fa24cc56558650d825cd158b5beecde52d7e4a87c94852b3d  m807-38
 c561d859a0e7b44cef6e44dc8f2aaa88ee077653e0a460c48c2f57d398de2b7d  m830-58
 73a4911d37a5425167f4638b36ba983c0452d2f6ce507837d4b975e57352d46b  m830-59
 6a2882cd781a26f5ca2d6e2a1c9705e73b6997899e00af5c3929c6c1d92c804f  m830-60
@@ -956,6 +1117,7 @@ d8de5b7e0cd4de0466211dabad01d20b9f70ca30e29499ec1460144592f90351  m830-112
 3b1c9b80f2268ada394b7f720b11487b089e265484a4f410319ffb010c176018  m830-113
 59e02093219d61e5aa39206ce8e0567dbc59f39ca2d5a9cc57f26dd271d00906  m830-114
 089ef97c61b86fa1a2a5fd0e46b6774bb1e9c6545ca25b49d93e01c460ce196d  m830-115
+c9e3459072df0e11a941a29e4c3313be3d5670bcb8b752b08852da4c8d198051  m830-116
 8489c8c68c1f28f634a82544ea59baf08546ccfe5b168193f8c35e478756e428  m830-117
 e1002a1da357be2b2404072d5f508ea45cc78cf4e9f0b4eda527c72460e8454b  m830-119
 7516a9af9f2a3a71d93b129f8aa9bc1ffad997112ec22edd54a02ad639ef4881  m830-120
@@ -1052,6 +1214,9 @@ c9d1def9fb39ab350be9fe3e382878440a98a66c6776a26b0d0523a897f55cac  m930-57
 9e66d00cc1e820a4bf5ce918c7939eb64b07dc2573cc849738ddd0ba728f92b9  m930-81
 7a9cd7ba17690a7db6800aa2c9581edad747d8a48dc2b484793461fabb354b04  m930-107
 66ec0523066bf3510b9e86970943df56c421b1d1235ba22ca16c8991d2709d5f  m930-163
+6e1ede3c660fd329c2d9d544630e3e2786cc3fc36a0a8bc3fccc4b514553eb55  m935-19
+e7544a3726392a74dd695ba40f49e115d57e7bb2647fb8801af8d9510598f6d6  m935-20
+6d96495f3044984a16af8b65dfef4e9130af5d349df6607d27c0e953aa6e74cd  m940-ext88-96
 171956611058cc7f2b01810fd704f8c74978b744811b6192e2bfb3341e774341  m957-151
 4c8691ac53fe11e444ab76947a91bf219c6b384d3184fabf120f23f8bd49ff08  m957-160
 0c4d0ba69fa0e32127f2f88a603279ed2db5c4019f92526065b875373944237a  m957-163
@@ -1063,6 +1228,89 @@ fb45bb665fcc2699c7277d1c527da0995b2038ada5923e460f090050bc9c1ae2  m957-180
 e442155977bb5032ba3e355c7825789d3d48708ec879aeffb079eb0d9e9a2567  m957-212
 3f3d871b96327f930064140bf1338b3550e818b6eca23309f3dc38f77f69155a  m957-215
 56c97f73c68a2b87a5dc90ec876715ccc347b8ebbf8033b5a3f26d9d099c0964  m957-217
+58cded0c6a3d6efa1efc775d59fc9baa862d98cf56acc94dc7e9edbdb2d7b7a8  m963-118
+12816efc54c6adbca6ad2ed435943eab9cf47d5cf7a21a78ac01af4ba5cc8742  m974-0
+ce49df2633a3246fb0396af7afa7bbc447970afb8da56196efd89ddbaa4c8774  m974-1
+6e0c980bd4a252b94ae4e6926265494c08437e88dd0341083db48656a9a4cab8  m974-2
+ea3544fab65fe6c676e35b234924ba72aaf10c766fa9033748ce2ff0f36d33ac  m974-3
+d357085b4c8f823336d346a307d5a1dbd0205742ebbfd34cbf9e215f9564d98e  m974-4
+5fa2e7ced8cfaaaf3ef430eb1168c362ff5019ff5b9f733cdd4e1222042eb0d9  m974-5
+a0f318cf78466c12243107eb6d4415bb12209fdf4dcb7ea49831eb38744a1131  m974-6
+bb3ec48f2da19378543579cdaee5d24961e4aa79ac87444ffcd86aa6f408f05a  m974-7
+73c3c308f018c9797356afece177feaf4ca83a74282f05215ca7d990703061ff  m974-8
+6d37560bd248b1567c89a3ece95167a2b2b3a1d4baad100260cee430b6171e1b  m974-9
+e4e4c597fc7b9113894e8bc955876269508ebc27bb0e3baaf59732a84878d965  m974-10
+3f1c465512fe127e32c5d85c7f78337a15a221b2c9ab0f4efad84ba44fb49508  m974-11
+e41e92817770b8365a248f4f43fa4b93d2813a9aed54b8a69bf8d9e841029ca9  m974-12
+1a341243005b757cbb2134f7aed8f940596984e67abde1602c95a3a9cb4e415d  m974-13
+2ddf228857ac3e8bbdda902bed8f1f2fb823241f6940f94d6a773ad6316a74f7  m974-14
+51d891ffe8e5fc046f051a5e7176381ede0c701f0c19d8b202e12c7ffa87fb4b  m974-16
+fbd0c038663b48bd5249129e5c882558318b0c8f469ffcb9f457af05681b43e4  m974-17
+f82c08eda36561fef64c53d1eb969bd2db388ad300e0ceac130d3e4e9ba2087a  m974-19
+b5339d24ab239bfa8ca232ce8196989399691cbe06520fddf2202048c91e3a5a  m974-20
+ee285f50fa8bcf18f76d2127db9fdba04aaf9187b352f09d78dafdabd781c31b  m974-21
+c39c5a1f16c970d2ee40ade21c1a4b06f8d699c87bdaa5dbcde6b880fd147d85  m974-22
+32c3fa226155c670c8b80b3923556bc6133adb74931ccc979728a9df295dcb24  m974-24
+0e3fd6170115db8b15bcd2694731b0e8cbb423099ebc0499d46096fa3354d7bd  m974-25
+fe6e809abd76ade153ab537ce78de3952dc1dd76f6bbaabfb21c2dac3c7a8ce1  m974-26
+4fe5a051275aa941cf300620a02be05293402142e57495b2379aba959418dc9d  m974-27
+15ff0fdb0cdc467f259c47c5d6f752bc6dee7c766dbbe62c640b47ec6f0984ce  m974-28
+a931506f3e2e9ebf58d6e1dbe377365b43482fead709daf998b5185857856d15  m974-29
+2b3346a2a735043bb1701328df655fb171e29c31df06695c57d4a1e9ae57d44f  m974-30
+b656042cd7383b8c9070287bdb4b9e5a89bad9541b213d37c9d03b99b63d7698  m974-31
+78937e9fbe823a11c016c668c919b1b4ae00401d30c569378945d76db1397f67  m974-32
+fbce351ee9aa54d8a61eae9844c756eda669cbbedec770c518e89be6962afa14  m974-33
+b0210d1efd14795ed01ae8440be36824e9396b62ef75d02297be418e10c65666  m974-34
+f47fc02ead4bbec82337cee7b3587485650c8435eb2ec495510c0f4957143f7b  m974-35
+6d30d29120202582f6abe3ce2114fe77730d0a6fead53f1601448579462637c5  m974-36
+85ec758ccce767545c111e98254f4e5d42e70190b480e9eec123f7193368cba7  m974-37
+dc7d432d8c47281ed5d819c1bc7f51bb9f88311634bc62a0baffd7f509fe6e79  m974-38
+b71a26888c7f2e1090e4503a756bb28e3d89bdc9fbe5872a0b9add84c74a73a1  m974-39
+60577433a7ddf28936a2be58aab285cab5a3df284a6df27b8dbb62dc8cdd5baa  m974-40
+90d80248516a0da62ea89e1eebec91edecce78dfe9b91de77d78f45029950d14  m974-41
+d3ee65f698f5363f70e1e36fd98fcd49a745eb559bc74b4783d2b9cc59495228  m974-42
+eb1fc7d9c5eefdb3fba1330e8ebf610df7a1d20505c21a8926a9503f387688eb  m974-43
+b504fa9ad780224a834ae0282d84cd14f0c480056b4b3336612b1a5cd8360d64  m974-44
+5aaa71d8cabd57237d9dd49df7b71be83a7a84914d8cb3f0e01a79ba137f1db0  m974-45
+7827d6c57a481b063dd46eb443e74348ecc184ae84921ffc10b05c94bdf38aaa  m974-46
+57ccdbfa9514520f57c4f1aeeb4e87c4365bae0ac1934f2f0639fae92d7aa989  m974-47
+295eef486d1d5b07ae042318caf53d97ebdbe2c2f6176b5b8bfa9f8acd9e4f7a  m974-48
+39943c8d9f2886db4683c20fc9149d00ce4aaca09d425540ca40655ddd4cec32  m974-49
+f4f9788ea83f900bef1280cd7387cf0469bb5e1fc0f14adcf99e80289a9109d7  m974-50
+388ddd06003c9dd4c51809b64aec36c5b22af418d0ff7b79fd737392570f2c5e  m974-52
+c305e04dad83c76ede9c44642ed839b848b8b099ce70100164f9ede89b30c92d  m974-53
+067761c9c112c45fdf968577b243d17ac9a7b7d386406bcc381c54ee159a591f  m974-54
+078d452456e13d59102228c03366f5c51bd8f61453426e29d53d985ac60a4638  m974-55
+ca24d8549b44d7b29eb4b6a2ce65a3c3a350c5f7f45669a35bc54587f21062d0  m974-57
+b6fe1f3c135e38301ada136041e1a12fa267ec0b520393532f96322b8fc3d9d1  m974-58
+108ab742cf3972a6caa34690992dc093af7210353bb390fa2f614c9a6b7b7338  m974-59
+bb7470db839dfd1f4ec8e23c6d5b65b0f0faf406b320b84e491b8dfb21102f90  m974-60
+35f23d75f00fff05392130ea241f2a50cb8c0272b14f9b522ed80150ceb73d7c  m974-61
+292748e468b26c78b1078457e4607b8e9fa6580638f2aee330d7e8380ad1e5dd  m974-62
+8a41d90feae457c5a275df25f61c365cd974f77446cf99753ed4b22939459e61  m974-65
+b5937e3cd4070eba514d736929f067bf71a14122b5b91069eb961f8b36a62301  m974-66
+f4fea9df8ae727185cce0df09cb7d6677cefe54d254c7154d2c9653031bb9160  m974-67
+a57cc0c5185c2abdfb3253155183185e7538402f1ca06128de20df7064d2b445  m974-68
+378fc1bdb2ba9e42f41649782b2784fdee595a0d15b1887ab7855453cf3c2fd8  m974-69
+51413a61e9d330a80d419a3213338a42dc3196e91c5250e5fd5b72108ae44a23  m974-70
+4daaf9877629c000dec6c4724557e0528de1d2b06302813d15b28ebc2e5b5cae  m974-71
+1814404aed53a9fabeb2bcddd2ff654b76fc50b18c6f59862fd0ddb03ebfa0d0  m974-72
+fc7d31aaa06019632cde2536828e7e91cd260f5ab75cbcbff70c423e49e6b46b  m974-73
+7683a32b17928fcc0956c0ff341e28c548c0e50fe6127ab04f0a064d60403a5a  m974-74
+b5feb5e33574145db2eda1cf207365b61c6b4500f99968e8bfccab45efe40bef  m974-76
+ee3ad255cc8516d4c171c9e31124b7e807baa7794e532f885a534918db94a767  m974-77
+ed4aa7a047008e56e2574e4e96781ab0e1c6d0f20095a70f258ca33b9aaa3d57  m974-78
+2de65ca8dca1e2e0e4aa0b5658d06591473038ceef04d85c93814bf05e38d46e  m974-79
+c9f6e210934477593b2f02cdf787994bfd62ff75d9692c4f255e3719d489eaf8  m974-80
+e7df63faa0f542a78e9faeb3be1388648493702f049aba41be0086e9d5c27241  m974-81
+e4a210977d6c03c159b01041a1deebff13922e4993ab0a7e32c95810670fbc6c  m974-82
+e048e77ec6576988f2615baaf8f0259b2b37baa8f93ea2a90e7263b0e34b81ce  m974-83
+5fe6e1957a21161bd278936fc2f2258ffbe60cc2626f91adabef9b0d17efc5b4  m974-84
+3787b190d36e51355166bf37f8c56aa40c4c2d91a506dd693a37505495edabae  m974-85
+efd32c1aced9201f8c0cd74c2035cbdf04dd11b6ec9fbfda3a2ae5ac9133d0b1  m974-86
+87837e42b20f72fb92261c51d92810aa89a83d224fe946c78345d14701442418  m974-87
+b8b45fbccb3a8b66dd8bb3a2e28c8e54fb22b72d40f1fb6392ab0a686e6dc421  m974-88
+916ca41db123bcfe9333a17276bbe1f804ae2102ebb62bfa1f4c7cd67e922065  m974-89
 cb25901912a684958a62b6ade34b79e1b657af4927a7b93e71d16644af6f4611  m995-10
 77a0e7b207bd301001456d01f0e12df4c8c0a24f15df3a2f33c2f2b6a6fdee1b  m995-11
 8c4768788375ca79fbb1f5cdbfe28a7bb7fa3535e41dfe633b1bd1ef80838491  m995-15
