@@ -8,18 +8,24 @@ To our knowledge, this is the **first public Massachusetts-focused Lean project*
 
 ## What has been proved?
 
-**Snapshot of December 22, 2026 · Batch 24 · Lean 4.24.0**
+**Snapshot of December 22, 2026 · Batch 25 · Lean 4.24.0**
 
 | Source | Units with a proof | Coverage | Pending | Text records linked to proofs |
 |---|---:|---:|---:|---:|
 | Constitution | 223 / 233 | 95.71% | 10 | 223 / 233 |
-| General Laws | 452 / 615 | 73.50% | 163 | 530 / 24,620 |
-| Regulations | 1,295 / 1,488 | 87.03% | 193 | 1,319 / 18,133 |
-| **All three** | **1,970 / 2,336** | **84.33%** | **366** | **2,072 / 42,986** |
+| General Laws | 500 / 615 | 81.30% | 115 | 600 / 24,620 |
+| Regulations | 1,486 / 1,488 | 99.87% | 2 | 1,519 / 18,133 |
+| **All three** | **2,209 / 2,336** | **94.56%** | **127** | **2,342 / 42,986** |
 
-A unit is a statutory chapter, a regulatory chapter, or one constitutional entry in the snapshot. A unit counts once when at least one substantive proposition or worked example is linked to its text and checked in Lean. Of the 1,970 units, [1,503 have a theorem linked only to that unit and 467 rely exclusively on shared theorems](data/coverage.csv).
+A unit is a statutory chapter, a regulatory chapter, or one constitutional entry in the snapshot. A unit counts once when at least one substantive proposition or worked example is linked to its text and checked in Lean. Of the 2,209 units, [1,734 have a theorem linked only to that unit and 475 rely exclusively on shared theorems](data/coverage.csv).
 
-**4.82% of nonempty text records have a direct proof link.** Whole-provision semantic review is a separate milestone. No provision has yet passed that review. The inventory includes historical material, headings and notes. The project makes no claim that every current Massachusetts law has been collected or verified.
+**5.45% of nonempty text records have a direct proof link.** Whole-provision semantic review is a separate milestone. No provision has yet passed that review. The inventory includes historical material, headings and notes. The project makes no claim that every current Massachusetts law has been collected or verified.
+
+## Can a reinstatement applicant meet both conditions?
+
+[249 CMR 3.04(3)(c), page 3](https://www.mass.gov/doc/249-cmr-3-application-and-licensure/download#page=3) concerns podiatry licenses that lapsed more than five years ago. The opening clause excludes applicants who meet (b). Item 1 requires them to meet all of (b). With identical scope and timing the branch is unreachable.
+
+[Lean proofs and witnesses](v5/practice25/Practice25.lean#L232-L285) distinguish two readings. If item 1 imports just the documentation requirements, a competent applicant with complete paperwork but insufficient out-of-state practice can qualify in the model. If intake and decision occur at different times, an applicant missing only a certificate can supply it later. Which reading the board uses remains open.
 
 ## A counterexample you can check
 
@@ -51,11 +57,11 @@ Other examples include [the age of caregiver authorization witnesses](v5/accrual
 | [Inventory](data/inventory.csv) | 45,338 records | 42,986 have text. 2,352 are empty, including status entries. |
 | [Initial translation](v3/stats.json) | 42,100 records with candidates | The other nonempty records comprise 784 text-only and 102 quarantined records. |
 | [Generated Lean](v3/checked.csv) | 364 modules, 500,079 segments | 315,479 segments contain candidate rules. Generated tests use synthetic facts. |
-| [Topic proofs](PROGRESS.md) | 1,903 distinct registered theorems | 2,366 distinct source–theorem pairs, with assumptions and scope. |
-| [Technical verification](VERIFY.md) | 304 modules, 5,247 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
+| [Topic proofs](PROGRESS.md) | 2,188 distinct registered theorems | 2,690 distinct source–theorem pairs, with assumptions and scope. |
+| [Technical verification](VERIFY.md) | 318 modules, 5,541 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
 
 For a searchable offline view, download the repository, extract it and open [the HTML index](data/index.html). It contains the linked source texts and Lean declarations. Many explanatory notes are in Chinese. For a machine-readable breakdown see [the progress report](PROGRESS.md).
 
-The next priorities are the 163 statutory and 193 regulatory chapters without registered results, independent review of shared proofs, and whole-provision validation. Eight constitutional headings and two notes remain in the denominator. No exhaustive all-pairs conflict search has been performed.
+The next priorities are the 115 statutory and 2 regulatory chapters without registered results, independent review of shared proofs, and whole-provision validation. Eight constitutional headings and two notes remain in the denominator. No exhaustive all-pairs conflict search has been performed.
 
 This research snapshot is unofficial. Check the applicable official version and the assumptions of each model before drawing legal conclusions.
