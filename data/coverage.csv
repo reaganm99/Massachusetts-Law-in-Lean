@@ -14,26 +14,26 @@ cmr,us-ma/cmr/title-101/chapter-27.00,12,1,1,1,single,112
 cmr,us-ma/cmr/title-101/chapter-28.00,11,1,1,1,single,123
 cmr,us-ma/cmr/title-101/chapter-30.00,20,1,1,1,single,138
 cmr,us-ma/cmr/title-101/chapter-304.00,10,1,1,1,single,157
-cmr,us-ma/cmr/title-101/chapter-305.00,5,1,1,0,shared,163
-cmr,us-ma/cmr/title-101/chapter-306.00,5,1,1,0,shared,168
+cmr,us-ma/cmr/title-101/chapter-305.00,5,2,2,1,single,162 163
+cmr,us-ma/cmr/title-101/chapter-306.00,5,2,2,1,single,167 168
 cmr,us-ma/cmr/title-101/chapter-307.00,5,1,1,1,single,173
-cmr,us-ma/cmr/title-101/chapter-309.00,5,1,1,0,shared,178
+cmr,us-ma/cmr/title-101/chapter-309.00,5,2,2,1,single,177 178
 cmr,us-ma/cmr/title-101/chapter-31.00,7,1,1,1,single,186
-cmr,us-ma/cmr/title-101/chapter-310.00,5,1,1,0,shared,190
-cmr,us-ma/cmr/title-101/chapter-312.00,5,1,1,0,shared,195
+cmr,us-ma/cmr/title-101/chapter-310.00,5,2,3,2,single,189 190
+cmr,us-ma/cmr/title-101/chapter-312.00,5,2,2,1,single,194 195
 cmr,us-ma/cmr/title-101/chapter-313.00,5,1,1,1,single,200
 cmr,us-ma/cmr/title-101/chapter-314.00,1,1,2,2,single,203
-cmr,us-ma/cmr/title-101/chapter-315.00,5,1,1,0,shared,207
+cmr,us-ma/cmr/title-101/chapter-315.00,5,2,2,1,single,205 207
 cmr,us-ma/cmr/title-101/chapter-316.00,6,1,1,1,single,212
-cmr,us-ma/cmr/title-101/chapter-317.00,5,1,1,0,shared,218
+cmr,us-ma/cmr/title-101/chapter-317.00,5,2,2,1,single,217 218
 cmr,us-ma/cmr/title-101/chapter-318.00,5,1,1,1,single,223
-cmr,us-ma/cmr/title-101/chapter-319.00,5,1,1,0,shared,227
+cmr,us-ma/cmr/title-101/chapter-319.00,5,2,2,1,single,226 227
 cmr,us-ma/cmr/title-101/chapter-320.00,7,1,1,1,single,233
 cmr,us-ma/cmr/title-101/chapter-321.00,5,1,1,1,single,239
 cmr,us-ma/cmr/title-101/chapter-322.00,7,1,1,1,single,243
-cmr,us-ma/cmr/title-101/chapter-323.00,5,1,1,0,shared,251
+cmr,us-ma/cmr/title-101/chapter-323.00,5,2,2,1,single,250 251
 cmr,us-ma/cmr/title-101/chapter-324.00,7,1,1,1,single,256
-cmr,us-ma/cmr/title-101/chapter-327.00,8,1,1,0,shared,263
+cmr,us-ma/cmr/title-101/chapter-327.00,8,2,3,2,single,263 265
 cmr,us-ma/cmr/title-101/chapter-329.00,7,1,1,1,single,272
 cmr,us-ma/cmr/title-101/chapter-330.00,6,1,1,1,single,279
 cmr,us-ma/cmr/title-101/chapter-331.00,8,2,1,1,single,286 287
@@ -41,51 +41,51 @@ cmr,us-ma/cmr/title-101/chapter-334.00,5,1,1,1,single,292
 cmr,us-ma/cmr/title-101/chapter-337.00,9,1,1,1,single,297
 cmr,us-ma/cmr/title-101/chapter-339.00,6,1,1,1,single,307
 cmr,us-ma/cmr/title-101/chapter-343.00,5,1,1,1,single,313
-cmr,us-ma/cmr/title-101/chapter-345.00,7,1,1,0,shared,317
-cmr,us-ma/cmr/title-101/chapter-346.00,5,1,1,0,shared,325
+cmr,us-ma/cmr/title-101/chapter-345.00,7,2,3,2,single,317 319
+cmr,us-ma/cmr/title-101/chapter-346.00,5,2,3,2,single,323 325
 cmr,us-ma/cmr/title-101/chapter-347.00,5,1,1,1,single,329
-cmr,us-ma/cmr/title-101/chapter-348.00,5,1,1,0,shared,334
-cmr,us-ma/cmr/title-101/chapter-349.00,5,1,1,0,shared,340
+cmr,us-ma/cmr/title-101/chapter-348.00,5,2,2,1,single,333 334
+cmr,us-ma/cmr/title-101/chapter-349.00,5,2,3,2,single,338 340
 cmr,us-ma/cmr/title-101/chapter-350.00,7,1,1,1,single,345
 cmr,us-ma/cmr/title-101/chapter-351.00,5,1,1,1,single,351
-cmr,us-ma/cmr/title-101/chapter-352.00,5,1,1,0,shared,356
+cmr,us-ma/cmr/title-101/chapter-352.00,5,2,2,1,single,355 356
 cmr,us-ma/cmr/title-101/chapter-353.00,5,1,1,1,single,361
 cmr,us-ma/cmr/title-101/chapter-355.00,5,1,1,1,single,366
 cmr,us-ma/cmr/title-101/chapter-356.00,5,1,1,1,single,371
-cmr,us-ma/cmr/title-101/chapter-358.00,5,1,1,0,shared,376
-cmr,us-ma/cmr/title-101/chapter-359.00,5,1,1,0,shared,381
-cmr,us-ma/cmr/title-101/chapter-361.00,7,1,1,0,shared,387
+cmr,us-ma/cmr/title-101/chapter-358.00,5,2,2,1,single,375 376
+cmr,us-ma/cmr/title-101/chapter-359.00,5,2,2,1,single,379 381
+cmr,us-ma/cmr/title-101/chapter-361.00,7,2,2,1,single,385 387
 cmr,us-ma/cmr/title-101/chapter-362.00,5,1,1,1,single,393
-cmr,us-ma/cmr/title-101/chapter-410.00,5,1,1,0,shared,398
+cmr,us-ma/cmr/title-101/chapter-410.00,5,2,2,1,single,397 398
 cmr,us-ma/cmr/title-101/chapter-411.00,5,1,1,1,single,403
-cmr,us-ma/cmr/title-101/chapter-412.00,5,1,1,0,shared,408
-cmr,us-ma/cmr/title-101/chapter-413.00,5,1,1,0,shared,413
-cmr,us-ma/cmr/title-101/chapter-414.00,5,1,2,0,shared,418
-cmr,us-ma/cmr/title-101/chapter-415.00,5,1,1,0,shared,423
+cmr,us-ma/cmr/title-101/chapter-412.00,5,2,3,2,single,407 408
+cmr,us-ma/cmr/title-101/chapter-413.00,5,2,2,1,single,412 413
+cmr,us-ma/cmr/title-101/chapter-414.00,5,2,3,1,single,417 418
+cmr,us-ma/cmr/title-101/chapter-415.00,5,2,2,1,single,422 423
 cmr,us-ma/cmr/title-101/chapter-416.00,5,1,1,1,single,428
-cmr,us-ma/cmr/title-101/chapter-417.00,5,1,1,0,shared,433
-cmr,us-ma/cmr/title-101/chapter-418.00,5,1,1,0,shared,438
-cmr,us-ma/cmr/title-101/chapter-419.00,5,1,1,0,shared,443
-cmr,us-ma/cmr/title-101/chapter-420.00,5,1,1,0,shared,448
-cmr,us-ma/cmr/title-101/chapter-421.00,5,1,1,0,shared,453
-cmr,us-ma/cmr/title-101/chapter-422.00,5,1,1,0,shared,458
-cmr,us-ma/cmr/title-101/chapter-423.00,5,1,1,0,shared,463
-cmr,us-ma/cmr/title-101/chapter-424.00,5,1,1,0,shared,468
-cmr,us-ma/cmr/title-101/chapter-425.00,5,1,1,0,shared,473
-cmr,us-ma/cmr/title-101/chapter-426.00,5,1,1,0,shared,478
-cmr,us-ma/cmr/title-101/chapter-427.00,5,1,1,0,shared,483
-cmr,us-ma/cmr/title-101/chapter-428.00,5,1,1,0,shared,488
-cmr,us-ma/cmr/title-101/chapter-429.00,5,1,1,0,shared,493
-cmr,us-ma/cmr/title-101/chapter-430.00,5,1,1,0,shared,498
-cmr,us-ma/cmr/title-101/chapter-431.00,5,1,1,0,shared,503
-cmr,us-ma/cmr/title-101/chapter-432.00,5,1,1,0,shared,508
+cmr,us-ma/cmr/title-101/chapter-417.00,5,2,2,1,single,432 433
+cmr,us-ma/cmr/title-101/chapter-418.00,5,2,3,2,single,437 438
+cmr,us-ma/cmr/title-101/chapter-419.00,5,2,2,1,single,442 443
+cmr,us-ma/cmr/title-101/chapter-420.00,5,2,2,1,single,447 448
+cmr,us-ma/cmr/title-101/chapter-421.00,5,2,2,1,single,452 453
+cmr,us-ma/cmr/title-101/chapter-422.00,5,2,2,1,single,457 458
+cmr,us-ma/cmr/title-101/chapter-423.00,5,2,3,2,single,462 463
+cmr,us-ma/cmr/title-101/chapter-424.00,5,2,2,1,single,467 468
+cmr,us-ma/cmr/title-101/chapter-425.00,5,2,2,1,single,472 473
+cmr,us-ma/cmr/title-101/chapter-426.00,5,2,2,1,single,477 478
+cmr,us-ma/cmr/title-101/chapter-427.00,5,2,2,1,single,482 483
+cmr,us-ma/cmr/title-101/chapter-428.00,5,2,2,1,single,487 488
+cmr,us-ma/cmr/title-101/chapter-429.00,5,2,2,1,single,492 493
+cmr,us-ma/cmr/title-101/chapter-430.00,5,2,2,1,single,497 498
+cmr,us-ma/cmr/title-101/chapter-431.00,5,2,2,1,single,502 503
+cmr,us-ma/cmr/title-101/chapter-432.00,5,2,2,1,single,507 508
 cmr,us-ma/cmr/title-101/chapter-444.00,5,1,1,1,single,514
 cmr,us-ma/cmr/title-101/chapter-446.00,6,1,1,1,single,519
-cmr,us-ma/cmr/title-101/chapter-449.00,5,1,1,0,shared,524
-cmr,us-ma/cmr/title-101/chapter-451.00,5,1,1,0,shared,529
-cmr,us-ma/cmr/title-101/chapter-512.00,7,1,1,0,shared,537
-cmr,us-ma/cmr/title-101/chapter-514.00,7,1,1,0,shared,544
-cmr,us-ma/cmr/title-101/chapter-515.00,7,1,1,0,shared,551
+cmr,us-ma/cmr/title-101/chapter-449.00,5,2,2,1,single,522 524
+cmr,us-ma/cmr/title-101/chapter-451.00,5,2,2,1,single,528 529
+cmr,us-ma/cmr/title-101/chapter-512.00,7,2,2,1,single,533 537
+cmr,us-ma/cmr/title-101/chapter-514.00,7,2,2,1,single,543 544
+cmr,us-ma/cmr/title-101/chapter-515.00,7,2,4,3,single,550 551
 cmr,us-ma/cmr/title-101/chapter-516.00,6,1,1,1,single,555
 cmr,us-ma/cmr/title-101/chapter-613.00,8,1,1,1,single,562
 cmr,us-ma/cmr/title-101/chapter-614.00,7,1,1,1,single,568
@@ -104,8 +104,8 @@ cmr,us-ma/cmr/title-103/chapter-410.00,18,1,1,1,single,751
 cmr,us-ma/cmr/title-103/chapter-411.00,16,1,1,1,single,766
 cmr,us-ma/cmr/title-103/chapter-420.00,17,1,1,1,single,780
 cmr,us-ma/cmr/title-103/chapter-421.00,26,1,1,1,single,813
-cmr,us-ma/cmr/title-103/chapter-423.00,19,1,1,0,shared,818
-cmr,us-ma/cmr/title-103/chapter-424.00,13,1,1,0,shared,837
+cmr,us-ma/cmr/title-103/chapter-423.00,19,2,3,2,single,818 825
+cmr,us-ma/cmr/title-103/chapter-424.00,13,2,2,1,single,837 842
 cmr,us-ma/cmr/title-103/chapter-425.00,13,1,1,1,single,856
 cmr,us-ma/cmr/title-103/chapter-430.00,39,1,1,1,single,893
 cmr,us-ma/cmr/title-103/chapter-431.00,17,2,2,1,single,902 910
@@ -116,13 +116,13 @@ cmr,us-ma/cmr/title-103/chapter-462.00,17,1,1,1,single,974
 cmr,us-ma/cmr/title-103/chapter-463.00,26,1,1,1,single,993
 cmr,us-ma/cmr/title-103/chapter-464.00,23,1,1,1,single,1018
 cmr,us-ma/cmr/title-103/chapter-465.00,19,1,1,1,single,1041
-cmr,us-ma/cmr/title-103/chapter-471.00,16,1,1,0,shared,1058
+cmr,us-ma/cmr/title-103/chapter-471.00,16,2,2,1,single,1058 1059
 cmr,us-ma/cmr/title-103/chapter-477.00,14,1,1,1,single,1076
 cmr,us-ma/cmr/title-103/chapter-478.00,15,1,1,1,single,1096
 cmr,us-ma/cmr/title-103/chapter-481.00,26,1,1,1,single,1107
 cmr,us-ma/cmr/title-103/chapter-482.00,13,1,1,1,single,1132
 cmr,us-ma/cmr/title-103/chapter-483.00,22,1,1,1,single,1144
-cmr,us-ma/cmr/title-103/chapter-485.00,19,1,1,0,shared,1164
+cmr,us-ma/cmr/title-103/chapter-485.00,19,2,2,1,single,1164 1170
 cmr,us-ma/cmr/title-103/chapter-486.00,12,1,1,1,single,1184
 cmr,us-ma/cmr/title-103/chapter-491.00,27,1,1,1,single,1203
 cmr,us-ma/cmr/title-103/chapter-505.00,27,1,1,1,single,1222
@@ -133,8 +133,8 @@ cmr,us-ma/cmr/title-103/chapter-902.00,1,1,1,1,single,1276
 cmr,us-ma/cmr/title-103/chapter-903.00,5,1,1,1,single,1277
 cmr,us-ma/cmr/title-103/chapter-904.00,12,2,1,1,single,1283 1284
 cmr,us-ma/cmr/title-103/chapter-907.00,6,1,1,1,single,1294
-cmr,us-ma/cmr/title-103/chapter-910.00,8,1,1,0,shared,1301
-cmr,us-ma/cmr/title-103/chapter-911.00,8,1,1,0,shared,1312
+cmr,us-ma/cmr/title-103/chapter-910.00,8,2,2,1,single,1301 1303
+cmr,us-ma/cmr/title-103/chapter-911.00,8,2,2,1,single,1312 1315
 cmr,us-ma/cmr/title-103/chapter-914.00,6,1,1,1,single,1317
 cmr,us-ma/cmr/title-103/chapter-915.00,6,1,1,1,single,1324
 cmr,us-ma/cmr/title-103/chapter-916.00,3,1,1,1,single,1329
@@ -158,7 +158,7 @@ cmr,us-ma/cmr/title-103/chapter-973.00,10,1,1,1,single,1472
 cmr,us-ma/cmr/title-103/chapter-974.00,12,1,1,1,single,1481
 cmr,us-ma/cmr/title-103/chapter-979.00,3,1,1,1,single,1487
 cmr,us-ma/cmr/title-104/chapter-25.00,4,3,3,2,single,1489 1491 1492
-cmr,us-ma/cmr/title-104/chapter-26.00,3,1,2,0,shared,1495
+cmr,us-ma/cmr/title-104/chapter-26.00,3,2,3,1,single,1494 1495
 cmr,us-ma/cmr/title-104/chapter-27.00,18,1,1,1,single,1506
 cmr,us-ma/cmr/title-104/chapter-28.00,21,1,1,1,single,1521
 cmr,us-ma/cmr/title-104/chapter-29.00,16,1,2,1,single,1536
@@ -167,17 +167,17 @@ cmr,us-ma/cmr/title-104/chapter-31.00,6,1,1,1,single,1564
 cmr,us-ma/cmr/title-104/chapter-32.00,10,1,1,1,single,1569
 cmr,us-ma/cmr/title-104/chapter-33.00,5,1,1,1,single,1579
 cmr,us-ma/cmr/title-105/chapter-100.00,35,1,1,1,single,1580
-cmr,us-ma/cmr/title-105/chapter-120.00,477,1,1,0,shared,1619
+cmr,us-ma/cmr/title-105/chapter-120.00,477,2,2,1,single,1619 1661
 cmr,us-ma/cmr/title-105/chapter-121.00,29,1,1,1,single,2107
 cmr,us-ma/cmr/title-105/chapter-122.00,19,1,1,1,single,2136
 cmr,us-ma/cmr/title-105/chapter-123.00,16,1,1,1,single,2155
 cmr,us-ma/cmr/title-105/chapter-124.00,5,1,1,1,single,2173
-cmr,us-ma/cmr/title-105/chapter-125.00,20,1,1,0,shared,2176
+cmr,us-ma/cmr/title-105/chapter-125.00,20,2,2,1,single,2176 2191
 cmr,us-ma/cmr/title-105/chapter-127.00,35,1,1,1,single,2196
 cmr,us-ma/cmr/title-105/chapter-130.00,201,1,1,1,single,2231
 cmr,us-ma/cmr/title-105/chapter-135.00,19,1,1,1,single,2436
 cmr,us-ma/cmr/title-105/chapter-140.00,134,1,1,1,single,2455
-cmr,us-ma/cmr/title-105/chapter-141.00,43,1,1,0,shared,2586
+cmr,us-ma/cmr/title-105/chapter-141.00,43,2,2,1,single,2586 2619
 cmr,us-ma/cmr/title-105/chapter-143.00,16,1,1,1,single,2630
 cmr,us-ma/cmr/title-105/chapter-145.00,80,1,1,1,single,2650
 cmr,us-ma/cmr/title-105/chapter-150.00,91,1,1,1,single,2730
@@ -186,7 +186,7 @@ cmr,us-ma/cmr/title-105/chapter-155.00,16,1,1,1,single,2844
 cmr,us-ma/cmr/title-105/chapter-156.00,14,1,1,1,single,2859
 cmr,us-ma/cmr/title-105/chapter-157.00,23,1,1,1,single,2875
 cmr,us-ma/cmr/title-105/chapter-158.00,46,1,1,1,single,2898
-cmr,us-ma/cmr/title-105/chapter-164.00,198,1,1,0,shared,2942
+cmr,us-ma/cmr/title-105/chapter-164.00,198,2,2,1,single,2942 3027
 cmr,us-ma/cmr/title-105/chapter-168.00,24,1,1,1,single,3162
 cmr,us-ma/cmr/title-105/chapter-170.00,134,1,1,1,single,3174
 cmr,us-ma/cmr/title-105/chapter-171.00,17,1,1,1,single,3309
@@ -194,9 +194,9 @@ cmr,us-ma/cmr/title-105/chapter-172.00,7,1,1,1,single,3322
 cmr,us-ma/cmr/title-105/chapter-173.00,15,1,1,1,single,3329
 cmr,us-ma/cmr/title-105/chapter-180.00,63,1,1,1,single,3347
 cmr,us-ma/cmr/title-105/chapter-200.00,11,1,1,1,single,3408
-cmr,us-ma/cmr/title-105/chapter-201.00,17,1,1,0,shared,3422
+cmr,us-ma/cmr/title-105/chapter-201.00,17,2,3,2,single,3422 3426
 cmr,us-ma/cmr/title-105/chapter-205.00,21,1,1,1,single,3438
-cmr,us-ma/cmr/title-105/chapter-210.00,14,1,1,0,shared,3457
+cmr,us-ma/cmr/title-105/chapter-210.00,14,2,2,1,single,3457 3459
 cmr,us-ma/cmr/title-105/chapter-215.00,4,1,1,1,single,3472
 cmr,us-ma/cmr/title-105/chapter-220.00,5,1,1,1,single,3476
 cmr,us-ma/cmr/title-105/chapter-221.00,3,1,1,1,single,3480
@@ -205,7 +205,7 @@ cmr,us-ma/cmr/title-105/chapter-223.00,7,1,1,1,single,3495
 cmr,us-ma/cmr/title-105/chapter-225.00,5,1,1,1,single,3502
 cmr,us-ma/cmr/title-105/chapter-240.00,9,1,1,1,single,3510
 cmr,us-ma/cmr/title-105/chapter-260.00,5,1,1,1,single,3517
-cmr,us-ma/cmr/title-105/chapter-270.00,11,1,1,0,shared,3519
+cmr,us-ma/cmr/title-105/chapter-270.00,11,2,3,2,single,3519 3527
 cmr,us-ma/cmr/title-105/chapter-271.00,6,1,1,1,single,3530
 cmr,us-ma/cmr/title-105/chapter-300.00,30,1,1,1,single,3541
 cmr,us-ma/cmr/title-105/chapter-301.00,9,1,1,1,single,3571
@@ -222,12 +222,12 @@ cmr,us-ma/cmr/title-105/chapter-410.00,65,1,1,1,single,3653
 cmr,us-ma/cmr/title-105/chapter-420.00,103,1,1,1,single,3725
 cmr,us-ma/cmr/title-105/chapter-425.00,13,1,1,1,single,3823
 cmr,us-ma/cmr/title-105/chapter-430.00,113,1,1,1,single,3834
-cmr,us-ma/cmr/title-105/chapter-432.00,12,1,1,0,shared,3947
+cmr,us-ma/cmr/title-105/chapter-432.00,12,2,2,1,single,3947 3955
 cmr,us-ma/cmr/title-105/chapter-435.00,42,1,1,1,single,3957
 cmr,us-ma/cmr/title-105/chapter-440.00,23,1,1,1,single,4003
 cmr,us-ma/cmr/title-105/chapter-445.00,19,1,1,1,single,4028
-cmr,us-ma/cmr/title-105/chapter-450.00,65,1,1,0,shared,4046
-cmr,us-ma/cmr/title-105/chapter-451.00,90,1,1,0,shared,4115
+cmr,us-ma/cmr/title-105/chapter-450.00,65,2,3,2,single,4046 4080
+cmr,us-ma/cmr/title-105/chapter-451.00,90,2,2,1,single,4115 4117
 cmr,us-ma/cmr/title-105/chapter-460.00,48,1,2,2,single,4215
 cmr,us-ma/cmr/title-105/chapter-470.00,55,1,1,1,single,4248
 cmr,us-ma/cmr/title-105/chapter-480.00,18,1,2,2,single,4315
@@ -245,12 +245,12 @@ cmr,us-ma/cmr/title-105/chapter-675.00,24,1,1,1,single,4456
 cmr,us-ma/cmr/title-105/chapter-700.00,21,1,1,1,single,4468
 cmr,us-ma/cmr/title-105/chapter-720.00,16,1,1,1,single,4494
 cmr,us-ma/cmr/title-105/chapter-721.00,12,1,2,2,single,4510
-cmr,us-ma/cmr/title-105/chapter-722.00,6,1,1,0,shared,4519
-cmr,us-ma/cmr/title-105/chapter-724.00,7,1,1,0,shared,4526
+cmr,us-ma/cmr/title-105/chapter-722.00,6,2,2,1,single,4518 4519
+cmr,us-ma/cmr/title-105/chapter-724.00,7,2,2,1,single,4524 4526
 cmr,us-ma/cmr/title-105/chapter-726.00,6,1,1,1,single,4531
 cmr,us-ma/cmr/title-105/chapter-775.00,8,1,1,1,single,4535
-cmr,us-ma/cmr/title-105/chapter-802.00,26,1,1,0,shared,4542
-cmr,us-ma/cmr/title-105/chapter-803.00,26,1,1,0,shared,4568
+cmr,us-ma/cmr/title-105/chapter-802.00,26,2,3,2,single,4542 4556
+cmr,us-ma/cmr/title-105/chapter-803.00,26,2,3,2,single,4568 4576
 cmr,us-ma/cmr/title-105/chapter-910.00,28,1,1,1,single,4596
 cmr,us-ma/cmr/title-105/chapter-920.00,10,1,1,1,single,4627
 cmr,us-ma/cmr/title-105/chapter-960.00,9,1,1,1,single,4639
@@ -268,8 +268,8 @@ cmr,us-ma/cmr/title-106/chapter-367.00,43,1,2,2,single,4960
 cmr,us-ma/cmr/title-106/chapter-701.00,29,1,1,1,single,5005
 cmr,us-ma/cmr/title-106/chapter-702.00,33,1,1,1,single,5018
 cmr,us-ma/cmr/title-106/chapter-703.00,58,1,1,1,single,5089
-cmr,us-ma/cmr/title-106/chapter-704.00,38,2,1,0,shared,5109 5110
-cmr,us-ma/cmr/title-106/chapter-705.00,21,1,1,0,shared,5158
+cmr,us-ma/cmr/title-106/chapter-704.00,38,3,2,1,single,5107 5109 5110
+cmr,us-ma/cmr/title-106/chapter-705.00,21,2,2,1,single,5157 5158
 cmr,us-ma/cmr/title-106/chapter-706.00,52,1,2,2,single,5183
 cmr,us-ma/cmr/title-106/chapter-707.00,18,1,1,1,single,5230
 cmr,us-ma/cmr/title-106/chapter-708.00,6,1,1,1,single,5234
@@ -315,7 +315,7 @@ cmr,us-ma/cmr/title-110/chapter-11.00,24,1,1,1,single,5580
 cmr,us-ma/cmr/title-110/chapter-12.00,17,1,1,1,single,5612
 cmr,us-ma/cmr/title-110/chapter-13.00,4,1,1,1,single,5623
 cmr,us-ma/cmr/title-110/chapter-14.00,3,1,1,1,single,5625
-cmr,us-ma/cmr/title-110/chapter-15.00,17,4,9,1,single,5627 5628 5629 5634
+cmr,us-ma/cmr/title-110/chapter-15.00,17,11,37,18,single,5627 5628 5629 5630 5631 5633 5634 5635 5637 5642 5643
 cmr,us-ma/cmr/title-110/chapter-16.00,5,1,1,1,single,5648
 cmr,us-ma/cmr/title-110/chapter-18.00,16,1,1,1,single,5659
 cmr,us-ma/cmr/title-110/chapter-2.00,1,1,1,1,single,5665
@@ -398,11 +398,11 @@ cmr,us-ma/cmr/title-129/chapter-4.00,3,1,2,2,single,6560
 cmr,us-ma/cmr/title-130/chapter-401.000,15,1,1,1,single,6570
 cmr,us-ma/cmr/title-130/chapter-402.000,20,1,1,1,single,6588
 cmr,us-ma/cmr/title-130/chapter-403.000,25,1,1,1,single,6600
-cmr,us-ma/cmr/title-130/chapter-404.000,13,1,1,0,shared,6623
+cmr,us-ma/cmr/title-130/chapter-404.000,13,2,2,1,single,6623 6628
 cmr,us-ma/cmr/title-130/chapter-405.000,50,1,1,1,single,6639
 cmr,us-ma/cmr/title-130/chapter-406.000,18,1,1,1,single,6689
 cmr,us-ma/cmr/title-130/chapter-407.000,14,1,1,1,single,6709
-cmr,us-ma/cmr/title-130/chapter-408.000,33,1,1,0,shared,6718
+cmr,us-ma/cmr/title-130/chapter-408.000,33,2,2,1,single,6718 6730
 cmr,us-ma/cmr/title-130/chapter-409.000,21,1,1,1,single,6752
 cmr,us-ma/cmr/title-130/chapter-410.000,51,1,1,1,single,6777
 cmr,us-ma/cmr/title-130/chapter-411.000,13,1,1,1,single,6833
@@ -415,7 +415,7 @@ cmr,us-ma/cmr/title-130/chapter-417.000,22,1,1,1,single,6898
 cmr,us-ma/cmr/title-130/chapter-418.000,14,1,1,1,single,6919
 cmr,us-ma/cmr/title-130/chapter-419.000,21,1,1,1,single,6933
 cmr,us-ma/cmr/title-130/chapter-420.000,31,1,1,1,single,6956
-cmr,us-ma/cmr/title-130/chapter-421.000,26,1,1,0,shared,6985
+cmr,us-ma/cmr/title-130/chapter-421.000,26,2,2,1,single,6985 7001
 cmr,us-ma/cmr/title-130/chapter-422.000,32,1,2,1,single,7011
 cmr,us-ma/cmr/title-130/chapter-423.000,14,1,1,1,single,7044
 cmr,us-ma/cmr/title-130/chapter-424.000,20,1,1,1,single,7066
@@ -446,7 +446,7 @@ cmr,us-ma/cmr/title-130/chapter-457.000,10,1,1,1,single,7619
 cmr,us-ma/cmr/title-130/chapter-458.000,23,1,1,1,single,7622
 cmr,us-ma/cmr/title-130/chapter-461.000,17,1,1,1,single,7646
 cmr,us-ma/cmr/title-130/chapter-462.000,11,1,1,1,single,7670
-cmr,us-ma/cmr/title-130/chapter-463.000,11,1,1,0,shared,7673
+cmr,us-ma/cmr/title-130/chapter-463.000,11,2,2,1,single,7673 7678
 cmr,us-ma/cmr/title-130/chapter-464.000,19,1,1,1,single,7692
 cmr,us-ma/cmr/title-130/chapter-484.000,9,1,1,1,single,7701
 cmr,us-ma/cmr/title-130/chapter-485.000,13,1,1,1,single,7719
@@ -458,7 +458,7 @@ cmr,us-ma/cmr/title-130/chapter-505.000,8,1,1,1,single,7763
 cmr,us-ma/cmr/title-130/chapter-506.000,13,1,1,1,single,7774
 cmr,us-ma/cmr/title-130/chapter-508.000,14,1,1,1,single,7789
 cmr,us-ma/cmr/title-130/chapter-515.000,14,1,1,1,single,7799
-cmr,us-ma/cmr/title-130/chapter-516.000,11,1,1,0,shared,7813
+cmr,us-ma/cmr/title-130/chapter-516.000,11,2,2,1,single,7812 7813
 cmr,us-ma/cmr/title-130/chapter-517.000,11,1,1,1,single,7825
 cmr,us-ma/cmr/title-130/chapter-518.000,6,1,1,1,single,7836
 cmr,us-ma/cmr/title-130/chapter-519.000,13,1,1,1,single,7841
@@ -467,13 +467,13 @@ cmr,us-ma/cmr/title-130/chapter-522.000,5,1,1,1,single,7891
 cmr,us-ma/cmr/title-130/chapter-610.000,48,1,2,1,single,7901
 cmr,us-ma/cmr/title-130/chapter-630.000,44,1,1,1,single,7946
 cmr,us-ma/cmr/title-201/chapter-10.00,2,1,1,1,single,7986
-cmr,us-ma/cmr/title-201/chapter-11.00,25,1,1,0,shared,7988
+cmr,us-ma/cmr/title-201/chapter-11.00,25,2,2,1,single,7988 8006
 cmr,us-ma/cmr/title-201/chapter-12.00,7,1,1,1,single,8016
 cmr,us-ma/cmr/title-201/chapter-14.00,22,1,1,1,single,8021
 cmr,us-ma/cmr/title-201/chapter-16.00,10,1,1,1,single,8044
 cmr,us-ma/cmr/title-201/chapter-17.00,5,1,1,1,single,8052
 cmr,us-ma/cmr/title-201/chapter-18.00,5,1,1,1,single,8057
-cmr,us-ma/cmr/title-201/chapter-19.00,17,1,1,0,shared,8062
+cmr,us-ma/cmr/title-201/chapter-19.00,17,2,2,1,single,8062 8076
 cmr,us-ma/cmr/title-202/chapter-2.00,3,1,1,1,single,8078
 cmr,us-ma/cmr/title-202/chapter-3.00,13,1,1,1,single,8087
 cmr,us-ma/cmr/title-202/chapter-5.00,7,1,1,1,single,8094
@@ -611,12 +611,12 @@ cmr,us-ma/cmr/title-225/chapter-23.00,1,1,2,1,single,9229
 cmr,us-ma/cmr/title-225/chapter-24.00,9,2,1,1,single,9233 9234
 cmr,us-ma/cmr/title-225/chapter-25.00,5,1,1,1,single,9243
 cmr,us-ma/cmr/title-225/chapter-26.00,12,1,1,1,single,9248
-cmr,us-ma/cmr/title-225/chapter-27.00,13,1,1,0,shared,9256
+cmr,us-ma/cmr/title-225/chapter-27.00,13,2,2,1,single,9256 9261
 cmr,us-ma/cmr/title-225/chapter-28.00,18,1,2,2,single,9273
 cmr,us-ma/cmr/title-225/chapter-29.00,16,1,1,1,single,9288
 cmr,us-ma/cmr/title-225/chapter-4.00,12,1,1,1,single,9303
 cmr,us-ma/cmr/title-225/chapter-9.00,6,1,1,1,single,9316
-cmr,us-ma/cmr/title-230/chapter-12.00,1,1,1,0,shared,9321
+cmr,us-ma/cmr/title-230/chapter-12.00,1,1,2,1,single,9321
 cmr,us-ma/cmr/title-230/chapter-13.00,6,1,1,1,single,9325
 cmr,us-ma/cmr/title-230/chapter-14.00,6,1,1,1,single,9330
 cmr,us-ma/cmr/title-230/chapter-15.00,7,1,1,1,single,9336
@@ -624,20 +624,20 @@ cmr,us-ma/cmr/title-230/chapter-16.00,2,1,1,1,single,9341
 cmr,us-ma/cmr/title-230/chapter-17.00,1,1,1,1,single,9343
 cmr,us-ma/cmr/title-230/chapter-2.00,5,1,1,1,single,9344
 cmr,us-ma/cmr/title-230/chapter-6.00,13,2,1,1,single,9349 9350
-cmr,us-ma/cmr/title-231/chapter-2.00,5,1,1,0,shared,9363
+cmr,us-ma/cmr/title-231/chapter-2.00,5,2,2,1,single,9363 9365
 cmr,us-ma/cmr/title-231/chapter-3.00,6,1,1,1,single,9371
-cmr,us-ma/cmr/title-231/chapter-4.00,5,1,1,0,shared,9376
+cmr,us-ma/cmr/title-231/chapter-4.00,5,2,2,1,single,9376 9377
 cmr,us-ma/cmr/title-233/chapter-2.00,6,1,1,1,single,9379
 cmr,us-ma/cmr/title-233/chapter-3.00,3,1,1,1,single,9384
-cmr,us-ma/cmr/title-233/chapter-4.00,17,1,1,0,shared,9390
+cmr,us-ma/cmr/title-233/chapter-4.00,17,2,2,1,single,9390 9401
 cmr,us-ma/cmr/title-233/chapter-5.00,7,1,1,1,single,9406
-cmr,us-ma/cmr/title-234/chapter-2.00,3,1,1,0,shared,9412
+cmr,us-ma/cmr/title-234/chapter-2.00,3,1,2,1,single,9412
 cmr,us-ma/cmr/title-234/chapter-4.00,17,1,1,1,single,9416
 cmr,us-ma/cmr/title-234/chapter-5.00,20,1,1,1,single,9438
 cmr,us-ma/cmr/title-234/chapter-6.00,18,1,1,1,single,9467
 cmr,us-ma/cmr/title-234/chapter-7.00,6,1,1,1,single,9474
-cmr,us-ma/cmr/title-234/chapter-8.00,7,1,1,0,shared,9476
-cmr,us-ma/cmr/title-234/chapter-9.00,6,1,1,0,shared,9483
+cmr,us-ma/cmr/title-234/chapter-8.00,7,2,2,1,single,9476 9481
+cmr,us-ma/cmr/title-234/chapter-9.00,6,2,2,1,single,9483 9487
 cmr,us-ma/cmr/title-235/chapter-2.00,13,1,1,1,single,9492
 cmr,us-ma/cmr/title-235/chapter-3.00,5,1,1,1,single,9503
 cmr,us-ma/cmr/title-235/chapter-4.00,9,1,1,1,single,9507
@@ -646,12 +646,12 @@ cmr,us-ma/cmr/title-236/chapter-2.00,4,1,1,1,single,9527
 cmr,us-ma/cmr/title-236/chapter-3.00,2,1,1,1,single,9528
 cmr,us-ma/cmr/title-236/chapter-4.00,8,1,1,1,single,9530
 cmr,us-ma/cmr/title-236/chapter-5.00,1,1,1,1,single,9538
-cmr,us-ma/cmr/title-237/chapter-12.00,1,1,1,0,shared,9539
+cmr,us-ma/cmr/title-237/chapter-12.00,1,1,2,1,single,9539
 cmr,us-ma/cmr/title-237/chapter-13.00,15,1,1,1,single,9540
 cmr,us-ma/cmr/title-237/chapter-14.00,3,1,1,1,single,9556
 cmr,us-ma/cmr/title-237/chapter-15.00,2,1,1,1,single,9558
 cmr,us-ma/cmr/title-237/chapter-16.00,6,1,1,1,single,9561
-cmr,us-ma/cmr/title-237/chapter-17.00,2,1,1,0,shared,9566
+cmr,us-ma/cmr/title-237/chapter-17.00,2,2,2,1,single,9566 9567
 cmr,us-ma/cmr/title-237/chapter-18.00,2,1,1,1,single,9568
 cmr,us-ma/cmr/title-237/chapter-22.00,4,1,1,1,single,9570
 cmr,us-ma/cmr/title-237/chapter-23.00,3,1,1,1,single,9575
@@ -660,13 +660,13 @@ cmr,us-ma/cmr/title-239/chapter-4.00,14,1,1,1,single,9598
 cmr,us-ma/cmr/title-239/chapter-5.00,8,1,1,1,single,9613
 cmr,us-ma/cmr/title-240/chapter-10.00,7,1,1,1,single,9620
 cmr,us-ma/cmr/title-240/chapter-11.00,7,1,1,1,single,9626
-cmr,us-ma/cmr/title-240/chapter-2.00,3,1,1,0,shared,9633
+cmr,us-ma/cmr/title-240/chapter-2.00,3,2,2,1,single,9633 9635
 cmr,us-ma/cmr/title-240/chapter-3.00,4,1,1,1,single,9636
-cmr,us-ma/cmr/title-240/chapter-4.00,8,1,1,0,shared,9641
+cmr,us-ma/cmr/title-240/chapter-4.00,8,2,2,1,single,9641 9645
 cmr,us-ma/cmr/title-240/chapter-5.00,11,1,1,1,single,9649
-cmr,us-ma/cmr/title-240/chapter-6.00,8,1,1,0,shared,9661
+cmr,us-ma/cmr/title-240/chapter-6.00,8,2,2,1,single,9661 9662
 cmr,us-ma/cmr/title-240/chapter-7.00,10,1,1,1,single,9669
-cmr,us-ma/cmr/title-240/chapter-8.00,4,1,1,0,shared,9677
+cmr,us-ma/cmr/title-240/chapter-8.00,4,2,2,1,single,9677 9680
 cmr,us-ma/cmr/title-240/chapter-9.00,5,1,1,1,single,9682
 cmr,us-ma/cmr/title-241/chapter-2.00,6,1,1,1,single,9691
 cmr,us-ma/cmr/title-241/chapter-3.00,5,1,1,1,single,9693
@@ -680,7 +680,7 @@ cmr,us-ma/cmr/title-243/chapter-5.00,10,1,1,1,single,9749
 cmr,us-ma/cmr/title-244/chapter-10.00,2,1,1,1,single,9758
 cmr,us-ma/cmr/title-244/chapter-3.00,5,1,1,1,single,9764
 cmr,us-ma/cmr/title-244/chapter-4.00,9,1,1,1,single,9771
-cmr,us-ma/cmr/title-244/chapter-5.00,5,1,1,0,shared,9775
+cmr,us-ma/cmr/title-244/chapter-5.00,5,2,2,1,single,9775 9778
 cmr,us-ma/cmr/title-244/chapter-6.00,11,1,1,1,single,9781
 cmr,us-ma/cmr/title-244/chapter-7.00,6,1,1,1,single,9791
 cmr,us-ma/cmr/title-244/chapter-8.00,9,1,2,1,single,9800
@@ -689,7 +689,7 @@ cmr,us-ma/cmr/title-245/chapter-2.00,3,1,1,1,single,9811
 cmr,us-ma/cmr/title-245/chapter-3.00,7,1,1,1,single,9813
 cmr,us-ma/cmr/title-245/chapter-4.00,3,1,1,1,single,9821
 cmr,us-ma/cmr/title-245/chapter-5.00,2,1,1,1,single,9823
-cmr,us-ma/cmr/title-245/chapter-6.00,6,1,1,0,shared,9825
+cmr,us-ma/cmr/title-245/chapter-6.00,6,2,2,1,single,9825 9827
 cmr,us-ma/cmr/title-246/chapter-1.00,2,1,1,1,single,9831
 cmr,us-ma/cmr/title-246/chapter-2.00,3,1,1,1,single,9832
 cmr,us-ma/cmr/title-246/chapter-3.00,16,1,1,1,single,9836
@@ -957,15 +957,15 @@ cmr,us-ma/cmr/title-323/chapter-4.00,5,1,1,1,single,13009
 cmr,us-ma/cmr/title-323/chapter-6.00,8,1,2,2,single,13016
 cmr,us-ma/cmr/title-325/chapter-2.00,6,1,1,1,single,13024
 cmr,us-ma/cmr/title-330/chapter-10.00,10,1,1,1,single,13028
-cmr,us-ma/cmr/title-330/chapter-11.00,6,1,1,0,shared,13039
+cmr,us-ma/cmr/title-330/chapter-11.00,6,2,2,1,single,13039 13042
 cmr,us-ma/cmr/title-330/chapter-12.00,10,1,1,1,single,13045
 cmr,us-ma/cmr/title-330/chapter-13.00,8,1,1,1,single,13055
 cmr,us-ma/cmr/title-330/chapter-14.00,11,1,1,1,single,13065
 cmr,us-ma/cmr/title-330/chapter-15.00,6,1,1,1,single,13074
 cmr,us-ma/cmr/title-330/chapter-16.00,4,1,1,1,single,13079
 cmr,us-ma/cmr/title-330/chapter-18.00,2,1,1,1,single,13083
-cmr,us-ma/cmr/title-330/chapter-20.00,9,1,1,0,shared,13087
-cmr,us-ma/cmr/title-330/chapter-21.00,9,1,1,0,shared,13095
+cmr,us-ma/cmr/title-330/chapter-20.00,9,2,2,1,single,13087 13093
+cmr,us-ma/cmr/title-330/chapter-21.00,9,2,2,1,single,13095 13099
 cmr,us-ma/cmr/title-330/chapter-22.00,14,1,1,1,single,13104
 cmr,us-ma/cmr/title-330/chapter-25.00,5,1,1,1,single,13120
 cmr,us-ma/cmr/title-330/chapter-27.00,21,1,1,1,single,13136
@@ -977,7 +977,7 @@ cmr,us-ma/cmr/title-330/chapter-31.00,11,1,1,1,single,13188
 cmr,us-ma/cmr/title-330/chapter-32.00,9,1,1,1,single,13193
 cmr,us-ma/cmr/title-330/chapter-34.00,10,1,1,1,single,13202
 cmr,us-ma/cmr/title-330/chapter-35.00,8,1,1,1,single,13211
-cmr,us-ma/cmr/title-330/chapter-4.00,7,1,1,0,shared,13220
+cmr,us-ma/cmr/title-330/chapter-4.00,7,2,2,1,single,13220 13221
 cmr,us-ma/cmr/title-330/chapter-5.00,4,1,1,1,single,13225
 cmr,us-ma/cmr/title-330/chapter-6.00,5,1,1,1,single,13231
 cmr,us-ma/cmr/title-330/chapter-8.00,4,1,1,1,single,13235
@@ -1069,13 +1069,13 @@ cmr,us-ma/cmr/title-503/chapter-2.00,24,1,1,1,single,14280
 cmr,us-ma/cmr/title-503/chapter-3.00,9,2,1,1,single,14286 14290
 cmr,us-ma/cmr/title-503/chapter-4.00,5,2,1,1,single,14294 14295
 cmr,us-ma/cmr/title-505/chapter-1.00,10,1,1,1,single,14300
-cmr,us-ma/cmr/title-505/chapter-2.00,6,1,1,0,shared,14311
+cmr,us-ma/cmr/title-505/chapter-2.00,6,2,2,1,single,14309 14311
 cmr,us-ma/cmr/title-505/chapter-3.00,6,2,1,1,single,14316 14317
-cmr,us-ma/cmr/title-505/chapter-4.00,5,1,1,0,shared,14321
+cmr,us-ma/cmr/title-505/chapter-4.00,5,2,2,1,single,14321 14322
 cmr,us-ma/cmr/title-510/chapter-2.00,2,1,1,1,single,14325
 cmr,us-ma/cmr/title-515/chapter-1.00,6,1,1,1,single,14330
-cmr,us-ma/cmr/title-515/chapter-10.00,6,1,1,0,shared,14333
-cmr,us-ma/cmr/title-515/chapter-11.00,6,1,1,0,shared,14339
+cmr,us-ma/cmr/title-515/chapter-10.00,6,2,2,1,single,14333 14337
+cmr,us-ma/cmr/title-515/chapter-11.00,6,2,2,1,single,14339 14343
 cmr,us-ma/cmr/title-515/chapter-2.00,8,1,1,1,single,14349
 cmr,us-ma/cmr/title-515/chapter-3.00,7,1,1,1,single,14355
 cmr,us-ma/cmr/title-515/chapter-4.00,2,1,1,1,single,14360
@@ -1084,15 +1084,15 @@ cmr,us-ma/cmr/title-515/chapter-6.00,5,1,1,1,single,14370
 cmr,us-ma/cmr/title-515/chapter-7.00,14,1,1,1,single,14375
 cmr,us-ma/cmr/title-515/chapter-8.00,5,1,1,1,single,14390
 cmr,us-ma/cmr/title-515/chapter-9.00,3,1,1,1,single,14393
-cmr,us-ma/cmr/title-520/chapter-1.00,3,1,1,0,shared,14398
+cmr,us-ma/cmr/title-520/chapter-1.00,3,2,2,1,single,14397 14398
 cmr,us-ma/cmr/title-520/chapter-13.00,13,1,1,1,single,14411
 cmr,us-ma/cmr/title-520/chapter-14.00,5,1,1,1,single,14414
-cmr,us-ma/cmr/title-520/chapter-15.00,6,1,1,0,shared,14422
-cmr,us-ma/cmr/title-520/chapter-16.00,3,1,1,0,shared,14425
+cmr,us-ma/cmr/title-520/chapter-15.00,6,2,2,1,single,14421 14422
+cmr,us-ma/cmr/title-520/chapter-16.00,3,2,2,1,single,14424 14425
 cmr,us-ma/cmr/title-520/chapter-5.00,15,1,1,1,single,14428
 cmr,us-ma/cmr/title-522/chapter-1.00,9,1,1,1,single,14441
-cmr,us-ma/cmr/title-522/chapter-10.00,1,1,1,0,shared,14450
-cmr,us-ma/cmr/title-522/chapter-11.00,1,1,1,0,shared,14451
+cmr,us-ma/cmr/title-522/chapter-10.00,1,1,2,1,single,14450
+cmr,us-ma/cmr/title-522/chapter-11.00,1,1,2,1,single,14451
 cmr,us-ma/cmr/title-522/chapter-12.00,1,1,1,1,single,14452
 cmr,us-ma/cmr/title-522/chapter-15.00,1,1,1,1,single,14453
 cmr,us-ma/cmr/title-522/chapter-16.00,2,1,1,1,single,14455
@@ -1100,7 +1100,7 @@ cmr,us-ma/cmr/title-522/chapter-17.00,3,1,1,1,single,14457
 cmr,us-ma/cmr/title-522/chapter-18.00,5,1,1,1,single,14461
 cmr,us-ma/cmr/title-522/chapter-19.00,1,1,1,1,single,14464
 cmr,us-ma/cmr/title-522/chapter-2.00,7,1,1,1,single,14466
-cmr,us-ma/cmr/title-522/chapter-3.00,6,1,1,0,shared,14473
+cmr,us-ma/cmr/title-522/chapter-3.00,6,2,2,1,single,14473 14476
 cmr,us-ma/cmr/title-522/chapter-4.00,5,1,1,1,single,14482
 cmr,us-ma/cmr/title-522/chapter-7.00,7,1,1,1,single,14483
 cmr,us-ma/cmr/title-522/chapter-9.00,4,1,1,1,single,14493
@@ -1110,24 +1110,24 @@ cmr,us-ma/cmr/title-523/chapter-12.00,10,1,1,1,single,14517
 cmr,us-ma/cmr/title-523/chapter-13.00,9,1,1,1,single,14529
 cmr,us-ma/cmr/title-523/chapter-14.00,21,1,1,1,single,14538
 cmr,us-ma/cmr/title-523/chapter-15.00,13,1,1,1,single,14556
-cmr,us-ma/cmr/title-523/chapter-16.00,6,1,1,0,shared,14569
-cmr,us-ma/cmr/title-523/chapter-17.00,2,1,1,0,shared,14575
+cmr,us-ma/cmr/title-523/chapter-16.00,6,2,2,1,single,14569 14573
+cmr,us-ma/cmr/title-523/chapter-17.00,2,2,2,1,single,14575 14576
 cmr,us-ma/cmr/title-523/chapter-19.00,6,1,1,1,single,14581
 cmr,us-ma/cmr/title-523/chapter-20.00,11,1,1,1,single,14591
 cmr,us-ma/cmr/title-523/chapter-21.00,8,1,1,1,single,14594
 cmr,us-ma/cmr/title-523/chapter-22.00,17,1,1,1,single,14609
-cmr,us-ma/cmr/title-523/chapter-23.00,31,1,1,0,shared,14622
-cmr,us-ma/cmr/title-523/chapter-5.00,3,1,1,0,shared,14651
-cmr,us-ma/cmr/title-523/chapter-6.00,13,1,1,0,shared,14653
+cmr,us-ma/cmr/title-523/chapter-23.00,31,2,2,1,single,14622 14648
+cmr,us-ma/cmr/title-523/chapter-5.00,3,2,2,1,single,14651 14652
+cmr,us-ma/cmr/title-523/chapter-6.00,13,2,2,1,single,14653 14665
 cmr,us-ma/cmr/title-523/chapter-7.00,1,1,1,1,single,14666
-cmr,us-ma/cmr/title-523/chapter-8.00,1,1,1,0,shared,14667
+cmr,us-ma/cmr/title-523/chapter-8.00,1,1,2,1,single,14667
 cmr,us-ma/cmr/title-523/chapter-9.00,10,1,1,1,single,14668
 cmr,us-ma/cmr/title-526/chapter-10.00,16,1,1,1,single,14687
 cmr,us-ma/cmr/title-528/chapter-11.00,9,1,1,1,single,14698
 cmr,us-ma/cmr/title-528/chapter-2.00,2,1,1,1,single,14704
 cmr,us-ma/cmr/title-528/chapter-3.00,1,1,1,1,single,14705
 cmr,us-ma/cmr/title-529/chapter-2.00,10,1,1,1,single,14713
-cmr,us-ma/cmr/title-540/chapter-11.00,2,2,1,0,shared,14716 14717
+cmr,us-ma/cmr/title-540/chapter-11.00,2,2,2,1,single,14716 14717
 cmr,us-ma/cmr/title-540/chapter-12.00,5,1,1,1,single,14719
 cmr,us-ma/cmr/title-540/chapter-13.00,5,1,1,1,single,14726
 cmr,us-ma/cmr/title-540/chapter-14.00,8,1,1,1,single,14732
@@ -1137,7 +1137,7 @@ cmr,us-ma/cmr/title-540/chapter-17.00,6,1,1,1,single,14743
 cmr,us-ma/cmr/title-540/chapter-18.00,5,1,1,1,single,14748
 cmr,us-ma/cmr/title-540/chapter-19.00,7,1,1,1,single,14756
 cmr,us-ma/cmr/title-540/chapter-2.00,5,1,1,1,single,14759
-cmr,us-ma/cmr/title-540/chapter-21.00,4,1,1,0,shared,14765
+cmr,us-ma/cmr/title-540/chapter-21.00,4,2,2,1,single,14765 14767
 cmr,us-ma/cmr/title-540/chapter-22.00,12,1,1,1,single,14772
 cmr,us-ma/cmr/title-540/chapter-23.00,8,1,1,1,single,14782
 cmr,us-ma/cmr/title-540/chapter-24.00,10,1,1,1,single,14791
@@ -1150,9 +1150,9 @@ cmr,us-ma/cmr/title-540/chapter-30.00,5,1,1,1,single,14831
 cmr,us-ma/cmr/title-540/chapter-4.00,13,1,1,1,single,14837
 cmr,us-ma/cmr/title-540/chapter-5.00,7,1,1,1,single,14852
 cmr,us-ma/cmr/title-540/chapter-6.00,6,1,1,1,single,14858
-cmr,us-ma/cmr/title-540/chapter-7.00,10,1,1,0,shared,14862
+cmr,us-ma/cmr/title-540/chapter-7.00,10,2,2,1,single,14862 14870
 cmr,us-ma/cmr/title-540/chapter-8.00,5,1,1,1,single,14872
-cmr,us-ma/cmr/title-540/chapter-9.00,5,1,1,0,shared,14880
+cmr,us-ma/cmr/title-540/chapter-9.00,5,3,2,1,single,14878 14879 14880
 cmr,us-ma/cmr/title-550/chapter-3.00,9,1,1,1,single,14884
 cmr,us-ma/cmr/title-550/chapter-6.00,10,1,1,1,single,14895
 cmr,us-ma/cmr/title-555/chapter-1.00,10,1,1,1,single,14903
@@ -1178,7 +1178,7 @@ cmr,us-ma/cmr/title-651/chapter-3.00,8,1,1,1,single,15098
 cmr,us-ma/cmr/title-651/chapter-4.00,9,1,1,1,single,15104
 cmr,us-ma/cmr/title-651/chapter-5.00,26,1,3,2,single,15126
 cmr,us-ma/cmr/title-651/chapter-9.00,19,1,1,1,single,15152
-cmr,us-ma/cmr/title-700/chapter-11.00,7,1,1,0,shared,15160
+cmr,us-ma/cmr/title-700/chapter-11.00,7,2,2,1,single,15160 15161
 cmr,us-ma/cmr/title-700/chapter-13.00,7,1,1,1,single,15162
 cmr,us-ma/cmr/title-700/chapter-14.00,8,1,1,1,single,15170
 cmr,us-ma/cmr/title-700/chapter-19.00,14,1,1,1,single,15179
@@ -1187,7 +1187,7 @@ cmr,us-ma/cmr/title-700/chapter-3.00,21,1,1,1,single,15200
 cmr,us-ma/cmr/title-700/chapter-4.00,10,1,1,1,single,15225
 cmr,us-ma/cmr/title-700/chapter-5.00,20,1,1,1,single,15235
 cmr,us-ma/cmr/title-700/chapter-6.00,9,1,1,1,single,15253
-cmr,us-ma/cmr/title-700/chapter-7.00,14,1,1,0,shared,15264
+cmr,us-ma/cmr/title-700/chapter-7.00,14,2,2,1,single,15264 15273
 cmr,us-ma/cmr/title-700/chapter-8.00,17,1,1,1,single,15276
 cmr,us-ma/cmr/title-700/chapter-9.00,9,1,1,1,single,15291
 cmr,us-ma/cmr/title-701/chapter-4.00,7,1,1,1,single,15302
@@ -1207,54 +1207,54 @@ cmr,us-ma/cmr/title-740/chapter-2.00,9,1,1,1,single,15367
 cmr,us-ma/cmr/title-740/chapter-21.00,27,1,1,1,single,15386
 cmr,us-ma/cmr/title-740/chapter-22.00,6,1,1,1,single,15402
 cmr,us-ma/cmr/title-740/chapter-23.00,10,1,1,1,single,15409
-cmr,us-ma/cmr/title-740/chapter-24.00,9,1,1,0,shared,15417
+cmr,us-ma/cmr/title-740/chapter-24.00,9,2,2,1,single,15417 15425
 cmr,us-ma/cmr/title-740/chapter-25.00,7,1,1,1,single,15429
 cmr,us-ma/cmr/title-740/chapter-26.00,28,1,1,1,single,15436
-cmr,us-ma/cmr/title-740/chapter-27.00,14,1,1,0,shared,15462
+cmr,us-ma/cmr/title-740/chapter-27.00,14,2,2,1,single,15462 15470
 cmr,us-ma/cmr/title-740/chapter-3.00,4,1,1,1,single,15478
 cmr,us-ma/cmr/title-740/chapter-30.00,37,1,1,1,single,15487
 cmr,us-ma/cmr/title-740/chapter-31.00,3,1,1,1,single,15516
 cmr,us-ma/cmr/title-760/chapter-11.00,10,1,1,1,single,15519
 cmr,us-ma/cmr/title-760/chapter-12.00,7,1,1,1,single,15534
 cmr,us-ma/cmr/title-760/chapter-14.00,6,1,1,1,single,15538
-cmr,us-ma/cmr/title-760/chapter-18.00,8,1,1,0,shared,15543
+cmr,us-ma/cmr/title-760/chapter-18.00,8,2,2,1,single,15543 15546
 cmr,us-ma/cmr/title-760/chapter-19.00,7,1,1,1,single,15553
-cmr,us-ma/cmr/title-760/chapter-23.00,6,1,1,0,shared,15558
-cmr,us-ma/cmr/title-760/chapter-24.00,10,1,1,0,shared,15564
+cmr,us-ma/cmr/title-760/chapter-23.00,6,2,2,1,single,15558 15560
+cmr,us-ma/cmr/title-760/chapter-24.00,10,2,2,1,single,15564 15568
 cmr,us-ma/cmr/title-760/chapter-25.00,8,1,1,1,single,15574
 cmr,us-ma/cmr/title-760/chapter-27.00,8,1,1,1,single,15583
 cmr,us-ma/cmr/title-760/chapter-29.00,11,1,1,1,single,15589
 cmr,us-ma/cmr/title-760/chapter-34.00,3,1,1,1,single,15602
 cmr,us-ma/cmr/title-760/chapter-38.00,10,1,1,1,single,15608
-cmr,us-ma/cmr/title-760/chapter-4.00,17,1,1,0,shared,15613
+cmr,us-ma/cmr/title-760/chapter-4.00,17,2,2,1,single,15613 15617
 cmr,us-ma/cmr/title-760/chapter-47.00,9,1,1,1,single,15637
-cmr,us-ma/cmr/title-760/chapter-49.00,13,1,1,0,shared,15639
-cmr,us-ma/cmr/title-760/chapter-5.00,16,1,1,0,shared,15653
+cmr,us-ma/cmr/title-760/chapter-49.00,13,2,2,1,single,15639 15647
+cmr,us-ma/cmr/title-760/chapter-5.00,16,2,2,1,single,15653 15665
 cmr,us-ma/cmr/title-760/chapter-53.00,8,1,1,1,single,15668
 cmr,us-ma/cmr/title-760/chapter-54.00,16,1,1,1,single,15677
 cmr,us-ma/cmr/title-760/chapter-56.00,8,1,1,1,single,15692
 cmr,us-ma/cmr/title-760/chapter-57.00,9,1,1,1,single,15708
 cmr,us-ma/cmr/title-760/chapter-58.00,17,1,1,1,single,15711
-cmr,us-ma/cmr/title-760/chapter-59.00,8,1,1,0,shared,15726
+cmr,us-ma/cmr/title-760/chapter-59.00,8,2,2,1,single,15726 15731
 cmr,us-ma/cmr/title-760/chapter-6.00,10,1,1,1,single,15737
 cmr,us-ma/cmr/title-760/chapter-60.00,5,1,1,1,single,15747
 cmr,us-ma/cmr/title-760/chapter-61.00,8,1,1,1,single,15751
-cmr,us-ma/cmr/title-760/chapter-62.00,8,1,1,0,shared,15758
-cmr,us-ma/cmr/title-760/chapter-63.00,6,1,1,0,shared,15766
+cmr,us-ma/cmr/title-760/chapter-62.00,8,2,2,1,single,15758 15759
+cmr,us-ma/cmr/title-760/chapter-63.00,6,2,2,1,single,15766 15769
 cmr,us-ma/cmr/title-760/chapter-64.00,10,1,1,1,single,15772
-cmr,us-ma/cmr/title-760/chapter-65.00,8,1,1,0,shared,15781
+cmr,us-ma/cmr/title-760/chapter-65.00,8,2,2,1,single,15781 15785
 cmr,us-ma/cmr/title-760/chapter-66.00,11,1,1,1,single,15791
 cmr,us-ma/cmr/title-760/chapter-67.00,11,1,1,1,single,15801
 cmr,us-ma/cmr/title-760/chapter-68.00,7,1,1,1,single,15812
-cmr,us-ma/cmr/title-760/chapter-69.00,7,1,1,0,shared,15818
+cmr,us-ma/cmr/title-760/chapter-69.00,7,2,2,1,single,15818 15822
 cmr,us-ma/cmr/title-760/chapter-70.00,5,1,1,1,single,15828
-cmr,us-ma/cmr/title-760/chapter-71.00,4,1,1,0,shared,15831
+cmr,us-ma/cmr/title-760/chapter-71.00,4,2,2,1,single,15831 15833
 cmr,us-ma/cmr/title-760/chapter-72.00,12,1,1,1,single,15835
 cmr,us-ma/cmr/title-760/chapter-73.00,3,1,1,1,single,15848
 cmr,us-ma/cmr/title-760/chapter-74.00,5,1,1,1,single,15852
 cmr,us-ma/cmr/title-760/chapter-75.00,5,1,1,1,single,15858
 cmr,us-ma/cmr/title-760/chapter-76.00,12,1,1,1,single,15861
-cmr,us-ma/cmr/title-760/chapter-77.00,5,1,1,0,shared,15873
+cmr,us-ma/cmr/title-760/chapter-77.00,5,2,2,1,single,15873 15875
 cmr,us-ma/cmr/title-760/chapter-8.00,6,1,1,1,single,15880
 cmr,us-ma/cmr/title-761/chapter-10.00,8,1,1,1,single,15883
 cmr,us-ma/cmr/title-761/chapter-2.00,2,1,1,1,single,15891
@@ -1299,7 +1299,7 @@ cmr,us-ma/cmr/title-806/chapter-1.00,4,1,1,1,single,16317
 cmr,us-ma/cmr/title-806/chapter-2.00,4,1,1,1,single,16322
 cmr,us-ma/cmr/title-806/chapter-4.00,5,1,1,1,single,16325
 cmr,us-ma/cmr/title-808/chapter-1.00,7,1,1,1,single,16330
-cmr,us-ma/cmr/title-810/chapter-10.00,11,1,1,0,shared,16336
+cmr,us-ma/cmr/title-810/chapter-10.00,11,2,2,1,single,16336 16345
 cmr,us-ma/cmr/title-810/chapter-2.00,11,1,1,1,single,16350
 cmr,us-ma/cmr/title-810/chapter-4.00,15,1,1,1,single,16361
 cmr,us-ma/cmr/title-810/chapter-5.00,6,1,1,1,single,16376
@@ -1487,234 +1487,234 @@ cmr,us-ma/cmr/title-990/chapter-6.00,4,1,1,1,single,18264
 cmr,us-ma/cmr/title-990/chapter-7.00,5,1,1,1,single,18267
 cmr,us-ma/cmr/title-990/chapter-8.00,7,1,1,1,single,18271
 cmr,us-ma/cmr/title-990/chapter-9.00,9,1,1,1,single,18278
-const,us-ma/const/amendment-c,1,1,1,0,shared,18287
-const,us-ma/const/amendment-ci,1,1,5,0,shared,18288
-const,us-ma/const/amendment-cii,1,1,2,0,shared,18289
-const,us-ma/const/amendment-ciii,1,1,1,0,shared,18290
-const,us-ma/const/amendment-civ,1,1,1,0,shared,18291
-const,us-ma/const/amendment-cix,1,1,1,0,shared,18292
-const,us-ma/const/amendment-cv,1,1,1,0,shared,18293
-const,us-ma/const/amendment-cvi,1,1,2,0,shared,18294
+const,us-ma/const/amendment-c,1,1,2,1,single,18287
+const,us-ma/const/amendment-ci,1,1,6,1,single,18288
+const,us-ma/const/amendment-cii,1,1,3,1,single,18289
+const,us-ma/const/amendment-ciii,1,1,2,1,single,18290
+const,us-ma/const/amendment-civ,1,1,2,1,single,18291
+const,us-ma/const/amendment-cix,1,1,2,1,single,18292
+const,us-ma/const/amendment-cv,1,1,2,1,single,18293
+const,us-ma/const/amendment-cvi,1,1,3,1,single,18294
 const,us-ma/const/amendment-cvii,1,1,2,1,single,18295
-const,us-ma/const/amendment-cviii,1,1,1,0,shared,18296
-const,us-ma/const/amendment-cx,1,1,1,0,shared,18297
-const,us-ma/const/amendment-cxi,1,1,1,0,shared,18298
-const,us-ma/const/amendment-cxii,1,1,1,0,shared,18299
-const,us-ma/const/amendment-cxiii,1,1,1,0,shared,18300
+const,us-ma/const/amendment-cviii,1,1,3,2,single,18296
+const,us-ma/const/amendment-cx,1,1,2,1,single,18297
+const,us-ma/const/amendment-cxi,1,1,2,1,single,18298
+const,us-ma/const/amendment-cxii,1,1,2,1,single,18299
+const,us-ma/const/amendment-cxiii,1,1,3,2,single,18300
 const,us-ma/const/amendment-cxiv,1,1,1,1,single,18301
 const,us-ma/const/amendment-cxix,1,1,2,1,single,18302
-const,us-ma/const/amendment-cxv,1,1,2,0,shared,18303
-const,us-ma/const/amendment-cxvi,1,1,1,0,shared,18304
-const,us-ma/const/amendment-cxvii,1,1,1,0,shared,18305
-const,us-ma/const/amendment-cxviii,1,1,1,0,shared,18306
-const,us-ma/const/amendment-cxx,1,1,1,0,shared,18307
+const,us-ma/const/amendment-cxv,1,1,3,1,single,18303
+const,us-ma/const/amendment-cxvi,1,1,2,1,single,18304
+const,us-ma/const/amendment-cxvii,1,1,2,1,single,18305
+const,us-ma/const/amendment-cxviii,1,1,2,1,single,18306
+const,us-ma/const/amendment-cxx,1,1,2,1,single,18307
 const,us-ma/const/amendment-cxxi,1,1,1,1,single,18308
-const,us-ma/const/amendment-i,1,1,1,0,shared,18309
-const,us-ma/const/amendment-ii,1,1,1,0,shared,18310
-const,us-ma/const/amendment-iii,1,1,2,0,shared,18311
-const,us-ma/const/amendment-iv,1,1,1,0,shared,18312
+const,us-ma/const/amendment-i,1,1,2,1,single,18309
+const,us-ma/const/amendment-ii,1,1,2,1,single,18310
+const,us-ma/const/amendment-iii,1,1,3,1,single,18311
+const,us-ma/const/amendment-iv,1,1,2,1,single,18312
 const,us-ma/const/amendment-ix,1,1,3,1,single,18313
-const,us-ma/const/amendment-l,1,1,1,0,shared,18314
-const,us-ma/const/amendment-li,1,1,1,0,shared,18315
-const,us-ma/const/amendment-lii,1,1,2,0,shared,18316
+const,us-ma/const/amendment-l,1,1,2,1,single,18314
+const,us-ma/const/amendment-li,1,1,2,1,single,18315
+const,us-ma/const/amendment-lii,1,1,3,1,single,18316
 const,us-ma/const/amendment-liii,1,1,1,1,single,18317
-const,us-ma/const/amendment-liv,1,1,1,0,shared,18318
-const,us-ma/const/amendment-lix,1,1,1,0,shared,18319
-const,us-ma/const/amendment-lv,1,1,1,0,shared,18320
-const,us-ma/const/amendment-lvi,1,1,1,0,shared,18321
-const,us-ma/const/amendment-lvii,1,1,1,0,shared,18322
-const,us-ma/const/amendment-lviii,1,1,1,0,shared,18323
-const,us-ma/const/amendment-lx,1,1,1,0,shared,18324
-const,us-ma/const/amendment-lxi,1,1,1,0,shared,18325
-const,us-ma/const/amendment-lxii,1,1,2,0,shared,18326
-const,us-ma/const/amendment-lxiii,1,1,3,0,shared,18327
-const,us-ma/const/amendment-lxiv,1,1,3,0,shared,18328
-const,us-ma/const/amendment-lxix,1,1,1,0,shared,18329
-const,us-ma/const/amendment-lxv,1,1,1,0,shared,18330
-const,us-ma/const/amendment-lxvi,1,1,1,0,shared,18331
-const,us-ma/const/amendment-lxvii,1,1,2,0,shared,18332
-const,us-ma/const/amendment-lxviii,1,1,1,0,shared,18333
-const,us-ma/const/amendment-lxx,1,1,1,0,shared,18334
+const,us-ma/const/amendment-liv,1,1,2,1,single,18318
+const,us-ma/const/amendment-lix,1,1,3,2,single,18319
+const,us-ma/const/amendment-lv,1,1,2,1,single,18320
+const,us-ma/const/amendment-lvi,1,1,2,1,single,18321
+const,us-ma/const/amendment-lvii,1,1,2,1,single,18322
+const,us-ma/const/amendment-lviii,1,1,2,1,single,18323
+const,us-ma/const/amendment-lx,1,1,2,1,single,18324
+const,us-ma/const/amendment-lxi,1,1,2,1,single,18325
+const,us-ma/const/amendment-lxii,1,1,3,1,single,18326
+const,us-ma/const/amendment-lxiii,1,1,4,1,single,18327
+const,us-ma/const/amendment-lxiv,1,1,5,2,single,18328
+const,us-ma/const/amendment-lxix,1,1,2,1,single,18329
+const,us-ma/const/amendment-lxv,1,1,2,1,single,18330
+const,us-ma/const/amendment-lxvi,1,1,2,1,single,18331
+const,us-ma/const/amendment-lxvii,1,1,4,2,single,18332
+const,us-ma/const/amendment-lxviii,1,1,2,1,single,18333
+const,us-ma/const/amendment-lxx,1,1,2,1,single,18334
 const,us-ma/const/amendment-lxxi,1,1,3,1,single,18335
-const,us-ma/const/amendment-lxxii,1,1,1,0,shared,18336
-const,us-ma/const/amendment-lxxiii,1,1,1,0,shared,18337
-const,us-ma/const/amendment-lxxiv,1,1,1,0,shared,18338
-const,us-ma/const/amendment-lxxix,1,1,1,0,shared,18339
-const,us-ma/const/amendment-lxxv,1,1,1,0,shared,18340
-const,us-ma/const/amendment-lxxvi,1,1,1,0,shared,18341
-const,us-ma/const/amendment-lxxvii,1,1,1,0,shared,18342
-const,us-ma/const/amendment-lxxviii,1,1,1,0,shared,18343
-const,us-ma/const/amendment-lxxx,1,1,3,0,shared,18344
-const,us-ma/const/amendment-lxxxi,1,1,1,0,shared,18345
-const,us-ma/const/amendment-lxxxii,1,1,3,0,shared,18346
-const,us-ma/const/amendment-lxxxiii,1,1,1,0,shared,18347
-const,us-ma/const/amendment-lxxxiv,1,1,3,0,shared,18348
+const,us-ma/const/amendment-lxxii,1,1,2,1,single,18336
+const,us-ma/const/amendment-lxxiii,1,1,2,1,single,18337
+const,us-ma/const/amendment-lxxiv,1,1,2,1,single,18338
+const,us-ma/const/amendment-lxxix,1,1,2,1,single,18339
+const,us-ma/const/amendment-lxxv,1,1,2,1,single,18340
+const,us-ma/const/amendment-lxxvi,1,1,2,1,single,18341
+const,us-ma/const/amendment-lxxvii,1,1,2,1,single,18342
+const,us-ma/const/amendment-lxxviii,1,1,2,1,single,18343
+const,us-ma/const/amendment-lxxx,1,1,4,1,single,18344
+const,us-ma/const/amendment-lxxxi,1,1,4,3,single,18345
+const,us-ma/const/amendment-lxxxii,1,1,4,1,single,18346
+const,us-ma/const/amendment-lxxxiii,1,1,2,1,single,18347
+const,us-ma/const/amendment-lxxxiv,1,1,4,1,single,18348
 const,us-ma/const/amendment-lxxxix,1,1,8,4,single,18349
-const,us-ma/const/amendment-lxxxv,1,1,1,0,shared,18350
-const,us-ma/const/amendment-lxxxvi,1,1,1,0,shared,18351
-const,us-ma/const/amendment-lxxxvii,1,1,1,0,shared,18352
-const,us-ma/const/amendment-lxxxviii,1,1,1,0,shared,18353
-const,us-ma/const/amendment-v,1,1,1,0,shared,18354
-const,us-ma/const/amendment-vi,1,1,1,0,shared,18355
-const,us-ma/const/amendment-vii,1,1,1,0,shared,18356
+const,us-ma/const/amendment-lxxxv,1,1,2,1,single,18350
+const,us-ma/const/amendment-lxxxvi,1,1,2,1,single,18351
+const,us-ma/const/amendment-lxxxvii,1,1,2,1,single,18352
+const,us-ma/const/amendment-lxxxviii,1,1,2,1,single,18353
+const,us-ma/const/amendment-v,1,1,2,1,single,18354
+const,us-ma/const/amendment-vi,1,1,2,1,single,18355
+const,us-ma/const/amendment-vii,1,1,2,1,single,18356
 const,us-ma/const/amendment-viii,1,1,1,1,single,18357
-const,us-ma/const/amendment-x,1,1,1,0,shared,18358
-const,us-ma/const/amendment-xc,1,1,3,0,shared,18359
+const,us-ma/const/amendment-x,1,1,2,1,single,18358
+const,us-ma/const/amendment-xc,1,1,4,1,single,18359
 const,us-ma/const/amendment-xci,1,1,2,1,single,18360
-const,us-ma/const/amendment-xcii,1,1,3,0,shared,18361
-const,us-ma/const/amendment-xciii,1,1,1,0,shared,18362
-const,us-ma/const/amendment-xciv,1,1,1,0,shared,18363
-const,us-ma/const/amendment-xcix,1,1,1,0,shared,18364
-const,us-ma/const/amendment-xcv,1,1,1,0,shared,18365
-const,us-ma/const/amendment-xcvi,1,1,1,0,shared,18366
-const,us-ma/const/amendment-xcvii,1,1,1,0,shared,18367
-const,us-ma/const/amendment-xcviii,1,1,2,0,shared,18368
-const,us-ma/const/amendment-xi,1,1,1,0,shared,18369
-const,us-ma/const/amendment-xii,1,1,3,0,shared,18370
+const,us-ma/const/amendment-xcii,1,1,4,1,single,18361
+const,us-ma/const/amendment-xciii,1,1,2,1,single,18362
+const,us-ma/const/amendment-xciv,1,1,2,1,single,18363
+const,us-ma/const/amendment-xcix,1,1,2,1,single,18364
+const,us-ma/const/amendment-xcv,1,1,2,1,single,18365
+const,us-ma/const/amendment-xcvi,1,1,2,1,single,18366
+const,us-ma/const/amendment-xcvii,1,1,2,1,single,18367
+const,us-ma/const/amendment-xcviii,1,1,3,1,single,18368
+const,us-ma/const/amendment-xi,1,1,2,1,single,18369
+const,us-ma/const/amendment-xii,1,1,5,2,single,18370
 const,us-ma/const/amendment-xiii,1,1,3,1,single,18371
-const,us-ma/const/amendment-xiv,1,1,1,0,shared,18372
-const,us-ma/const/amendment-xix,1,1,1,0,shared,18373
-const,us-ma/const/amendment-xl,1,1,1,0,shared,18374
-const,us-ma/const/amendment-xli,1,1,1,0,shared,18375
+const,us-ma/const/amendment-xiv,1,1,2,1,single,18372
+const,us-ma/const/amendment-xix,1,1,2,1,single,18373
+const,us-ma/const/amendment-xl,1,1,2,1,single,18374
+const,us-ma/const/amendment-xli,1,1,2,1,single,18375
 const,us-ma/const/amendment-xlii,1,1,2,1,single,18376
-const,us-ma/const/amendment-xliii,1,1,1,0,shared,18377
-const,us-ma/const/amendment-xliv,1,1,1,0,shared,18378
-const,us-ma/const/amendment-xlix,1,1,1,0,shared,18379
-const,us-ma/const/amendment-xlv,1,1,1,0,shared,18380
-const,us-ma/const/amendment-xlvi,1,1,2,0,shared,18381
-const,us-ma/const/amendment-xlvii,1,1,1,0,shared,18382
+const,us-ma/const/amendment-xliii,1,1,3,2,single,18377
+const,us-ma/const/amendment-xliv,1,1,2,1,single,18378
+const,us-ma/const/amendment-xlix,1,1,2,1,single,18379
+const,us-ma/const/amendment-xlv,1,1,2,1,single,18380
+const,us-ma/const/amendment-xlvi,1,1,3,1,single,18381
+const,us-ma/const/amendment-xlvii,1,1,2,1,single,18382
 const,us-ma/const/amendment-xlviii,1,1,6,1,single,18383
-const,us-ma/const/amendment-xv,1,1,1,0,shared,18384
-const,us-ma/const/amendment-xvi,1,1,1,0,shared,18385
+const,us-ma/const/amendment-xv,1,1,2,1,single,18384
+const,us-ma/const/amendment-xvi,1,1,2,1,single,18385
 const,us-ma/const/amendment-xvii,1,1,2,2,single,18386
-const,us-ma/const/amendment-xviii,1,1,1,0,shared,18387
+const,us-ma/const/amendment-xviii,1,1,2,1,single,18387
 const,us-ma/const/amendment-xx,1,1,1,1,single,18388
-const,us-ma/const/amendment-xxi,1,1,2,0,shared,18389
-const,us-ma/const/amendment-xxii,1,1,3,0,shared,18390
-const,us-ma/const/amendment-xxiii,1,1,1,0,shared,18391
+const,us-ma/const/amendment-xxi,1,1,3,1,single,18389
+const,us-ma/const/amendment-xxii,1,1,4,1,single,18390
+const,us-ma/const/amendment-xxiii,1,1,2,1,single,18391
 const,us-ma/const/amendment-xxiv,1,1,1,1,single,18392
 const,us-ma/const/amendment-xxix,1,1,1,1,single,18393
-const,us-ma/const/amendment-xxv,1,1,1,0,shared,18394
-const,us-ma/const/amendment-xxvi,1,1,1,0,shared,18395
-const,us-ma/const/amendment-xxvii,1,1,1,0,shared,18396
-const,us-ma/const/amendment-xxviii,1,1,1,0,shared,18397
+const,us-ma/const/amendment-xxv,1,1,2,1,single,18394
+const,us-ma/const/amendment-xxvi,1,1,2,1,single,18395
+const,us-ma/const/amendment-xxvii,1,1,2,1,single,18396
+const,us-ma/const/amendment-xxviii,1,1,2,1,single,18397
 const,us-ma/const/amendment-xxx,1,1,1,1,single,18398
-const,us-ma/const/amendment-xxxi,1,1,1,0,shared,18399
-const,us-ma/const/amendment-xxxii,1,1,1,0,shared,18400
-const,us-ma/const/amendment-xxxiii,1,1,2,0,shared,18401
-const,us-ma/const/amendment-xxxiv,1,1,1,0,shared,18402
-const,us-ma/const/amendment-xxxix,1,1,1,0,shared,18403
-const,us-ma/const/amendment-xxxv,1,1,1,0,shared,18404
-const,us-ma/const/amendment-xxxvi,1,1,1,0,shared,18405
-const,us-ma/const/amendment-xxxvii,1,1,1,0,shared,18406
-const,us-ma/const/amendment-xxxviii,1,1,1,0,shared,18407
-const,us-ma/const/constitution-1,1,1,1,0,shared,18408
-const,us-ma/const/constitution-10,1,1,1,0,shared,18409
+const,us-ma/const/amendment-xxxi,1,1,2,1,single,18399
+const,us-ma/const/amendment-xxxii,1,1,2,1,single,18400
+const,us-ma/const/amendment-xxxiii,1,1,3,1,single,18401
+const,us-ma/const/amendment-xxxiv,1,1,2,1,single,18402
+const,us-ma/const/amendment-xxxix,1,1,2,1,single,18403
+const,us-ma/const/amendment-xxxv,1,1,2,1,single,18404
+const,us-ma/const/amendment-xxxvi,1,1,2,1,single,18405
+const,us-ma/const/amendment-xxxvii,1,1,2,1,single,18406
+const,us-ma/const/amendment-xxxviii,1,1,2,1,single,18407
+const,us-ma/const/constitution-1,1,1,2,1,single,18408
+const,us-ma/const/constitution-10,1,1,2,1,single,18409
 const,us-ma/const/constitution-100,1,1,2,1,single,18410
 const,us-ma/const/constitution-101,1,1,2,1,single,18411
-const,us-ma/const/constitution-102,1,1,1,0,shared,18412
-const,us-ma/const/constitution-103,1,1,1,0,shared,18413
-const,us-ma/const/constitution-104,1,1,1,0,shared,18414
+const,us-ma/const/constitution-102,1,1,2,1,single,18412
+const,us-ma/const/constitution-103,1,1,2,1,single,18413
+const,us-ma/const/constitution-104,1,1,2,1,single,18414
 const,us-ma/const/constitution-105,1,1,1,1,single,18415
-const,us-ma/const/constitution-106,1,1,1,0,shared,18416
-const,us-ma/const/constitution-107,1,1,1,0,shared,18417
+const,us-ma/const/constitution-106,1,1,2,1,single,18416
+const,us-ma/const/constitution-107,1,1,2,1,single,18417
 const,us-ma/const/constitution-108,1,1,1,1,single,18418
-const,us-ma/const/constitution-109,1,1,1,0,shared,18419
-const,us-ma/const/constitution-11,1,1,1,0,shared,18420
-const,us-ma/const/constitution-110,1,1,1,0,shared,18421
+const,us-ma/const/constitution-109,1,1,2,1,single,18419
+const,us-ma/const/constitution-11,1,1,2,1,single,18420
+const,us-ma/const/constitution-110,1,1,2,1,single,18421
 const,us-ma/const/constitution-12,1,1,1,1,single,18422
 const,us-ma/const/constitution-13,1,1,2,1,single,18423
 const,us-ma/const/constitution-14,1,1,1,1,single,18424
 const,us-ma/const/constitution-15,1,1,1,1,single,18425
 const,us-ma/const/constitution-16,1,1,1,1,single,18426
-const,us-ma/const/constitution-17,1,1,1,0,shared,18427
-const,us-ma/const/constitution-18,1,1,1,0,shared,18428
-const,us-ma/const/constitution-19,1,1,1,0,shared,18429
-const,us-ma/const/constitution-2,1,1,1,0,shared,18430
+const,us-ma/const/constitution-17,1,1,2,1,single,18427
+const,us-ma/const/constitution-18,1,1,2,1,single,18428
+const,us-ma/const/constitution-19,1,1,2,1,single,18429
+const,us-ma/const/constitution-2,1,1,2,1,single,18430
 const,us-ma/const/constitution-20,1,1,1,1,single,18431
-const,us-ma/const/constitution-21,1,1,1,0,shared,18432
-const,us-ma/const/constitution-22,1,1,1,0,shared,18433
+const,us-ma/const/constitution-21,1,1,2,1,single,18432
+const,us-ma/const/constitution-22,1,1,2,1,single,18433
 const,us-ma/const/constitution-23,1,1,1,1,single,18434
-const,us-ma/const/constitution-24,1,1,1,0,shared,18435
+const,us-ma/const/constitution-24,1,1,2,1,single,18435
 const,us-ma/const/constitution-25,1,1,1,1,single,18436
 const,us-ma/const/constitution-26,1,1,1,1,single,18437
-const,us-ma/const/constitution-27,1,1,1,0,shared,18438
-const,us-ma/const/constitution-28,1,1,1,0,shared,18439
+const,us-ma/const/constitution-27,1,1,2,1,single,18438
+const,us-ma/const/constitution-28,1,1,2,1,single,18439
 const,us-ma/const/constitution-29,1,1,1,1,single,18440
-const,us-ma/const/constitution-3,1,1,1,0,shared,18441
-const,us-ma/const/constitution-30,1,1,1,0,shared,18442
-const,us-ma/const/constitution-31,1,1,1,0,shared,18443
+const,us-ma/const/constitution-3,1,1,2,1,single,18441
+const,us-ma/const/constitution-30,1,1,2,1,single,18442
+const,us-ma/const/constitution-31,1,1,2,1,single,18443
 const,us-ma/const/constitution-32,1,1,1,1,single,18444
 const,us-ma/const/constitution-33,1,0,0,0,pending,
-const,us-ma/const/constitution-34,1,1,2,0,shared,18446
+const,us-ma/const/constitution-34,1,1,3,1,single,18446
 const,us-ma/const/constitution-35,1,1,2,1,single,18447
 const,us-ma/const/constitution-36,1,1,1,1,single,18448
 const,us-ma/const/constitution-37,1,1,1,1,single,18449
 const,us-ma/const/constitution-38,1,0,0,0,pending,
-const,us-ma/const/constitution-39,1,1,1,0,shared,18451
+const,us-ma/const/constitution-39,1,1,2,1,single,18451
 const,us-ma/const/constitution-4,1,1,1,1,single,18452
-const,us-ma/const/constitution-40,1,1,2,0,shared,18453
-const,us-ma/const/constitution-41,1,1,1,0,shared,18454
-const,us-ma/const/constitution-42,1,1,1,0,shared,18455
-const,us-ma/const/constitution-43,1,1,2,0,shared,18456
-const,us-ma/const/constitution-44,1,1,1,0,shared,18457
-const,us-ma/const/constitution-45,1,1,1,0,shared,18458
-const,us-ma/const/constitution-46,1,1,2,0,shared,18459
-const,us-ma/const/constitution-47,1,1,1,0,shared,18460
+const,us-ma/const/constitution-40,1,1,3,1,single,18453
+const,us-ma/const/constitution-41,1,1,2,1,single,18454
+const,us-ma/const/constitution-42,1,1,2,1,single,18455
+const,us-ma/const/constitution-43,1,1,3,1,single,18456
+const,us-ma/const/constitution-44,1,1,2,1,single,18457
+const,us-ma/const/constitution-45,1,1,2,1,single,18458
+const,us-ma/const/constitution-46,1,1,3,1,single,18459
+const,us-ma/const/constitution-47,1,1,2,1,single,18460
 const,us-ma/const/constitution-48,1,0,0,0,pending,
-const,us-ma/const/constitution-49,1,1,1,0,shared,18462
-const,us-ma/const/constitution-5,1,1,1,0,shared,18463
-const,us-ma/const/constitution-50,1,1,3,0,shared,18464
-const,us-ma/const/constitution-51,1,1,2,0,shared,18465
-const,us-ma/const/constitution-52,1,1,1,0,shared,18466
+const,us-ma/const/constitution-49,1,1,2,1,single,18462
+const,us-ma/const/constitution-5,1,1,2,1,single,18463
+const,us-ma/const/constitution-50,1,1,4,1,single,18464
+const,us-ma/const/constitution-51,1,1,3,1,single,18465
+const,us-ma/const/constitution-52,1,1,2,1,single,18466
 const,us-ma/const/constitution-53,1,1,1,1,single,18467
-const,us-ma/const/constitution-54,1,1,1,0,shared,18468
-const,us-ma/const/constitution-55,1,1,1,0,shared,18469
-const,us-ma/const/constitution-56,1,1,1,0,shared,18470
-const,us-ma/const/constitution-57,1,1,1,0,shared,18471
-const,us-ma/const/constitution-58,1,1,1,0,shared,18472
-const,us-ma/const/constitution-59,1,1,1,0,shared,18473
+const,us-ma/const/constitution-54,1,1,2,1,single,18468
+const,us-ma/const/constitution-55,1,1,2,1,single,18469
+const,us-ma/const/constitution-56,1,1,2,1,single,18470
+const,us-ma/const/constitution-57,1,1,2,1,single,18471
+const,us-ma/const/constitution-58,1,1,2,1,single,18472
+const,us-ma/const/constitution-59,1,1,2,1,single,18473
 const,us-ma/const/constitution-6,1,1,1,1,single,18474
 const,us-ma/const/constitution-60,1,0,0,0,pending,
-const,us-ma/const/constitution-61,1,1,1,0,shared,18476
-const,us-ma/const/constitution-62,1,1,1,0,shared,18477
-const,us-ma/const/constitution-63,1,1,2,0,shared,18478
-const,us-ma/const/constitution-64,1,1,1,0,shared,18479
+const,us-ma/const/constitution-61,1,1,2,1,single,18476
+const,us-ma/const/constitution-62,1,1,2,1,single,18477
+const,us-ma/const/constitution-63,1,1,3,1,single,18478
+const,us-ma/const/constitution-64,1,1,2,1,single,18479
 const,us-ma/const/constitution-65,1,1,1,1,single,18480
 const,us-ma/const/constitution-66,1,1,1,1,single,18481
 const,us-ma/const/constitution-67,1,1,1,1,single,18482
-const,us-ma/const/constitution-68,1,1,1,0,shared,18483
-const,us-ma/const/constitution-69,1,1,1,0,shared,18484
+const,us-ma/const/constitution-68,1,1,2,1,single,18483
+const,us-ma/const/constitution-69,1,1,2,1,single,18484
 const,us-ma/const/constitution-7,1,1,1,1,single,18485
-const,us-ma/const/constitution-70,1,1,1,0,shared,18486
-const,us-ma/const/constitution-71,1,1,1,0,shared,18487
+const,us-ma/const/constitution-70,1,1,2,1,single,18486
+const,us-ma/const/constitution-71,1,1,2,1,single,18487
 const,us-ma/const/constitution-72,1,1,1,1,single,18488
 const,us-ma/const/constitution-73,1,1,1,1,single,18489
 const,us-ma/const/constitution-74,1,0,0,0,pending,
-const,us-ma/const/constitution-75,1,1,3,0,shared,18491
-const,us-ma/const/constitution-76,1,1,1,0,shared,18492
-const,us-ma/const/constitution-77,1,1,1,0,shared,18493
+const,us-ma/const/constitution-75,1,1,4,1,single,18491
+const,us-ma/const/constitution-76,1,1,2,1,single,18492
+const,us-ma/const/constitution-77,1,1,2,1,single,18493
 const,us-ma/const/constitution-78,1,0,0,0,pending,
-const,us-ma/const/constitution-79,1,1,1,0,shared,18495
+const,us-ma/const/constitution-79,1,1,2,1,single,18495
 const,us-ma/const/constitution-8,1,1,1,1,single,18496
-const,us-ma/const/constitution-80,1,1,1,0,shared,18497
-const,us-ma/const/constitution-81,1,1,1,0,shared,18498
-const,us-ma/const/constitution-82,1,1,1,0,shared,18499
-const,us-ma/const/constitution-83,1,1,1,0,shared,18500
-const,us-ma/const/constitution-84,1,1,1,0,shared,18501
+const,us-ma/const/constitution-80,1,1,2,1,single,18497
+const,us-ma/const/constitution-81,1,1,2,1,single,18498
+const,us-ma/const/constitution-82,1,1,2,1,single,18499
+const,us-ma/const/constitution-83,1,1,2,1,single,18500
+const,us-ma/const/constitution-84,1,1,2,1,single,18501
 const,us-ma/const/constitution-85,1,1,1,1,single,18502
 const,us-ma/const/constitution-86,1,0,0,0,pending,
-const,us-ma/const/constitution-87,1,1,1,0,shared,18504
-const,us-ma/const/constitution-88,1,1,1,0,shared,18505
-const,us-ma/const/constitution-89,1,1,1,0,shared,18506
+const,us-ma/const/constitution-87,1,1,2,1,single,18504
+const,us-ma/const/constitution-88,1,1,2,1,single,18505
+const,us-ma/const/constitution-89,1,1,2,1,single,18506
 const,us-ma/const/constitution-9,1,1,1,1,single,18507
-const,us-ma/const/constitution-90,1,1,1,0,shared,18508
-const,us-ma/const/constitution-91,1,1,1,0,shared,18509
-const,us-ma/const/constitution-92,1,1,1,0,shared,18510
-const,us-ma/const/constitution-93,1,1,1,0,shared,18511
+const,us-ma/const/constitution-90,1,1,2,1,single,18508
+const,us-ma/const/constitution-91,1,1,2,1,single,18509
+const,us-ma/const/constitution-92,1,1,2,1,single,18510
+const,us-ma/const/constitution-93,1,1,2,1,single,18511
 const,us-ma/const/constitution-94,1,1,1,1,single,18512
 const,us-ma/const/constitution-95,1,0,0,0,pending,
-const,us-ma/const/constitution-96,1,1,1,0,shared,18514
+const,us-ma/const/constitution-96,1,1,2,1,single,18514
 const,us-ma/const/constitution-97,1,1,1,1,single,18515
 const,us-ma/const/constitution-98,1,1,2,1,single,18516
 const,us-ma/const/constitution-99,1,1,1,1,single,18517
@@ -1728,31 +1728,31 @@ gl,us-ma/gl/part-i/title-ii/chapter-10,153,1,1,1,single,18868
 gl,us-ma/gl/part-i/title-ii/chapter-11,10,1,1,1,single,18890
 gl,us-ma/gl/part-i/title-ii/chapter-12,89,1,1,1,single,18919
 gl,us-ma/gl/part-i/title-ii/chapter-12a,15,1,1,1,single,18999
-gl,us-ma/gl/part-i/title-ii/chapter-12c,27,1,1,0,shared,19023
-gl,us-ma/gl/part-i/title-ii/chapter-13,105,1,1,0,shared,19095
+gl,us-ma/gl/part-i/title-ii/chapter-12c,27,2,2,1,single,19023 19029
+gl,us-ma/gl/part-i/title-ii/chapter-13,105,2,3,2,single,19049 19095
 gl,us-ma/gl/part-i/title-ii/chapter-14,13,1,1,1,single,19156
 gl,us-ma/gl/part-i/title-ii/chapter-15,23,1,2,2,single,19179
 gl,us-ma/gl/part-i/title-ii/chapter-15a,71,2,2,1,single,19277 19297
-gl,us-ma/gl/part-i/title-ii/chapter-15c,35,1,1,0,shared,19326
-gl,us-ma/gl/part-i/title-ii/chapter-15d,29,1,1,0,shared,19354
-gl,us-ma/gl/part-i/title-ii/chapter-15e,19,1,1,0,shared,19381
+gl,us-ma/gl/part-i/title-ii/chapter-15c,35,2,2,1,single,19313 19326
+gl,us-ma/gl/part-i/title-ii/chapter-15d,29,4,3,2,single,19343 19344 19354 19361
+gl,us-ma/gl/part-i/title-ii/chapter-15e,19,2,2,1,single,19375 19381
 gl,us-ma/gl/part-i/title-ii/chapter-16,8,1,1,1,single,19396
 gl,us-ma/gl/part-i/title-ii/chapter-17,23,1,1,1,single,19428
-gl,us-ma/gl/part-i/title-ii/chapter-18,50,1,1,0,shared,19439
+gl,us-ma/gl/part-i/title-ii/chapter-18,50,2,2,1,single,19439 19466
 gl,us-ma/gl/part-i/title-ii/chapter-18a,10,1,1,1,single,19497
-gl,us-ma/gl/part-i/title-ii/chapter-18b,26,2,10,4,single,19502 19503
+gl,us-ma/gl/part-i/title-ii/chapter-18b,26,5,26,9,single,19502 19503 19504 19505 19516
 gl,us-ma/gl/part-i/title-ii/chapter-18c,15,1,1,1,single,19538
 gl,us-ma/gl/part-i/title-ii/chapter-19,28,1,1,1,single,19548
 gl,us-ma/gl/part-i/title-ii/chapter-19a,44,1,1,1,single,19580
-gl,us-ma/gl/part-i/title-ii/chapter-19b,20,1,1,0,shared,19628
+gl,us-ma/gl/part-i/title-ii/chapter-19b,20,3,3,2,single,19615 19628 19632
 gl,us-ma/gl/part-i/title-ii/chapter-19c,15,1,1,1,single,19642
 gl,us-ma/gl/part-i/title-ii/chapter-19d,18,1,2,1,single,19657
-gl,us-ma/gl/part-i/title-ii/chapter-20,22,1,1,0,shared,19684
-gl,us-ma/gl/part-i/title-ii/chapter-21,104,1,1,0,shared,19728
-gl,us-ma/gl/part-i/title-ii/chapter-21a,64,1,1,0,shared,19831
+gl,us-ma/gl/part-i/title-ii/chapter-20,22,2,2,1,single,19684 19686
+gl,us-ma/gl/part-i/title-ii/chapter-21,104,2,2,1,single,19728 19730
+gl,us-ma/gl/part-i/title-ii/chapter-21a,64,2,2,1,single,19831 19882
 gl,us-ma/gl/part-i/title-ii/chapter-21b,15,1,1,1,single,19891
 gl,us-ma/gl/part-i/title-ii/chapter-21c,27,1,1,1,single,19917
-gl,us-ma/gl/part-i/title-ii/chapter-21d,18,1,1,0,shared,19945
+gl,us-ma/gl/part-i/title-ii/chapter-21d,18,3,4,3,single,19938 19941 19945
 gl,us-ma/gl/part-i/title-ii/chapter-21e,30,1,1,1,single,19965
 gl,us-ma/gl/part-i/title-ii/chapter-21f,7,1,1,1,single,19980
 gl,us-ma/gl/part-i/title-ii/chapter-21g,20,1,1,1,single,19990
@@ -1765,23 +1765,23 @@ gl,us-ma/gl/part-i/title-ii/chapter-21m,9,1,1,1,single,20086
 gl,us-ma/gl/part-i/title-ii/chapter-21n,14,1,1,1,single,20096
 gl,us-ma/gl/part-i/title-ii/chapter-21o,9,1,1,1,single,20105
 gl,us-ma/gl/part-i/title-ii/chapter-22,17,2,2,1,single,20118 20127
-gl,us-ma/gl/part-i/title-ii/chapter-22a,8,1,1,0,shared,20143
+gl,us-ma/gl/part-i/title-ii/chapter-22a,8,3,2,1,single,20143 20146 20151
 gl,us-ma/gl/part-i/title-ii/chapter-22c,77,1,1,1,single,20196
-gl,us-ma/gl/part-i/title-ii/chapter-22d,6,1,1,0,shared,20237
+gl,us-ma/gl/part-i/title-ii/chapter-22d,6,2,3,2,single,20236 20237
 gl,us-ma/gl/part-i/title-ii/chapter-22e,15,1,1,1,single,20242
-gl,us-ma/gl/part-i/title-ii/chapter-23,29,1,1,0,shared,20298
+gl,us-ma/gl/part-i/title-ii/chapter-23,29,2,2,1,single,20265 20298
 gl,us-ma/gl/part-i/title-ii/chapter-23a,69,1,1,1,single,20330
-gl,us-ma/gl/part-i/title-ii/chapter-23b,24,1,1,0,shared,20397
+gl,us-ma/gl/part-i/title-ii/chapter-23b,24,2,2,1,single,20389 20397
 gl,us-ma/gl/part-i/title-ii/chapter-23d,25,1,1,1,single,20424
 gl,us-ma/gl/part-i/title-ii/chapter-23e,15,1,1,1,single,20443
-gl,us-ma/gl/part-i/title-ii/chapter-23g,54,1,2,0,shared,20478
+gl,us-ma/gl/part-i/title-ii/chapter-23g,54,2,3,1,single,20473 20478
 gl,us-ma/gl/part-i/title-ii/chapter-23h,8,1,1,1,single,20518
 gl,us-ma/gl/part-i/title-ii/chapter-23i,15,1,1,1,single,20531
-gl,us-ma/gl/part-i/title-ii/chapter-23j,17,1,1,0,shared,20546
-gl,us-ma/gl/part-i/title-ii/chapter-23k,71,1,1,0,shared,20578
+gl,us-ma/gl/part-i/title-ii/chapter-23j,17,2,3,2,single,20539 20546
+gl,us-ma/gl/part-i/title-ii/chapter-23k,71,4,3,2,single,20578 20604 20605 20606
 gl,us-ma/gl/part-i/title-ii/chapter-23l,10,1,1,1,single,20635
 gl,us-ma/gl/part-i/title-ii/chapter-23m,3,1,1,1,single,20638
-gl,us-ma/gl/part-i/title-ii/chapter-23n,24,1,1,0,shared,20655
+gl,us-ma/gl/part-i/title-ii/chapter-23n,24,3,4,3,single,20641 20648 20655
 gl,us-ma/gl/part-i/title-ii/chapter-24a,5,1,1,1,single,20667
 gl,us-ma/gl/part-i/title-ii/chapter-25,36,1,1,1,single,20695
 gl,us-ma/gl/part-i/title-ii/chapter-25a,33,1,1,1,single,20723
@@ -1790,58 +1790,58 @@ gl,us-ma/gl/part-i/title-ii/chapter-25c,10,1,1,1,single,20764
 gl,us-ma/gl/part-i/title-ii/chapter-26,24,1,1,1,single,20796
 gl,us-ma/gl/part-i/title-ii/chapter-27,6,1,1,1,single,20800
 gl,us-ma/gl/part-i/title-ii/chapter-6,442,2,2,2,single,21168 21240
-gl,us-ma/gl/part-i/title-ii/chapter-6a,72,1,1,1,single,21354
-gl,us-ma/gl/part-i/title-ii/chapter-6c,80,1,1,0,shared,21411
-gl,us-ma/gl/part-i/title-ii/chapter-6d,25,1,1,0,shared,21492
+gl,us-ma/gl/part-i/title-ii/chapter-6a,72,2,2,1,single,21311 21354
+gl,us-ma/gl/part-i/title-ii/chapter-6c,80,3,3,2,single,21411 21413 21427
+gl,us-ma/gl/part-i/title-ii/chapter-6d,25,3,3,2,single,21484 21492 21497
 gl,us-ma/gl/part-i/title-ii/chapter-6e,14,2,3,1,single,21515 21518
 gl,us-ma/gl/part-i/title-ii/chapter-7,80,2,3,1,single,21544 21597
 gl,us-ma/gl/part-i/title-ii/chapter-7a,19,1,1,1,single,21651
 gl,us-ma/gl/part-i/title-ii/chapter-7b,8,1,1,1,single,21668
-gl,us-ma/gl/part-i/title-ii/chapter-7c,74,1,1,0,shared,21685
+gl,us-ma/gl/part-i/title-ii/chapter-7c,74,2,2,1,single,21685 21729
 gl,us-ma/gl/part-i/title-ii/chapter-7d,14,1,1,1,single,21763
 gl,us-ma/gl/part-i/title-ii/chapter-8,22,1,1,1,single,21779
 gl,us-ma/gl/part-i/title-ii/chapter-9,48,1,1,1,single,21801
 gl,us-ma/gl/part-i/title-ii/chapter-9a,7,1,1,1,single,21855
 gl,us-ma/gl/part-i/title-iii/chapter-29,224,1,1,1,single,21860
 gl,us-ma/gl/part-i/title-iii/chapter-29a,7,1,1,1,single,22152
-gl,us-ma/gl/part-i/title-iii/chapter-29c,20,1,1,0,shared,22169
-gl,us-ma/gl/part-i/title-iii/chapter-30,124,1,1,0,shared,22273
+gl,us-ma/gl/part-i/title-iii/chapter-29c,20,2,2,1,single,22165 22169
+gl,us-ma/gl/part-i/title-iii/chapter-30,124,2,2,1,single,22273 22302
 gl,us-ma/gl/part-i/title-iii/chapter-30a,40,1,1,1,single,22327
 gl,us-ma/gl/part-i/title-iii/chapter-30b,24,1,1,1,single,22374
-gl,us-ma/gl/part-i/title-iv/chapter-31,97,1,1,0,shared,22462
+gl,us-ma/gl/part-i/title-iv/chapter-31,97,3,4,3,single,22401 22452 22462
 gl,us-ma/gl/part-i/title-iv/chapter-31a,11,1,1,1,single,22479
 gl,us-ma/gl/part-i/title-iv/chapter-32,175,1,1,1,single,22529
 gl,us-ma/gl/part-i/title-iv/chapter-32a,76,1,1,1,single,22764
-gl,us-ma/gl/part-i/title-iv/chapter-32b,53,1,1,0,shared,22814
+gl,us-ma/gl/part-i/title-iv/chapter-32b,53,2,2,1,single,22795 22814
 gl,us-ma/gl/part-i/title-ix/chapter-58,38,1,1,1,single,22860
 gl,us-ma/gl/part-i/title-ix/chapter-58a,23,1,1,1,single,22890
 gl,us-ma/gl/part-i/title-ix/chapter-59,133,1,1,1,single,23034
 gl,us-ma/gl/part-i/title-ix/chapter-60,130,1,1,1,single,23086
 gl,us-ma/gl/part-i/title-ix/chapter-60a,9,4,3,3,single,23199 23200 23204 23207
 gl,us-ma/gl/part-i/title-ix/chapter-60b,6,4,11,11,single,23208 23209 23210 23211
-gl,us-ma/gl/part-i/title-ix/chapter-61,9,1,1,0,shared,23217
-gl,us-ma/gl/part-i/title-ix/chapter-61a,27,1,1,0,shared,23233
-gl,us-ma/gl/part-i/title-ix/chapter-61b,19,1,1,0,shared,23255
+gl,us-ma/gl/part-i/title-ix/chapter-61,9,2,3,2,single,23217 23221
+gl,us-ma/gl/part-i/title-ix/chapter-61a,27,2,2,1,single,23233 23245
+gl,us-ma/gl/part-i/title-ix/chapter-61b,19,2,2,1,single,23255 23260
 gl,us-ma/gl/part-i/title-ix/chapter-62,38,1,1,1,single,23293
 gl,us-ma/gl/part-i/title-ix/chapter-62b,14,1,1,1,single,23340
 gl,us-ma/gl/part-i/title-ix/chapter-62c,121,1,1,1,single,23410
 gl,us-ma/gl/part-i/title-ix/chapter-62d,17,9,10,10,single,23489 23490 23491 23492 23493 23494 23495 23496 23497
-gl,us-ma/gl/part-i/title-ix/chapter-62e,16,1,1,0,shared,23498
+gl,us-ma/gl/part-i/title-ix/chapter-62e,16,2,3,2,single,23498 23515
 gl,us-ma/gl/part-i/title-ix/chapter-62f,8,1,2,2,single,23523
 gl,us-ma/gl/part-i/title-ix/chapter-63,99,1,1,1,single,23617
 gl,us-ma/gl/part-i/title-ix/chapter-63a,2,1,1,1,single,23678
 gl,us-ma/gl/part-i/title-ix/chapter-63b,10,1,1,1,single,23691
-gl,us-ma/gl/part-i/title-ix/chapter-63d,7,5,5,0,shared,23694 23695 23696 23698 23699
+gl,us-ma/gl/part-i/title-ix/chapter-63d,7,6,7,2,single,23694 23695 23696 23697 23698 23699
 gl,us-ma/gl/part-i/title-ix/chapter-63e,7,5,8,3,single,23701 23702 23703 23705 23706
-gl,us-ma/gl/part-i/title-ix/chapter-64a,14,1,2,0,shared,23710
+gl,us-ma/gl/part-i/title-ix/chapter-64a,14,2,4,2,single,23710 23723
 gl,us-ma/gl/part-i/title-ix/chapter-64c,45,1,1,1,single,23760
 gl,us-ma/gl/part-i/title-ix/chapter-64d,16,1,1,1,single,23792
-gl,us-ma/gl/part-i/title-ix/chapter-64e,12,1,2,0,shared,23795
-gl,us-ma/gl/part-i/title-ix/chapter-64f,12,1,2,0,shared,23810
-gl,us-ma/gl/part-i/title-ix/chapter-64g,20,1,1,0,shared,23831
-gl,us-ma/gl/part-i/title-ix/chapter-64h,22,1,1,0,shared,23873
+gl,us-ma/gl/part-i/title-ix/chapter-64e,12,2,4,2,single,23795 23804
+gl,us-ma/gl/part-i/title-ix/chapter-64f,12,2,4,2,single,23810 23813
+gl,us-ma/gl/part-i/title-ix/chapter-64g,20,2,3,2,single,23831 23832
+gl,us-ma/gl/part-i/title-ix/chapter-64h,22,2,3,2,single,23873 23874
 gl,us-ma/gl/part-i/title-ix/chapter-64i,19,1,1,1,single,23885
-gl,us-ma/gl/part-i/title-ix/chapter-64j,14,1,2,0,shared,23916
+gl,us-ma/gl/part-i/title-ix/chapter-64j,14,3,4,2,single,23909 23910 23916
 gl,us-ma/gl/part-i/title-ix/chapter-64l,6,4,3,3,single,23921 23922 23923 23924
 gl,us-ma/gl/part-i/title-ix/chapter-64m,6,4,2,2,single,23925 23926 23927 23928
 gl,us-ma/gl/part-i/title-ix/chapter-64n,5,5,5,5,single,23931 23932 23933 23934 23935
@@ -1855,29 +1855,29 @@ gl,us-ma/gl/part-i/title-vi/chapter-34a,21,1,1,1,single,24309
 gl,us-ma/gl/part-i/title-vi/chapter-34b,23,1,1,1,single,24319
 gl,us-ma/gl/part-i/title-vi/chapter-35,79,1,1,1,single,24364
 gl,us-ma/gl/part-i/title-vi/chapter-36,47,1,1,1,single,24449
-gl,us-ma/gl/part-i/title-vi/chapter-37,22,1,1,0,shared,24485
-gl,us-ma/gl/part-i/title-vi/chapter-38,19,1,1,0,shared,24506
+gl,us-ma/gl/part-i/title-vi/chapter-37,22,2,2,1,single,24480 24485
+gl,us-ma/gl/part-i/title-vi/chapter-38,19,2,2,1,single,24501 24506
 gl,us-ma/gl/part-i/title-vii/chapter-39,26,1,1,1,single,24520
 gl,us-ma/gl/part-i/title-vii/chapter-40,182,1,1,1,single,24604
 gl,us-ma/gl/part-i/title-vii/chapter-40a,22,1,1,1,single,24743
 gl,us-ma/gl/part-i/title-vii/chapter-40b,36,1,1,1,single,24788
 gl,us-ma/gl/part-i/title-vii/chapter-40c,18,1,1,1,single,24801
-gl,us-ma/gl/part-i/title-vii/chapter-40d,23,1,1,0,shared,24835
-gl,us-ma/gl/part-i/title-vii/chapter-40g,15,1,1,0,shared,24844
-gl,us-ma/gl/part-i/title-vii/chapter-40h,10,1,1,0,shared,24859
-gl,us-ma/gl/part-i/title-vii/chapter-40j,31,1,2,0,shared,24873
-gl,us-ma/gl/part-i/title-vii/chapter-40l,10,1,1,0,shared,24901
+gl,us-ma/gl/part-i/title-vii/chapter-40d,23,2,2,1,single,24819 24835
+gl,us-ma/gl/part-i/title-vii/chapter-40g,15,2,2,1,single,24841 24844
+gl,us-ma/gl/part-i/title-vii/chapter-40h,10,2,2,1,single,24858 24859
+gl,us-ma/gl/part-i/title-vii/chapter-40j,31,2,3,1,single,24873 24889
+gl,us-ma/gl/part-i/title-vii/chapter-40l,10,2,3,2,single,24901 24903
 gl,us-ma/gl/part-i/title-vii/chapter-40m,17,1,1,1,single,24925
-gl,us-ma/gl/part-i/title-vii/chapter-40n,27,1,1,0,shared,24947
+gl,us-ma/gl/part-i/title-vii/chapter-40n,27,2,2,1,single,24936 24947
 gl,us-ma/gl/part-i/title-vii/chapter-40o,10,1,1,1,single,24959
 gl,us-ma/gl/part-i/title-vii/chapter-40p,5,2,2,2,single,24965 24966
 gl,us-ma/gl/part-i/title-vii/chapter-40q,4,1,1,1,single,24970
-gl,us-ma/gl/part-i/title-vii/chapter-40r,14,1,1,0,shared,24974
+gl,us-ma/gl/part-i/title-vii/chapter-40r,14,3,3,2,single,24974 24976 24980
 gl,us-ma/gl/part-i/title-vii/chapter-40s,4,3,8,8,single,24986 24987 24988
 gl,us-ma/gl/part-i/title-vii/chapter-40t,10,1,2,2,single,24991
 gl,us-ma/gl/part-i/title-vii/chapter-40u,18,1,1,1,single,25010
 gl,us-ma/gl/part-i/title-vii/chapter-40v,5,1,1,1,single,25020
-gl,us-ma/gl/part-i/title-vii/chapter-40x,11,1,1,0,shared,25025
+gl,us-ma/gl/part-i/title-vii/chapter-40x,11,3,4,3,single,25025 25029 25031
 gl,us-ma/gl/part-i/title-vii/chapter-40y,8,1,1,1,single,25040
 gl,us-ma/gl/part-i/title-vii/chapter-41,287,2,2,1,single,25231 25315
 gl,us-ma/gl/part-i/title-vii/chapter-42,11,1,1,1,single,25347
@@ -1886,16 +1886,16 @@ gl,us-ma/gl/part-i/title-vii/chapter-43a,12,1,1,1,single,25514
 gl,us-ma/gl/part-i/title-vii/chapter-43b,21,1,1,1,single,25519
 gl,us-ma/gl/part-i/title-vii/chapter-43c,15,2,2,2,single,25549 25550
 gl,us-ma/gl/part-i/title-vii/chapter-43d,15,1,1,1,single,25552
-gl,us-ma/gl/part-i/title-vii/chapter-43e,8,1,1,0,shared,25573
-gl,us-ma/gl/part-i/title-vii/chapter-44,110,1,1,0,shared,25690
+gl,us-ma/gl/part-i/title-vii/chapter-43e,8,7,13,12,single,25568 25569 25570 25571 25572 25573 25575
+gl,us-ma/gl/part-i/title-vii/chapter-44,110,3,3,2,single,25679 25689 25690
 gl,us-ma/gl/part-i/title-vii/chapter-44a,13,1,1,1,single,25710
-gl,us-ma/gl/part-i/title-vii/chapter-44b,17,1,1,0,shared,25727
+gl,us-ma/gl/part-i/title-vii/chapter-44b,17,3,6,5,single,25722 25727 25728
 gl,us-ma/gl/part-i/title-vii/chapter-45,30,1,1,1,single,25746
-gl,us-ma/gl/part-i/title-vii/chapter-46,55,1,1,0,shared,25801
+gl,us-ma/gl/part-i/title-vii/chapter-46,55,4,3,2,single,25781 25794 25796 25801
 gl,us-ma/gl/part-i/title-vii/chapter-47,11,1,2,1,single,25825
 gl,us-ma/gl/part-i/title-vii/chapter-48,102,1,1,1,single,25839
 gl,us-ma/gl/part-i/title-vii/chapter-49,41,1,1,1,single,25961
-gl,us-ma/gl/part-i/title-viii/chapter-50,10,1,1,0,shared,25997
+gl,us-ma/gl/part-i/title-viii/chapter-50,10,3,3,2,single,25994 25995 25997
 gl,us-ma/gl/part-i/title-viii/chapter-51,81,2,2,2,single,26008 26039
 gl,us-ma/gl/part-i/title-viii/chapter-52,10,1,1,1,single,26104
 gl,us-ma/gl/part-i/title-viii/chapter-53,135,1,1,1,single,26113
@@ -1903,9 +1903,9 @@ gl,us-ma/gl/part-i/title-viii/chapter-54,189,1,2,1,single,26290
 gl,us-ma/gl/part-i/title-viii/chapter-55,59,1,1,1,single,26495
 gl,us-ma/gl/part-i/title-viii/chapter-55b,12,1,1,1,single,26532
 gl,us-ma/gl/part-i/title-viii/chapter-55c,13,1,1,1,single,26539
-gl,us-ma/gl/part-i/title-viii/chapter-56,63,1,1,0,shared,26598
+gl,us-ma/gl/part-i/title-viii/chapter-56,63,4,3,2,single,26574 26595 26598 26603
 gl,us-ma/gl/part-i/title-viii/chapter-57,5,1,1,1,single,26619
-gl,us-ma/gl/part-i/title-x/chapter-66,32,1,1,0,shared,26653
+gl,us-ma/gl/part-i/title-x/chapter-66,32,3,3,2,single,26635 26637 26653
 gl,us-ma/gl/part-i/title-x/chapter-66a,3,1,1,1,single,26656
 gl,us-ma/gl/part-i/title-xi/chapter-67,55,1,1,1,single,26676
 gl,us-ma/gl/part-i/title-xi/chapter-68,32,1,1,1,single,26746
@@ -1914,31 +1914,31 @@ gl,us-ma/gl/part-i/title-xii/chapter-69,43,1,1,1,single,26773
 gl,us-ma/gl/part-i/title-xii/chapter-70,16,1,1,1,single,26814
 gl,us-ma/gl/part-i/title-xii/chapter-70b,23,2,2,1,single,26829 26839
 gl,us-ma/gl/part-i/title-xii/chapter-71,205,1,1,1,single,26866
-gl,us-ma/gl/part-i/title-xii/chapter-71a,13,1,1,0,shared,27100
+gl,us-ma/gl/part-i/title-xii/chapter-71a,13,3,3,2,single,27097 27100 27104
 gl,us-ma/gl/part-i/title-xii/chapter-71b,23,1,1,1,single,27111
 gl,us-ma/gl/part-i/title-xii/chapter-72,10,1,1,1,single,27141
 gl,us-ma/gl/part-i/title-xii/chapter-73,25,1,1,1,single,27160
 gl,us-ma/gl/part-i/title-xii/chapter-74,79,1,1,1,single,27235
 gl,us-ma/gl/part-i/title-xii/chapter-75,67,1,1,1,single,27328
-gl,us-ma/gl/part-i/title-xii/chapter-76,30,1,1,0,shared,27363
-gl,us-ma/gl/part-i/title-xii/chapter-78,44,1,1,0,shared,27404
+gl,us-ma/gl/part-i/title-xii/chapter-76,30,2,2,1,single,27361 27363
+gl,us-ma/gl/part-i/title-xii/chapter-78,44,2,2,1,single,27404 27413
 gl,us-ma/gl/part-i/title-xiii/chapter-79,62,1,1,1,single,27482
-gl,us-ma/gl/part-i/title-xiii/chapter-79a,15,1,1,0,shared,27487
+gl,us-ma/gl/part-i/title-xiii/chapter-79a,15,3,3,2,single,27487 27494 27500
 gl,us-ma/gl/part-i/title-xiii/chapter-80,19,1,1,1,single,27519
 gl,us-ma/gl/part-i/title-xiii/chapter-80a,16,1,2,2,single,27527
 gl,us-ma/gl/part-i/title-xiv/chapter-81,48,1,1,1,single,27555
 gl,us-ma/gl/part-i/title-xiv/chapter-82,48,1,1,1,single,27621
 gl,us-ma/gl/part-i/title-xiv/chapter-82a,5,1,1,1,single,27645
-gl,us-ma/gl/part-i/title-xiv/chapter-83,49,1,1,0,shared,27672
+gl,us-ma/gl/part-i/title-xiv/chapter-83,49,2,2,1,single,27655 27672
 gl,us-ma/gl/part-i/title-xiv/chapter-84,31,1,1,1,single,27719
-gl,us-ma/gl/part-i/title-xiv/chapter-85,56,1,1,0,shared,27764
+gl,us-ma/gl/part-i/title-xiv/chapter-85,56,2,2,1,single,27764 27767
 gl,us-ma/gl/part-i/title-xiv/chapter-86,7,1,2,1,single,27790
 gl,us-ma/gl/part-i/title-xiv/chapter-87,14,1,1,1,single,27802
 gl,us-ma/gl/part-i/title-xiv/chapter-88,19,1,1,1,single,27810
 gl,us-ma/gl/part-i/title-xiv/chapter-89,22,1,1,1,single,27830
 gl,us-ma/gl/part-i/title-xiv/chapter-90,283,2,1,1,single,27854 28100
 gl,us-ma/gl/part-i/title-xiv/chapter-90a,4,1,1,1,single,28153
-gl,us-ma/gl/part-i/title-xiv/chapter-90b,63,1,1,0,shared,28221
+gl,us-ma/gl/part-i/title-xiv/chapter-90b,63,4,7,6,single,28221 28223 28224 28225
 gl,us-ma/gl/part-i/title-xiv/chapter-90c,13,1,1,1,single,28231
 gl,us-ma/gl/part-i/title-xiv/chapter-90d,49,1,1,1,single,28260
 gl,us-ma/gl/part-i/title-xiv/chapter-90e,4,1,1,1,single,28290
@@ -1947,45 +1947,45 @@ gl,us-ma/gl/part-i/title-xiv/chapter-90h,5,1,1,1,single,28310
 gl,us-ma/gl/part-i/title-xiv/chapter-90i,4,1,1,1,single,28315
 gl,us-ma/gl/part-i/title-xiv/chapter-90j,2,1,1,1,single,28318
 gl,us-ma/gl/part-i/title-xiv/chapter-90k,9,1,7,7,single,28320
-gl,us-ma/gl/part-i/title-xiv/chapter-91,82,1,1,0,shared,28333
-gl,us-ma/gl/part-i/title-xiv/chapter-92,54,1,1,0,shared,28442
+gl,us-ma/gl/part-i/title-xiv/chapter-91,82,3,3,2,single,28333 28381 28382
+gl,us-ma/gl/part-i/title-xiv/chapter-92,54,4,2,1,single,28442 28488 28489 28490
 gl,us-ma/gl/part-i/title-xiv/chapter-92a1-2,20,1,1,1,single,28505
 gl,us-ma/gl/part-i/title-xiv/chapter-92b,12,1,1,1,single,28522
-gl,us-ma/gl/part-i/title-xix/chapter-128,146,1,2,0,shared,28577
-gl,us-ma/gl/part-i/title-xix/chapter-128a,30,1,1,0,shared,28683
+gl,us-ma/gl/part-i/title-xix/chapter-128,146,2,3,1,single,28577 28607
+gl,us-ma/gl/part-i/title-xix/chapter-128a,30,2,2,1,single,28683 28698
 gl,us-ma/gl/part-i/title-xix/chapter-128c,15,1,1,1,single,28732
-gl,us-ma/gl/part-i/title-xix/chapter-129,75,1,1,0,shared,28795
-gl,us-ma/gl/part-i/title-xix/chapter-130,105,1,1,0,shared,28843
-gl,us-ma/gl/part-i/title-xix/chapter-131,129,1,1,0,shared,28962
+gl,us-ma/gl/part-i/title-xix/chapter-129,75,3,2,1,single,28795 28800 28801
+gl,us-ma/gl/part-i/title-xix/chapter-130,105,2,2,1,single,28843 28914
+gl,us-ma/gl/part-i/title-xix/chapter-131,129,2,2,1,single,28960 28962
 gl,us-ma/gl/part-i/title-xix/chapter-131a,7,1,1,1,single,29075
 gl,us-ma/gl/part-i/title-xix/chapter-131b,11,1,1,1,single,29079
-gl,us-ma/gl/part-i/title-xix/chapter-132,44,1,2,0,shared,29109
+gl,us-ma/gl/part-i/title-xix/chapter-132,44,2,3,1,single,29107 29109
 gl,us-ma/gl/part-i/title-xix/chapter-132a,43,1,1,1,single,29162
-gl,us-ma/gl/part-i/title-xix/chapter-132b,31,1,1,0,shared,29203
-gl,us-ma/gl/part-i/title-xv/chapter-100,16,1,1,0,shared,29230
-gl,us-ma/gl/part-i/title-xv/chapter-100a,15,1,1,0,shared,29241
-gl,us-ma/gl/part-i/title-xv/chapter-101,38,1,1,0,shared,29267
+gl,us-ma/gl/part-i/title-xix/chapter-132b,31,2,2,1,single,29203 29217
+gl,us-ma/gl/part-i/title-xv/chapter-100,16,3,2,1,single,29227 29229 29230
+gl,us-ma/gl/part-i/title-xv/chapter-100a,15,3,3,2,single,29241 29247 29249
+gl,us-ma/gl/part-i/title-xv/chapter-101,38,3,3,2,single,29261 29266 29267
 gl,us-ma/gl/part-i/title-xv/chapter-102,27,1,1,1,single,29320
-gl,us-ma/gl/part-i/title-xv/chapter-103,21,1,1,0,shared,29340
+gl,us-ma/gl/part-i/title-xv/chapter-103,21,2,3,2,single,29327 29340
 gl,us-ma/gl/part-i/title-xv/chapter-104,9,1,1,1,single,29350
 gl,us-ma/gl/part-i/title-xv/chapter-104a,7,1,1,1,single,29364
-gl,us-ma/gl/part-i/title-xv/chapter-105,19,1,1,0,shared,29375
+gl,us-ma/gl/part-i/title-xv/chapter-105,19,2,2,1,single,29375 29380
 gl,us-ma/gl/part-i/title-xv/chapter-105a,9,3,3,2,single,29391 29393 29394
 gl,us-ma/gl/part-i/title-xv/chapter-106,605,10,10,10,single,29400 29433 29528 29642 29689 29734 29769 29805 29862 29899
 gl,us-ma/gl/part-i/title-xv/chapter-107,9,1,1,1,single,30014
-gl,us-ma/gl/part-i/title-xv/chapter-108,7,1,1,0,shared,30024
+gl,us-ma/gl/part-i/title-xv/chapter-108,7,2,2,1,single,30024 30029
 gl,us-ma/gl/part-i/title-xv/chapter-108a,49,1,1,1,single,30036
 gl,us-ma/gl/part-i/title-xv/chapter-109,69,1,1,1,single,30086
 gl,us-ma/gl/part-i/title-xv/chapter-109a,12,1,1,1,single,30158
-gl,us-ma/gl/part-i/title-xv/chapter-110,23,1,1,0,shared,30178
+gl,us-ma/gl/part-i/title-xv/chapter-110,23,2,3,2,single,30172 30178
 gl,us-ma/gl/part-i/title-xv/chapter-110a,31,1,1,1,single,30211
 gl,us-ma/gl/part-i/title-xv/chapter-110c,13,1,2,2,single,30224
-gl,us-ma/gl/part-i/title-xv/chapter-110d,8,1,1,0,shared,30235
-gl,us-ma/gl/part-i/title-xv/chapter-110e,7,1,1,0,shared,30243
+gl,us-ma/gl/part-i/title-xv/chapter-110d,8,3,4,3,single,30235 30236 30237
+gl,us-ma/gl/part-i/title-xv/chapter-110e,7,2,2,1,single,30243 30244
 gl,us-ma/gl/part-i/title-xv/chapter-110f,4,1,1,1,single,30249
 gl,us-ma/gl/part-i/title-xv/chapter-110g,18,1,1,1,single,30252
 gl,us-ma/gl/part-i/title-xv/chapter-110h,17,1,5,2,single,30281
-gl,us-ma/gl/part-i/title-xv/chapter-93,160,1,1,0,shared,30358
+gl,us-ma/gl/part-i/title-xv/chapter-93,160,2,2,1,single,30358 30413
 gl,us-ma/gl/part-i/title-xv/chapter-93a,11,2,2,1,single,30466 30470
 gl,us-ma/gl/part-i/title-xv/chapter-93b,18,1,1,1,single,30475
 gl,us-ma/gl/part-i/title-xv/chapter-93d,8,5,7,7,single,30492 30493 30494 30495 30496
@@ -1995,58 +1995,58 @@ gl,us-ma/gl/part-i/title-xv/chapter-93g,11,1,1,1,single,30526
 gl,us-ma/gl/part-i/title-xv/chapter-93h,7,1,2,2,single,30533
 gl,us-ma/gl/part-i/title-xv/chapter-93i,3,1,2,1,single,30538
 gl,us-ma/gl/part-i/title-xv/chapter-93k,6,1,2,2,single,30545
-gl,us-ma/gl/part-i/title-xv/chapter-93l,9,1,1,0,shared,30553
-gl,us-ma/gl/part-i/title-xv/chapter-94,428,1,1,0,shared,31039
-gl,us-ma/gl/part-i/title-xv/chapter-94a,29,1,1,0,shared,31069
+gl,us-ma/gl/part-i/title-xv/chapter-93l,9,3,4,3,single,30548 30550 30553
+gl,us-ma/gl/part-i/title-xv/chapter-94,428,2,2,1,single,30650 31039
+gl,us-ma/gl/part-i/title-xv/chapter-94a,29,2,2,1,single,31049 31069
 gl,us-ma/gl/part-i/title-xv/chapter-94b,10,1,2,2,single,31076
-gl,us-ma/gl/part-i/title-xv/chapter-94c,87,1,1,0,shared,31139
+gl,us-ma/gl/part-i/title-xv/chapter-94c,87,2,2,1,single,31139 31153
 gl,us-ma/gl/part-i/title-xv/chapter-94d,3,3,1,1,single,31171 31172 31173
 gl,us-ma/gl/part-i/title-xv/chapter-94e,2,1,1,1,single,31175
 gl,us-ma/gl/part-i/title-xv/chapter-94f,6,1,1,1,single,31181
-gl,us-ma/gl/part-i/title-xv/chapter-94g,24,1,1,0,shared,31204
+gl,us-ma/gl/part-i/title-xv/chapter-94g,24,2,3,2,single,31202 31204
 gl,us-ma/gl/part-i/title-xv/chapter-94h,6,1,2,2,single,31209
 gl,us-ma/gl/part-i/title-xv/chapter-94i,8,1,1,1,single,31218
 gl,us-ma/gl/part-i/title-xv/chapter-95,5,1,1,1,single,31224
-gl,us-ma/gl/part-i/title-xv/chapter-96,6,1,1,0,shared,31227
+gl,us-ma/gl/part-i/title-xv/chapter-96,6,3,3,2,single,31226 31227 31232
 gl,us-ma/gl/part-i/title-xv/chapter-97,14,1,1,1,single,31245
 gl,us-ma/gl/part-i/title-xv/chapter-98,67,1,1,1,single,31272
 gl,us-ma/gl/part-i/title-xv/chapter-99,5,1,1,1,single,31317
 gl,us-ma/gl/part-i/title-xvi/chapter-111,510,2,2,1,single,31702 31823
-gl,us-ma/gl/part-i/title-xvi/chapter-111b,15,1,1,0,shared,31883
+gl,us-ma/gl/part-i/title-xvi/chapter-111b,15,2,2,1,single,31883 31884
 gl,us-ma/gl/part-i/title-xvi/chapter-111c,27,1,1,1,single,31907
 gl,us-ma/gl/part-i/title-xvi/chapter-111d,15,1,1,1,single,31930
-gl,us-ma/gl/part-i/title-xvi/chapter-111e,19,1,1,0,shared,31959
-gl,us-ma/gl/part-i/title-xvi/chapter-111f,21,1,1,0,shared,31964
-gl,us-ma/gl/part-i/title-xvi/chapter-111g,6,1,1,0,shared,31981
+gl,us-ma/gl/part-i/title-xvi/chapter-111e,19,3,4,3,single,31946 31958 31959
+gl,us-ma/gl/part-i/title-xvi/chapter-111f,21,2,2,1,single,31964 31965
+gl,us-ma/gl/part-i/title-xvi/chapter-111g,6,3,3,2,single,31981 31983 31985
 gl,us-ma/gl/part-i/title-xvi/chapter-111h,46,1,1,1,single,32024
 gl,us-ma/gl/part-i/title-xvi/chapter-111i,7,1,3,3,single,32037
 gl,us-ma/gl/part-i/title-xvi/chapter-111j,9,1,1,1,single,32049
-gl,us-ma/gl/part-i/title-xvi/chapter-111k,11,1,1,0,shared,32057
+gl,us-ma/gl/part-i/title-xvi/chapter-111k,11,3,4,3,single,32052 32057 32058
 gl,us-ma/gl/part-i/title-xvi/chapter-111l,10,1,1,1,single,32072
-gl,us-ma/gl/part-i/title-xvi/chapter-111m,5,1,1,0,shared,32074
+gl,us-ma/gl/part-i/title-xvi/chapter-111m,5,3,2,1,single,32074 32075 32076
 gl,us-ma/gl/part-i/title-xvi/chapter-111n,9,1,1,1,single,32086
 gl,us-ma/gl/part-i/title-xvi/chapter-111o,4,1,1,1,single,32089
 gl,us-ma/gl/part-i/title-xvi/chapter-112,603,1,1,1,single,32479
 gl,us-ma/gl/part-i/title-xvi/chapter-112a,18,1,1,1,single,32728
 gl,us-ma/gl/part-i/title-xvi/chapter-113,5,1,1,1,single,32738
-gl,us-ma/gl/part-i/title-xvi/chapter-113a,25,1,2,0,shared,32753
-gl,us-ma/gl/part-i/title-xvi/chapter-114,79,1,1,0,shared,32803
+gl,us-ma/gl/part-i/title-xvi/chapter-113a,25,2,4,2,single,32752 32753
+gl,us-ma/gl/part-i/title-xvi/chapter-114,79,2,2,1,single,32803 32828
 gl,us-ma/gl/part-i/title-xvii/chapter-115,30,1,1,1,single,32853
-gl,us-ma/gl/part-i/title-xvii/chapter-115a,17,1,1,0,shared,32880
+gl,us-ma/gl/part-i/title-xvii/chapter-115a,17,2,2,1,single,32880 32886
 gl,us-ma/gl/part-i/title-xvii/chapter-115b,4,1,1,1,single,32900
-gl,us-ma/gl/part-i/title-xvii/chapter-117a,9,1,1,0,shared,32908
-gl,us-ma/gl/part-i/title-xvii/chapter-118,21,1,1,0,shared,32924
+gl,us-ma/gl/part-i/title-xvii/chapter-117a,9,2,2,1,single,32908 32910
+gl,us-ma/gl/part-i/title-xvii/chapter-118,21,3,3,2,single,32914 32920 32924
 gl,us-ma/gl/part-i/title-xvii/chapter-118a,9,1,1,1,single,32939
 gl,us-ma/gl/part-i/title-xvii/chapter-118c,10,1,1,1,single,32948
 gl,us-ma/gl/part-i/title-xvii/chapter-118e,143,3,2,1,single,33049 33051 33080
 gl,us-ma/gl/part-i/title-xvii/chapter-118i,16,3,2,2,single,33118 33119 33121
-gl,us-ma/gl/part-i/title-xvii/chapter-119,92,1,1,0,shared,33139
+gl,us-ma/gl/part-i/title-xvii/chapter-119,92,2,2,1,single,33139 33156
 gl,us-ma/gl/part-i/title-xvii/chapter-119a,25,1,1,1,single,33230
-gl,us-ma/gl/part-i/title-xvii/chapter-120,29,1,1,0,shared,33264
-gl,us-ma/gl/part-i/title-xvii/chapter-120a,20,1,1,0,shared,33297
+gl,us-ma/gl/part-i/title-xvii/chapter-120,29,2,2,1,single,33264 33279
+gl,us-ma/gl/part-i/title-xvii/chapter-120a,20,2,3,2,single,33289 33297
 gl,us-ma/gl/part-i/title-xvii/chapter-121a,27,1,1,1,single,33329
-gl,us-ma/gl/part-i/title-xvii/chapter-121b,84,1,1,0,shared,33398
-gl,us-ma/gl/part-i/title-xvii/chapter-121c,18,1,1,0,shared,33429
+gl,us-ma/gl/part-i/title-xvii/chapter-121b,84,2,2,1,single,33363 33398
+gl,us-ma/gl/part-i/title-xvii/chapter-121c,18,2,2,1,single,33420 33429
 gl,us-ma/gl/part-i/title-xvii/chapter-121d,5,1,2,1,single,33438
 gl,us-ma/gl/part-i/title-xvii/chapter-121e,6,1,2,1,single,33443
 gl,us-ma/gl/part-i/title-xvii/chapter-121f,6,1,2,1,single,33449
@@ -2057,7 +2057,7 @@ gl,us-ma/gl/part-i/title-xvii/chapter-123,43,1,1,1,single,33483
 gl,us-ma/gl/part-i/title-xvii/chapter-123a,10,1,1,1,single,33534
 gl,us-ma/gl/part-i/title-xvii/chapter-123b,17,1,1,1,single,33551
 gl,us-ma/gl/part-i/title-xviii/chapter-124,8,1,1,1,single,33562
-gl,us-ma/gl/part-i/title-xviii/chapter-125,21,1,1,0,shared,33583
+gl,us-ma/gl/part-i/title-xviii/chapter-125,21,2,2,1,single,33580 33583
 gl,us-ma/gl/part-i/title-xviii/chapter-126,38,1,1,1,single,33612
 gl,us-ma/gl/part-i/title-xviii/chapter-127,191,3,3,2,single,33697 33740 33741
 gl,us-ma/gl/part-i/title-xx/chapter-133,4,1,1,1,single,33860
@@ -2067,34 +2067,34 @@ gl,us-ma/gl/part-i/title-xx/chapter-136,17,1,1,1,single,33881
 gl,us-ma/gl/part-i/title-xx/chapter-137,7,2,1,1,single,33895 33896
 gl,us-ma/gl/part-i/title-xx/chapter-138,133,1,1,1,single,34017
 gl,us-ma/gl/part-i/title-xx/chapter-139,22,6,8,8,single,34042 34047 34048 34054 34057 34058
-gl,us-ma/gl/part-i/title-xx/chapter-140,330,1,1,0,shared,34227
+gl,us-ma/gl/part-i/title-xx/chapter-140,330,4,3,2,single,34227 34291 34292 34293
 gl,us-ma/gl/part-i/title-xx/chapter-140b,10,1,1,1,single,34435
 gl,us-ma/gl/part-i/title-xx/chapter-140d,38,3,2,2,single,34452 34459 34461
 gl,us-ma/gl/part-i/title-xx/chapter-141,13,1,1,1,single,34484
-gl,us-ma/gl/part-i/title-xx/chapter-142,27,1,1,0,shared,34498
-gl,us-ma/gl/part-i/title-xx/chapter-142a,20,1,1,0,shared,34536
-gl,us-ma/gl/part-i/title-xx/chapter-143,98,1,1,0,shared,34655
+gl,us-ma/gl/part-i/title-xx/chapter-142,27,2,2,1,single,34496 34498
+gl,us-ma/gl/part-i/title-xx/chapter-142a,20,2,2,1,single,34531 34536
+gl,us-ma/gl/part-i/title-xx/chapter-143,98,2,2,1,single,34585 34655
 gl,us-ma/gl/part-i/title-xx/chapter-144,5,1,1,1,single,34667
 gl,us-ma/gl/part-i/title-xx/chapter-145,6,1,1,1,single,34679
 gl,us-ma/gl/part-i/title-xx/chapter-146,105,1,1,1,single,34743
-gl,us-ma/gl/part-i/title-xx/chapter-147,75,1,1,0,shared,34834
-gl,us-ma/gl/part-i/title-xx/chapter-148,99,1,1,0,shared,34929
-gl,us-ma/gl/part-i/title-xx/chapter-148a,5,1,1,0,shared,34977
+gl,us-ma/gl/part-i/title-xx/chapter-147,75,2,2,1,single,34834 34847
+gl,us-ma/gl/part-i/title-xx/chapter-148,99,2,2,1,single,34929 34966
+gl,us-ma/gl/part-i/title-xx/chapter-148a,5,2,2,1,single,34977 34980
 gl,us-ma/gl/part-i/title-xxi/chapter-149,325,1,1,1,single,35051
 gl,us-ma/gl/part-i/title-xxi/chapter-149a,21,4,5,5,single,35326 35331 35334 35342
 gl,us-ma/gl/part-i/title-xxi/chapter-150,11,1,1,1,single,35355
-gl,us-ma/gl/part-i/title-xxi/chapter-150a,21,1,1,0,shared,35373
+gl,us-ma/gl/part-i/title-xxi/chapter-150a,21,2,2,1,single,35361 35373
 gl,us-ma/gl/part-i/title-xxi/chapter-150b,8,1,1,1,single,35381
 gl,us-ma/gl/part-i/title-xxi/chapter-150c,16,1,1,1,single,35394
-gl,us-ma/gl/part-i/title-xxi/chapter-150e,17,1,1,0,shared,35407
-gl,us-ma/gl/part-i/title-xxi/chapter-150f,12,1,1,0,shared,35428
-gl,us-ma/gl/part-i/title-xxi/chapter-151,20,1,1,0,shared,35451
+gl,us-ma/gl/part-i/title-xxi/chapter-150e,17,2,2,1,single,35407 35417
+gl,us-ma/gl/part-i/title-xxi/chapter-150f,12,2,2,1,single,35428 35431
+gl,us-ma/gl/part-i/title-xxi/chapter-151,20,2,2,1,single,35448 35451
 gl,us-ma/gl/part-i/title-xxi/chapter-151a,118,1,1,1,single,35527
-gl,us-ma/gl/part-i/title-xxi/chapter-151b,12,1,1,0,shared,35598
+gl,us-ma/gl/part-i/title-xxi/chapter-151b,12,2,2,1,single,35598 35605
 gl,us-ma/gl/part-i/title-xxi/chapter-151c,7,1,1,1,single,35610
 gl,us-ma/gl/part-i/title-xxi/chapter-151d,18,1,1,1,single,35618
 gl,us-ma/gl/part-i/title-xxi/chapter-151e,6,2,1,1,single,35635 35636
-gl,us-ma/gl/part-i/title-xxi/chapter-152,167,1,1,0,shared,35787
+gl,us-ma/gl/part-i/title-xxi/chapter-152,167,2,2,1,single,35714 35787
 gl,us-ma/gl/part-i/title-xxi/chapter-153,9,1,1,1,single,35830
 gl,us-ma/gl/part-i/title-xxi/chapter-154,8,3,2,2,single,35837 35838 35842
 gl,us-ma/gl/part-i/title-xxii/chapter-155,44,1,1,1,single,35846
@@ -2114,25 +2114,25 @@ gl,us-ma/gl/part-i/title-xxii/chapter-159a1-2,13,1,1,1,single,36644
 gl,us-ma/gl/part-i/title-xxii/chapter-159b,35,1,1,1,single,36684
 gl,us-ma/gl/part-i/title-xxii/chapter-159c,15,1,1,1,single,36687
 gl,us-ma/gl/part-i/title-xxii/chapter-160,270,1,1,1,single,36891
-gl,us-ma/gl/part-i/title-xxii/chapter-161,166,1,1,0,shared,37087
+gl,us-ma/gl/part-i/title-xxii/chapter-161,166,5,3,2,single,37050 37054 37069 37087 37117
 gl,us-ma/gl/part-i/title-xxii/chapter-161a,54,1,1,1,single,37190
 gl,us-ma/gl/part-i/title-xxii/chapter-161b,28,1,1,1,single,37208
 gl,us-ma/gl/part-i/title-xxii/chapter-161c,8,1,1,1,single,37238
 gl,us-ma/gl/part-i/title-xxii/chapter-161d,5,1,1,1,single,37242
 gl,us-ma/gl/part-i/title-xxii/chapter-162,18,1,1,1,single,37256
 gl,us-ma/gl/part-i/title-xxii/chapter-163,12,1,1,1,single,37275
-gl,us-ma/gl/part-i/title-xxii/chapter-164,270,1,1,0,shared,37520
-gl,us-ma/gl/part-i/title-xxii/chapter-164a,27,1,1,0,shared,37578
+gl,us-ma/gl/part-i/title-xxii/chapter-164,270,2,2,1,single,37520 37540
+gl,us-ma/gl/part-i/title-xxii/chapter-164a,27,2,2,1,single,37575 37578
 gl,us-ma/gl/part-i/title-xxii/chapter-164b,4,1,1,1,single,37583
-gl,us-ma/gl/part-i/title-xxii/chapter-165,39,1,1,0,shared,37623
+gl,us-ma/gl/part-i/title-xxii/chapter-165,39,2,2,1,single,37605 37623
 gl,us-ma/gl/part-i/title-xxii/chapter-166,76,1,1,1,single,37666
-gl,us-ma/gl/part-i/title-xxii/chapter-166a,22,1,1,0,shared,37705
+gl,us-ma/gl/part-i/title-xxii/chapter-166a,22,2,2,1,single,37701 37705
 gl,us-ma/gl/part-i/title-xxii/chapter-167,79,1,1,1,single,37752
 gl,us-ma/gl/part-i/title-xxii/chapter-167a,9,1,1,1,single,37816
 gl,us-ma/gl/part-i/title-xxii/chapter-167b,23,1,1,1,single,37826
 gl,us-ma/gl/part-i/title-xxii/chapter-167c,15,1,1,1,single,37857
 gl,us-ma/gl/part-i/title-xxii/chapter-167d,21,1,1,1,single,37884
-gl,us-ma/gl/part-i/title-xxii/chapter-167e,9,1,1,0,shared,37899
+gl,us-ma/gl/part-i/title-xxii/chapter-167e,9,2,2,1,single,37899 37901
 gl,us-ma/gl/part-i/title-xxii/chapter-167f,9,1,1,1,single,37913
 gl,us-ma/gl/part-i/title-xxii/chapter-167g,9,2,2,2,single,37917 37921
 gl,us-ma/gl/part-i/title-xxii/chapter-167h,12,2,1,1,single,37924 37932
@@ -2140,18 +2140,18 @@ gl,us-ma/gl/part-i/title-xxii/chapter-167i,18,1,2,1,single,37937
 gl,us-ma/gl/part-i/title-xxii/chapter-167j,21,1,2,1,single,37970
 gl,us-ma/gl/part-i/title-xxii/chapter-168,33,1,1,1,single,37995
 gl,us-ma/gl/part-i/title-xxii/chapter-169,16,1,1,1,single,38016
-gl,us-ma/gl/part-i/title-xxii/chapter-169a,13,1,1,0,shared,38034
+gl,us-ma/gl/part-i/title-xxii/chapter-169a,13,2,2,1,single,38029 38034
 gl,us-ma/gl/part-i/title-xxii/chapter-169b,11,2,3,3,single,38048 38049
 gl,us-ma/gl/part-i/title-xxii/chapter-170,26,1,2,1,single,38074
 gl,us-ma/gl/part-i/title-xxii/chapter-171,98,1,1,1,single,38121
 gl,us-ma/gl/part-i/title-xxii/chapter-172,15,1,1,1,single,38195
-gl,us-ma/gl/part-i/title-xxii/chapter-174a,20,1,1,0,shared,38207
+gl,us-ma/gl/part-i/title-xxii/chapter-174a,20,2,2,1,single,38206 38207
 gl,us-ma/gl/part-i/title-xxii/chapter-174b,12,1,1,1,single,38232
 gl,us-ma/gl/part-i/title-xxii/chapter-174c,6,2,2,2,single,38239 38240
 gl,us-ma/gl/part-i/title-xxii/chapter-175,621,1,1,1,single,38647
-gl,us-ma/gl/part-i/title-xxii/chapter-175a,22,1,1,0,shared,38916
+gl,us-ma/gl/part-i/title-xxii/chapter-175a,22,2,3,2,single,38916 38923
 gl,us-ma/gl/part-i/title-xxii/chapter-175b,7,1,2,2,single,38941
-gl,us-ma/gl/part-i/title-xxii/chapter-175c,9,1,1,0,shared,38951
+gl,us-ma/gl/part-i/title-xxii/chapter-175c,9,2,2,1,single,38950 38951
 gl,us-ma/gl/part-i/title-xxii/chapter-175d,2,1,3,3,single,38954
 gl,us-ma/gl/part-i/title-xxii/chapter-175e,15,1,1,1,single,38960
 gl,us-ma/gl/part-i/title-xxii/chapter-175f,18,1,1,1,single,38988
@@ -2163,13 +2163,13 @@ gl,us-ma/gl/part-i/title-xxii/chapter-175k,16,1,1,1,single,39050
 gl,us-ma/gl/part-i/title-xxii/chapter-175l,6,3,1,1,single,39054 39055 39056
 gl,us-ma/gl/part-i/title-xxii/chapter-175m,11,1,2,1,single,39058
 gl,us-ma/gl/part-i/title-xxii/chapter-176,58,1,1,1,single,39123
-gl,us-ma/gl/part-i/title-xxii/chapter-176a,101,1,1,0,shared,39172
-gl,us-ma/gl/part-i/title-xxii/chapter-176b,91,1,1,0,shared,39265
+gl,us-ma/gl/part-i/title-xxii/chapter-176a,101,2,2,1,single,39141 39172
+gl,us-ma/gl/part-i/title-xxii/chapter-176b,91,2,2,1,single,39265 39289
 gl,us-ma/gl/part-i/title-xxii/chapter-176c,18,1,2,1,single,39341
 gl,us-ma/gl/part-i/title-xxii/chapter-176d,16,1,1,1,single,39353
 gl,us-ma/gl/part-i/title-xxii/chapter-176e,20,1,1,1,single,39384
 gl,us-ma/gl/part-i/title-xxii/chapter-176f,17,2,2,1,single,39390 39391
-gl,us-ma/gl/part-i/title-xxii/chapter-176g,87,1,1,0,shared,39424
+gl,us-ma/gl/part-i/title-xxii/chapter-176g,87,2,2,1,single,39424 39462
 gl,us-ma/gl/part-i/title-xxii/chapter-176h,20,3,2,2,single,39500 39504 39510
 gl,us-ma/gl/part-i/title-xxii/chapter-176i,15,1,1,1,single,39521
 gl,us-ma/gl/part-i/title-xxii/chapter-176j,18,1,1,1,single,39546
@@ -2178,18 +2178,18 @@ gl,us-ma/gl/part-i/title-xxii/chapter-176l,13,1,1,1,single,39573
 gl,us-ma/gl/part-i/title-xxii/chapter-176m,7,1,1,1,single,39577
 gl,us-ma/gl/part-i/title-xxii/chapter-176n,4,1,2,2,single,39582
 gl,us-ma/gl/part-i/title-xxii/chapter-176o,38,1,1,1,single,39597
-gl,us-ma/gl/part-i/title-xxii/chapter-176p,65,1,1,0,shared,39669
-gl,us-ma/gl/part-i/title-xxii/chapter-176q,17,1,1,0,shared,39688
+gl,us-ma/gl/part-i/title-xxii/chapter-176p,65,2,2,1,single,39639 39669
+gl,us-ma/gl/part-i/title-xxii/chapter-176q,17,2,2,1,single,39688 39691
 gl,us-ma/gl/part-i/title-xxii/chapter-176r,6,4,2,2,single,39709 39710 39711 39712
 gl,us-ma/gl/part-i/title-xxii/chapter-176s,6,3,1,1,single,39715 39716 39717
 gl,us-ma/gl/part-i/title-xxii/chapter-176t,9,2,2,2,single,39721 39725
 gl,us-ma/gl/part-i/title-xxii/chapter-176u,9,2,1,1,single,39730 39733
 gl,us-ma/gl/part-i/title-xxii/chapter-176v,9,3,4,1,single,39741 39742 39745
-gl,us-ma/gl/part-i/title-xxii/chapter-176w,8,2,3,0,shared,39748 39753
+gl,us-ma/gl/part-i/title-xxii/chapter-176w,8,3,4,1,single,39748 39753 39754
 gl,us-ma/gl/part-i/title-xxii/chapter-176x,4,2,3,3,single,39757 39758
 gl,us-ma/gl/part-i/title-xxii/chapter-176y,4,1,1,1,single,39762
 gl,us-ma/gl/part-i/title-xxii/chapter-179,40,2,1,1,single,39766 39767
-gl,us-ma/gl/part-i/title-xxii/chapter-180,54,1,1,0,shared,39848
+gl,us-ma/gl/part-i/title-xxii/chapter-180,54,2,2,1,single,39816 39848
 gl,us-ma/gl/part-i/title-xxii/chapter-180a,9,2,1,1,single,39869 39871
 gl,us-ma/gl/part-i/title-xxii/chapter-182,16,2,2,2,single,39877 39879
 gl,us-ma/gl/part-ii/title-i/chapter-183,85,1,1,1,single,39927
@@ -2198,13 +2198,13 @@ gl,us-ma/gl/part-ii/title-i/chapter-183b,60,1,1,1,single,40039
 gl,us-ma/gl/part-ii/title-i/chapter-183c,19,2,2,2,single,40073 40077
 gl,us-ma/gl/part-ii/title-i/chapter-184,43,1,1,1,single,40126
 gl,us-ma/gl/part-ii/title-i/chapter-184a,5,1,1,1,single,40130
-gl,us-ma/gl/part-ii/title-i/chapter-184b,4,1,1,0,shared,40138
+gl,us-ma/gl/part-ii/title-i/chapter-184b,4,2,2,1,single,40135 40138
 gl,us-ma/gl/part-ii/title-i/chapter-185,118,1,1,1,single,40235
 gl,us-ma/gl/part-ii/title-i/chapter-185c,26,1,1,1,single,40280
 gl,us-ma/gl/part-ii/title-i/chapter-186,39,1,1,1,single,40304
 gl,us-ma/gl/part-ii/title-i/chapter-186a,6,5,3,3,single,40333 40334 40335 40336 40338
 gl,us-ma/gl/part-ii/title-i/chapter-187,6,1,1,1,single,40341
-gl,us-ma/gl/part-ii/title-i/chapter-188,14,1,2,0,shared,40345
+gl,us-ma/gl/part-ii/title-i/chapter-188,14,2,3,1,single,40345 40357
 gl,us-ma/gl/part-ii/title-ii/chapter-190b,316,1,1,1,single,40383
 gl,us-ma/gl/part-ii/title-ii/chapter-191,2,1,1,1,single,40722
 gl,us-ma/gl/part-ii/title-ii/chapter-191b,15,1,1,1,single,40728
@@ -2216,48 +2216,48 @@ gl,us-ma/gl/part-ii/title-ii/chapter-200,12,1,1,1,single,40779
 gl,us-ma/gl/part-ii/title-ii/chapter-200a,40,1,1,1,single,40802
 gl,us-ma/gl/part-ii/title-ii/chapter-200b,8,1,1,1,single,40830
 gl,us-ma/gl/part-ii/title-ii/chapter-201a,24,1,1,1,single,40856
-gl,us-ma/gl/part-ii/title-ii/chapter-201d,17,1,1,0,shared,40867
+gl,us-ma/gl/part-ii/title-ii/chapter-201d,17,2,2,1,single,40867 40868
 gl,us-ma/gl/part-ii/title-ii/chapter-201f,6,5,6,4,single,40875 40876 40878 40879 40880
 gl,us-ma/gl/part-ii/title-ii/chapter-202,40,2,2,1,single,40884 40890
 gl,us-ma/gl/part-ii/title-ii/chapter-203,11,3,1,1,single,40921 40924 40929
 gl,us-ma/gl/part-ii/title-ii/chapter-203a,7,3,2,2,single,40940 40942 40943
-gl,us-ma/gl/part-ii/title-ii/chapter-203b,19,1,1,0,shared,40947
+gl,us-ma/gl/part-ii/title-ii/chapter-203b,19,2,2,1,single,40947 40952
 gl,us-ma/gl/part-ii/title-ii/chapter-203c,11,1,1,1,single,40974
 gl,us-ma/gl/part-ii/title-ii/chapter-203d,30,1,1,1,single,40987
 gl,us-ma/gl/part-ii/title-ii/chapter-203e,81,1,1,1,single,41032
-gl,us-ma/gl/part-ii/title-ii/chapter-204,28,1,1,0,shared,41127
+gl,us-ma/gl/part-ii/title-ii/chapter-204,28,2,2,1,single,41102 41127
 gl,us-ma/gl/part-ii/title-ii/chapter-205,30,1,1,1,single,41157
 gl,us-ma/gl/part-ii/title-ii/chapter-206,16,1,1,1,single,41166
 gl,us-ma/gl/part-ii/title-iii/chapter-207,49,1,1,1,single,41199
 gl,us-ma/gl/part-ii/title-iii/chapter-208,63,1,1,1,single,41259
-gl,us-ma/gl/part-ii/title-iii/chapter-209,33,1,1,0,shared,41343
+gl,us-ma/gl/part-ii/title-iii/chapter-209,33,2,2,1,single,41343 41351
 gl,us-ma/gl/part-ii/title-iii/chapter-209a,17,3,4,4,single,41361 41367 41368
 gl,us-ma/gl/part-ii/title-iii/chapter-209b,15,1,1,1,single,41378
-gl,us-ma/gl/part-ii/title-iii/chapter-209c,46,1,1,0,shared,41398
+gl,us-ma/gl/part-ii/title-iii/chapter-209c,46,3,4,3,single,41398 41418 41420
 gl,us-ma/gl/part-ii/title-iii/chapter-209d,76,1,1,1,single,41437
 gl,us-ma/gl/part-ii/title-iii/chapter-210,27,1,1,1,single,41532
-gl,us-ma/gl/part-iii/title-i/chapter-211,32,1,1,0,shared,41553
-gl,us-ma/gl/part-iii/title-i/chapter-211a,17,1,1,0,shared,41588
-gl,us-ma/gl/part-iii/title-i/chapter-211b,28,1,1,0,shared,41598
+gl,us-ma/gl/part-iii/title-i/chapter-211,32,2,3,2,single,41553 41577
+gl,us-ma/gl/part-iii/title-i/chapter-211a,17,2,3,2,single,41587 41588
+gl,us-ma/gl/part-iii/title-i/chapter-211b,28,2,2,1,single,41598 41610
 gl,us-ma/gl/part-iii/title-i/chapter-211c,11,2,3,3,single,41626 41636
-gl,us-ma/gl/part-iii/title-i/chapter-211d,19,1,1,0,shared,41648
-gl,us-ma/gl/part-iii/title-i/chapter-211e,4,1,1,0,shared,41661
-gl,us-ma/gl/part-iii/title-i/chapter-211f,8,1,1,0,shared,41665
-gl,us-ma/gl/part-iii/title-i/chapter-212,28,1,1,0,shared,41690
+gl,us-ma/gl/part-iii/title-i/chapter-211d,19,2,2,1,single,41648 41655
+gl,us-ma/gl/part-iii/title-i/chapter-211e,4,2,4,3,single,41661 41662
+gl,us-ma/gl/part-iii/title-i/chapter-211f,8,2,2,1,single,41665 41669
+gl,us-ma/gl/part-iii/title-i/chapter-212,28,2,2,1,single,41690 41702
 gl,us-ma/gl/part-iii/title-i/chapter-213,16,1,1,1,single,41722
 gl,us-ma/gl/part-iii/title-i/chapter-214,27,1,1,1,single,41737
-gl,us-ma/gl/part-iii/title-i/chapter-215,65,1,1,0,shared,41755
-gl,us-ma/gl/part-iii/title-i/chapter-217,62,1,1,0,shared,41846
-gl,us-ma/gl/part-iii/title-i/chapter-218,92,1,1,0,shared,41918
+gl,us-ma/gl/part-iii/title-i/chapter-215,65,2,2,1,single,41755 41811
+gl,us-ma/gl/part-iii/title-i/chapter-217,62,2,2,1,single,41846 41891
+gl,us-ma/gl/part-iii/title-i/chapter-218,92,2,2,1,single,41918 41952
 gl,us-ma/gl/part-iii/title-i/chapter-220,19,2,1,1,single,42016 42017
 gl,us-ma/gl/part-iii/title-i/chapter-221,132,1,2,2,single,42097
-gl,us-ma/gl/part-iii/title-i/chapter-221a,12,1,2,0,shared,42190
-gl,us-ma/gl/part-iii/title-i/chapter-221b,11,1,1,0,shared,42198
+gl,us-ma/gl/part-iii/title-i/chapter-221a,12,2,3,1,single,42187 42190
+gl,us-ma/gl/part-iii/title-i/chapter-221b,11,2,2,1,single,42198 42207
 gl,us-ma/gl/part-iii/title-i/chapter-221c,7,4,4,4,single,42209 42210 42211 42212
-gl,us-ma/gl/part-iii/title-i/chapter-222,29,1,1,0,shared,42219
+gl,us-ma/gl/part-iii/title-i/chapter-222,29,3,3,2,single,42216 42219 42245
 gl,us-ma/gl/part-iii/title-ii/chapter-223,125,1,1,1,single,42274
 gl,us-ma/gl/part-iii/title-ii/chapter-223a,11,1,1,1,single,42398
-gl,us-ma/gl/part-iii/title-ii/chapter-224,21,1,2,0,shared,42405
+gl,us-ma/gl/part-iii/title-ii/chapter-224,21,4,4,2,single,42405 42414 42415 42423
 gl,us-ma/gl/part-iii/title-ii/chapter-227,15,1,1,1,single,42440
 gl,us-ma/gl/part-iii/title-ii/chapter-228,17,1,1,1,single,42457
 gl,us-ma/gl/part-iii/title-ii/chapter-229,12,1,1,1,single,42470
@@ -2268,12 +2268,12 @@ gl,us-ma/gl/part-iii/title-ii/chapter-231b,4,4,9,9,single,42681 42682 42683 4268
 gl,us-ma/gl/part-iii/title-ii/chapter-231c,5,5,10,10,single,42685 42686 42687 42688 42689
 gl,us-ma/gl/part-iii/title-ii/chapter-232a,3,2,2,1,single,42690 42691
 gl,us-ma/gl/part-iii/title-ii/chapter-233,125,1,1,1,single,42818
-gl,us-ma/gl/part-iii/title-ii/chapter-234a,92,1,1,0,shared,42821
-gl,us-ma/gl/part-iii/title-ii/chapter-235,51,1,2,0,shared,42940
+gl,us-ma/gl/part-iii/title-ii/chapter-234a,92,4,3,2,single,42821 42868 42870 42871
+gl,us-ma/gl/part-iii/title-ii/chapter-235,51,5,6,4,single,42940 42943 42944 42945 42946
 gl,us-ma/gl/part-iii/title-ii/chapter-236,55,2,2,2,single,42986 42987
 gl,us-ma/gl/part-iii/title-iii/chapter-237,43,1,1,1,single,43024
-gl,us-ma/gl/part-iii/title-iii/chapter-239,20,1,1,0,shared,43079
-gl,us-ma/gl/part-iii/title-iii/chapter-240,33,1,1,0,shared,43099
+gl,us-ma/gl/part-iii/title-iii/chapter-239,20,3,4,3,single,43079 43084 43085
+gl,us-ma/gl/part-iii/title-iii/chapter-240,33,3,2,1,single,43099 43101 43113
 gl,us-ma/gl/part-iii/title-iii/chapter-241,37,1,1,1,single,43140
 gl,us-ma/gl/part-iii/title-iii/chapter-242,11,1,2,1,single,43165
 gl,us-ma/gl/part-iii/title-iii/chapter-243,6,1,1,1,single,43168
@@ -2283,28 +2283,28 @@ gl,us-ma/gl/part-iii/title-iv/chapter-246,86,1,1,1,single,43269
 gl,us-ma/gl/part-iii/title-iv/chapter-247,22,1,1,1,single,43329
 gl,us-ma/gl/part-iii/title-iv/chapter-248,40,1,1,1,single,43345
 gl,us-ma/gl/part-iii/title-iv/chapter-249,8,1,1,1,single,43387
-gl,us-ma/gl/part-iii/title-iv/chapter-250,1,1,1,0,shared,43395
+gl,us-ma/gl/part-iii/title-iv/chapter-250,1,1,3,2,single,43395
 gl,us-ma/gl/part-iii/title-iv/chapter-251,20,3,4,4,single,43403 43404 43405
 gl,us-ma/gl/part-iii/title-iv/chapter-252,32,1,1,1,single,43440
-gl,us-ma/gl/part-iii/title-iv/chapter-253,64,1,1,0,shared,43488
+gl,us-ma/gl/part-iii/title-iv/chapter-253,64,4,3,2,single,43455 43456 43457 43488
 gl,us-ma/gl/part-iii/title-iv/chapter-254,37,1,1,1,single,43534
 gl,us-ma/gl/part-iii/title-iv/chapter-255,40,1,1,1,single,43583
-gl,us-ma/gl/part-iii/title-iv/chapter-255b,29,1,1,0,shared,43643
+gl,us-ma/gl/part-iii/title-iv/chapter-255b,29,2,2,1,single,43636 43643
 gl,us-ma/gl/part-iii/title-iv/chapter-255c,22,1,1,1,single,43664
-gl,us-ma/gl/part-iii/title-iv/chapter-255d,38,1,1,0,shared,43705
-gl,us-ma/gl/part-iii/title-iv/chapter-255e,12,1,1,0,shared,43717
+gl,us-ma/gl/part-iii/title-iv/chapter-255d,38,2,2,1,single,43705 43710
+gl,us-ma/gl/part-iii/title-iv/chapter-255e,12,2,4,3,single,43712 43717
 gl,us-ma/gl/part-iii/title-iv/chapter-255f,19,1,1,1,single,43737
 gl,us-ma/gl/part-iii/title-iv/chapter-256,9,1,1,1,single,43748
 gl,us-ma/gl/part-iii/title-iv/chapter-257,14,1,1,1,single,43758
 gl,us-ma/gl/part-iii/title-iv/chapter-258,15,1,2,2,single,43774
-gl,us-ma/gl/part-iii/title-iv/chapter-258b,13,1,1,0,shared,43792
+gl,us-ma/gl/part-iii/title-iv/chapter-258b,13,2,2,1,single,43792 43793
 gl,us-ma/gl/part-iii/title-iv/chapter-258c,15,1,1,1,single,43801
 gl,us-ma/gl/part-iii/title-iv/chapter-258d,9,2,2,2,single,43810 43811
-gl,us-ma/gl/part-iii/title-iv/chapter-258e,15,1,1,0,shared,43822
+gl,us-ma/gl/part-iii/title-iv/chapter-258e,15,2,4,3,single,43822 43828
 gl,us-ma/gl/part-iii/title-iv/chapter-258f,4,3,2,2,single,43833 43834 43835
 gl,us-ma/gl/part-iii/title-v/chapter-259,5,2,1,1,single,43837 43838
-gl,us-ma/gl/part-iii/title-v/chapter-260,48,1,1,0,shared,43885
-gl,us-ma/gl/part-iii/title-vi/chapter-261,32,1,1,0,shared,43917
+gl,us-ma/gl/part-iii/title-v/chapter-260,48,5,4,3,single,43858 43859 43863 43869 43885
+gl,us-ma/gl/part-iii/title-vi/chapter-261,32,4,3,2,single,43893 43909 43917 43924
 gl,us-ma/gl/part-iii/title-vi/chapter-262,72,1,1,1,single,43974
 gl,us-ma/gl/part-iv/title-i/chapter-263,13,1,1,1,single,44010
 gl,us-ma/gl/part-iv/title-i/chapter-263a,13,2,1,1,single,44032 44033
@@ -2324,14 +2324,14 @@ gl,us-ma/gl/part-iv/title-i/chapter-272,139,1,1,1,single,44820
 gl,us-ma/gl/part-iv/title-i/chapter-273,18,1,1,1,single,44835
 gl,us-ma/gl/part-iv/title-i/chapter-274,8,1,1,1,single,44845
 gl,us-ma/gl/part-iv/title-ii/chapter-275,17,3,2,2,single,44865 44866 44867
-gl,us-ma/gl/part-iv/title-ii/chapter-276,171,1,1,0,shared,44877
+gl,us-ma/gl/part-iv/title-ii/chapter-276,171,4,3,2,single,44877 44940 44941 44942
 gl,us-ma/gl/part-iv/title-ii/chapter-276a,10,1,1,1,single,45062
 gl,us-ma/gl/part-iv/title-ii/chapter-276b,5,5,5,5,single,45066 45067 45068 45069 45070
 gl,us-ma/gl/part-iv/title-ii/chapter-277,79,6,5,5,single,45132 45133 45134 45141 45142 45143
 gl,us-ma/gl/part-iv/title-ii/chapter-277b,8,4,2,2,single,45164 45165 45168 45170
 gl,us-ma/gl/part-iv/title-ii/chapter-278,34,1,1,1,single,45198
-gl,us-ma/gl/part-iv/title-ii/chapter-278a,18,1,1,0,shared,45232
-gl,us-ma/gl/part-iv/title-ii/chapter-279,57,1,1,0,shared,45287
-gl,us-ma/gl/part-iv/title-ii/chapter-280,19,1,1,0,shared,45323
+gl,us-ma/gl/part-iv/title-ii/chapter-278a,18,3,3,2,single,45232 45235 45237
+gl,us-ma/gl/part-iv/title-ii/chapter-279,57,4,3,2,single,45251 45258 45270 45287
+gl,us-ma/gl/part-iv/title-ii/chapter-280,19,4,3,2,single,45311 45312 45313 45323
 gl,us-ma/gl/part-v/title-i/chapter-281,10,1,1,1,single,45331
 gl,us-ma/gl/part-v/title-i/chapter-282,1,0,0,0,pending,

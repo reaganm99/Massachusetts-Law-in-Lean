@@ -8,24 +8,34 @@ To our knowledge, this is the **first public Massachusetts-focused Lean project*
 
 ## What has been proved?
 
-**Snapshot of December 22, 2026 · Batch 26 · Lean 4.24.0**
+**Snapshot of December 22, 2026 · Batch 29 · Lean 4.24.0**
 
 | Source | Units with a proof | Coverage | Pending | Text records linked to proofs |
 |---|---:|---:|---:|---:|
 | Constitution | 223 / 233 | 95.71% | 10 | 223 / 233 |
-| General Laws | 614 / 615 | 99.84% | 1 | 801 / 24,620 |
-| Regulations | 1,486 / 1,488 | 99.87% | 2 | 1,522 / 18,133 |
-| **All three** | **2,323 / 2,336** | **99.44%** | **13** | **2,546 / 42,986** |
+| General Laws | 614 / 615 | 99.84% | 1 | 1,051 / 24,620 |
+| Regulations | 1,486 / 1,488 | 99.87% | 2 | 1,655 / 18,133 |
+| **All three** | **2,323 / 2,336** | **99.44%** | **13** | **2,929 / 42,986** |
 
-A unit is a statutory chapter, a regulatory chapter, or one constitutional entry in the snapshot. A unit counts once when at least one substantive proposition or worked example is linked to its text and checked in Lean. Of the 2,323 units, [1,849 have a theorem linked only to that unit and 474 rely exclusively on shared theorems](data/coverage.csv).
+A unit is a statutory chapter, a regulatory chapter, or one constitutional entry in the snapshot. A unit counts once when at least one substantive proposition or worked example is linked to its text and checked in Lean. [Each of these 2,323 units](data/coverage.csv) has at least one theorem linked only to that unit. Other theorems connect multiple units.
 
-**5.92% of nonempty text records have a direct proof link.** Whole-provision semantic review is a separate milestone. No provision has yet passed that review. The inventory includes historical material, headings and notes. The project makes no claim that every current Massachusetts law has been collected or verified.
+**6.81% of nonempty text records have a direct proof link.** Whole-provision semantic review is a separate milestone. No provision has yet passed that review. The inventory includes historical material, headings and notes. The project makes no claim that every current Massachusetts law has been collected or verified.
 
 ## How many members sit on an area board?
 
 [Chapter 18B, §13](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleII/Chapter18B/Section13) sets the size of a children and families area board at **23**. [110 CMR 15.01 and 15.02(1)](https://www.mass.gov/doc/110-cmr-15-area-boards-and-statewide-advisory-council/download#page=1) cite that section and specify **21**. The regulation distinguishes these boards from the statewide advisory council.
 
 [Lean rules out a common headcount](v5/public26/Public26.lean#L28-L51) for the same fully constituted board if both requirements apply at once. The result depends on those assumptions. Section 15.03(6) allows temporary suspension of some membership requirements. Its reach and any actual authorization need checking. [Section 14](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleII/Chapter18B/Section14) separately calls for 21 appointments from a timely list. Whether those exhaust all seats is a different question.
+
+[The 2008 act, §§37–38](https://malegislature.gov/Laws/SessionLaws/Acts/2008/Chapter176) replaced §13 and updated cross-references in §14. [The appointment model](v5/council29/Council.lean#L74-L105) distinguishes a late or missing list from a timely list. Replacing rejected names one for one still leaves two seats to explain.
+
+### Who counts in the majority?
+
+Seven members attend an area board meeting to adopt a written rule. Three vote in favor, two vote against and two abstain. The proposal has a majority of the five voting members under [110 CMR 15.04, p. 2](https://www.mass.gov/doc/110-cmr-15-area-boards-and-statewide-advisory-council/download#page=2). It lacks a majority of the seven present under [15.08, p. 3](https://www.mass.gov/doc/110-cmr-15-area-boards-and-statewide-advisory-council/download#page=3).
+
+[Lean characterizes every such split](v5/council29/Meetings.lean#L5-L79). With a quorum, the margin of support must be positive and no larger than the abstention count. Section 15.08 states a sufficient condition for passage. Inferring rejection from its failure requires an extra premise. The model separates those readings and leaves the approval process open.
+
+The **statewide council** raises another question. [Section 16](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleII/Chapter18B/Section16) provides for one elected member per area board. [Regulation 15.16, p. 5](https://www.mass.gov/doc/110-cmr-15-area-boards-and-statewide-advisory-council/download#page=5) specifies 45 members including five appointees. [The count works with 40 elected and five additional appointees](v5/council29/Council.lean#L4-L47) if §16 allows additional members. An exhaustive reading precludes the five extra seats. This tests a reading of the texts without assuming an actual roster.
 
 ## Can a reinstatement applicant meet both conditions?
 
@@ -63,8 +73,8 @@ Other examples include [the age of caregiver authorization witnesses](v5/accrual
 | [Inventory](data/inventory.csv) | 45,338 records | 42,986 have text. 2,352 are empty, including status entries. |
 | [Initial translation](v3/stats.json) | 42,100 records with candidates | The other nonempty records comprise 784 text-only and 102 quarantined records. |
 | [Generated Lean](v3/checked.csv) | 364 modules, 500,079 segments | 315,479 segments contain candidate rules. Generated tests use synthetic facts. |
-| [Topic proofs](PROGRESS.md) | 2,395 distinct registered theorems | 2,998 distinct source–theorem pairs, with assumptions and scope. |
-| [Technical verification](VERIFY.md) | 331 modules, 5,748 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
+| [Topic proofs](PROGRESS.md) | 3,030 distinct registered theorems | 3,714 distinct source–theorem pairs, with assumptions and scope. |
+| [Technical verification](VERIFY.md) | 369 modules, 6,383 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
 
 For a searchable offline view, download the repository, extract it and open [the HTML index](data/index.html). It contains the linked source texts and Lean declarations. Many explanatory notes are in Chinese. For a machine-readable breakdown see [the progress report](PROGRESS.md).
 

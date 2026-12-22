@@ -1,4 +1,4 @@
-# Progress through batch 26
+# Progress through batch 29
 
 [English overview](README.md) · [中文说明](README.zh-CN.md)
 
@@ -18,19 +18,22 @@ The table counts only groups with a named proof in the corresponding register. T
 | 24 | 1,970 | 2,072 | 1,903 | 304 | 5,247 |
 | 25 | 2,209 | 2,342 | 2,188 | 318 | 5,541 |
 | 26 | 2,323 | 2,546 | 2,395 | 331 | 5,748 |
+| 27 | 2,323 | 2,805 | 2,701 | 347 | 6,054 |
+| 28 | 2,323 | 2,918 | 2,910 | 360 | 6,263 |
+| 29 | 2,323 | 2,929 | 3,030 | 369 | 6,383 |
 
 The first count of 2,331 units treated the ten articles of General Laws chapter 106 as separate chapters and collapsed 29 whole-chapter regulatory records into 15 titles. The [recount script](verify_snapshot.py) groups entries by their complete chapter path. Historical counts above use the corrected keys. [Registers by batch](history/) allow the calculation to be repeated.
 
-Relative to batch 22, the register now covers 928 additional groups and 1,085 additional source records. The topic library grew by 55 modules and 1,131 named proofs. 3,000 evidence rows represent 2,998 unique source–theorem pairs.
+Relative to batch 22, the register now covers 928 additional groups and 1,468 additional source records. The topic library grew by 93 modules and 1,766 named proofs. 3,716 evidence rows represent 3,714 unique source–theorem pairs.
 
 ## Remaining work
 
 | Scope | Single-group theorem available | Only shared proofs | No registered proof |
 |---|---:|---:|---:|
-| General Laws | 443 | 171 | 1 |
-| CMR | 1,354 | 132 | 2 |
-| Constitution | 52 | 171 | 10 |
-| **Total** | 1,849 | 474 | 13 |
+| General Laws | 614 | 0 | 1 |
+| CMR | 1,486 | 0 | 2 |
+| Constitution | 223 | 0 | 10 |
+| **Total** | 2,323 | 0 | 13 |
 
 - Review the pending chapters and prioritize substantive conditions, exceptions and legal consequences. The ten constitutional entries are eight headings and two notes. Keep them visible in the inventory.
 - Check each shared proof against the facts and exceptions of every linked provision. Strengthen individual worked examples into more general statements where appropriate.
@@ -39,6 +42,6 @@ Relative to batch 22, the register now covers 928 additional groups and 1,085 ad
 
 ## 进度说明
 
-第 17 批开始逐项登记法源和定理。历史数字统一按章重算。与第 22 批相比，新增 928 个有证明的分组、1,085 个直接关联原文、1,131 个具名证明。登记了 2,395 个不同定理。整条语义验收仍为零。
+第 17 批开始逐项登记法源和定理。历史数字统一按章重算。与第 22 批相比，新增 928 个有证明的分组、1,468 个直接关联原文、1,766 个具名证明。登记了 3,030 个不同定理。整条语义验收仍为零。
 
 [按组核对](data/coverage.csv) · [逐命题证据](data/evidence.csv) · [本地复验](VERIFY.md)
