@@ -8,18 +8,18 @@ To our knowledge, this is the **first public Massachusetts-focused Lean project*
 
 ## What has been proved?
 
-**Snapshot of December 21, 2026 · Batch 22 · Lean 4.24.0**
+**Snapshot of December 22, 2026 · Batch 23 · Lean 4.24.0**
 
 | Source | Units with a proof | Coverage | Pending | Text records linked to proofs |
 |---|---:|---:|---:|---:|
 | Constitution | 223 / 233 | 95.71% | 10 | 223 / 233 |
-| General Laws | 354 / 615 | 57.56% | 261 | 400 / 24,620 |
-| Regulations | 818 / 1,488 | 54.97% | 670 | 838 / 18,133 |
-| **All three** | **1,395 / 2,336** | **59.72%** | **941** | **1,461 / 42,986** |
+| General Laws | 404 / 615 | 65.69% | 211 | 461 / 24,620 |
+| Regulations | 1,070 / 1,488 | 71.91% | 418 | 1,092 / 18,133 |
+| **All three** | **1,697 / 2,336** | **72.65%** | **639** | **1,776 / 42,986** |
 
-A unit is a statutory chapter, a regulatory chapter, or one constitutional entry in the snapshot. A unit counts once when at least one substantive proposition or worked example is linked to its text and checked in Lean. Of the 1,395 units, [963 have a theorem linked only to that unit and 432 rely exclusively on shared theorems](data/coverage.csv).
+A unit is a statutory chapter, a regulatory chapter, or one constitutional entry in the snapshot. A unit counts once when at least one substantive proposition or worked example is linked to its text and checked in Lean. Of the 1,697 units, [1,249 have a theorem linked only to that unit and 448 rely exclusively on shared theorems](data/coverage.csv).
 
-**3.40% of nonempty text records have a direct proof link.** Whole-provision semantic review is a separate milestone. No provision has yet passed that review. The inventory includes historical material, headings and notes. The project makes no claim that every current Massachusetts law has been collected or verified.
+**4.13% of nonempty text records have a direct proof link.** Whole-provision semantic review is a separate milestone. No provision has yet passed that review. The inventory includes historical material, headings and notes. The project makes no claim that every current Massachusetts law has been collected or verified.
 
 ## A counterexample you can check
 
@@ -40,6 +40,10 @@ lean v5/filing/Deadlines.lean
 
 Other examples include [the age of caregiver authorization witnesses](v5/accrual/Witnesses.lean#L14-L43) and [metric and imperial slope limits](v5/transportRegs/Road.lean#L10-L13).
 
+### Can a provisional transfer always be credited against debt?
+
+[Chapter 62D, §5](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIX/Chapter62D/Section5) describes escrow. [Section 2](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIX/Chapter62D/Section2) specifies the final threshold. With a $50 refund and a $50 certified debt, a one-cent reduction at the hearing matters **if the threshold is reapplied to the adjusted amount**. The [model](v5/civilTerms/Offset.lean) separates those stages, a judicial stay, and the available balance. This is an explicit interpretation to test.
+
 ## How to read the numbers
 
 | Stage | Result | What was checked |
@@ -47,11 +51,11 @@ Other examples include [the age of caregiver authorization witnesses](v5/accrual
 | [Inventory](data/inventory.csv) | 45,338 records | 42,986 have text. 2,352 are empty, including status entries. |
 | [Initial translation](v3/stats.json) | 42,100 records with candidates | The other nonempty records comprise 784 text-only and 102 quarantined records. |
 | [Generated Lean](v3/checked.csv) | 364 modules, 500,079 segments | 315,479 segments contain candidate rules. Generated tests use synthetic facts. |
-| [Topic proofs](PROGRESS.md) | 1,274 distinct registered theorems | 1,655 distinct source–theorem pairs, with assumptions and scope. |
-| [Technical verification](VERIFY.md) | 276 modules, 4,617 named proofs | Includes auxiliary results. Local and DGX Spark rebuilds agree on 85 checksums. |
+| [Topic proofs](PROGRESS.md) | 1,604 distinct registered theorems | 2,022 distinct source–theorem pairs, with assumptions and scope. |
+| [Technical verification](VERIFY.md) | 289 modules, 4,947 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
 
 For a searchable offline view, download the repository, extract it and open [the HTML index](data/index.html). It contains the linked source texts and Lean declarations. Many explanatory notes are in Chinese. For a machine-readable breakdown see [the progress report](PROGRESS.md).
 
-The next priorities are the 261 statutory and 670 regulatory chapters without registered results, independent review of shared proofs, and whole-provision validation. Eight constitutional headings and two notes remain in the denominator. No exhaustive all-pairs conflict search has been performed.
+The next priorities are the 211 statutory and 418 regulatory chapters without registered results, independent review of shared proofs, and whole-provision validation. Eight constitutional headings and two notes remain in the denominator. No exhaustive all-pairs conflict search has been performed.
 
 This research snapshot is unofficial. Check the applicable official version and the assumptions of each model before drawing legal conclusions.

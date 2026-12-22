@@ -29,9 +29,9 @@ cd ..
 python3 -B verify_snapshot.py
 ```
 
-The cold build runs all 276 v5 modules in clean temporary directories. Warnings fail the build. The checker rejects admitted proofs and collects Lean’s axiom reports. Of 4,617 named proofs, 3,866 have no axiom dependencies. Other reported dependencies are confined to `propext`, `Quot.sound` and `Classical.choice`. The independent release check on DGX Spark matched the local module manifest, theorem list and 83 module-group digests. Only the local checks need to be run here.
+The cold build runs all 289 v5 modules in clean temporary directories. Warnings fail the build. The checker rejects admitted proofs and collects Lean’s axiom reports. Of 4,947 named proofs, 4,133 have no axiom dependencies. Other reported dependencies are confined to `propext`, `Quot.sound` and `Classical.choice`. Independent checks on DGX Spark matched the local module, theorem and dependency records batch by batch. Only the local checks need to be run here.
 
-Open `data/index.html` locally after extraction. To test the interface with a simulated DOM, run `node v5/test_index.js`. The script tests 20 filter combinations, four shortcuts, 1,657 evidence rows, source excerpts and matching Lean declaration lines.
+Open `data/index.html` locally after extraction. To test the interface with a simulated DOM, run `node v5/test_index.js`. The script tests 20 filter combinations, four shortcuts, 2,024 evidence rows, source excerpts and matching Lean declaration lines.
 
 ## Rebuild the initial translations separately
 

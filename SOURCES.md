@@ -1,6 +1,6 @@
 # Sources and scope
 
-The inventory is a research snapshot assembled on December 20, 2026. The proof register is dated December 21, 2026. A capture date does not establish the legal effective date.
+The inventory is a research snapshot assembled on December 20, 2026. The proof register was updated on 2026-12-22. A capture date does not establish the legal effective date.
 
 | Collection | Primary reference | Grouping in this project |
 |---|---|---|
