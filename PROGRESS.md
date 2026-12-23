@@ -1,4 +1,4 @@
-# Progress through batch 43
+# Progress through batch 49
 
 [English overview](README.md) · [中文说明](README.zh-CN.md)
 
@@ -35,17 +35,23 @@ The table counts only groups with a named proof in the corresponding register. T
 | 41 | 2,324 | 3,622 | 4,029 | 467 | 8,256 |
 | 42 | 2,324 | 3,869 | 4,278 | 471 | 8,505 |
 | 43 | 2,324 | 4,041 | 4,503 | 475 | 8,730 |
+| 44 | 2,324 | 4,228 | 4,709 | 479 | 8,936 |
+| 45 | 2,324 | 4,442 | 4,950 | 483 | 9,177 |
+| 46 | 2,324 | 4,658 | 5,182 | 488 | 9,409 |
+| 47 | 2,324 | 4,877 | 5,445 | 492 | 9,672 |
+| 48 | 2,324 | 5,130 | 5,714 | 497 | 9,941 |
+| 49 | 2,324 | 5,291 | 5,890 | 501 | 10,117 |
 
 The first count of 2,331 units treated the ten articles of General Laws chapter 106 as separate chapters and collapsed 29 whole-chapter regulatory records into 15 titles. The [recount script](verify_snapshot.py) groups entries by their complete chapter path. Historical counts above use the corrected keys. [Registers by batch](history/) allow the calculation to be repeated.
 
-Relative to batch 22, the register now covers 929 additional groups and 2,580 additional source records. The topic library grew by 199 modules and 4,113 named proofs. 6,645 evidence rows represent 6,643 unique source–theorem pairs.
+Relative to batch 22, the register now covers 929 additional groups and 3,830 additional source records. The topic library grew by 225 modules and 5,500 named proofs. 9,735 evidence rows represent 9,733 unique source–theorem pairs.
 
 
 ## What changed since batch 37? · 从第 37 批算起
 
-Through batch 43, the register links **1,034 more source records** to **1,258 additional registered theorems**. The topic library gained 1,258 named proofs in all. The number of groups reached stayed at 2,324. These additions examine more provisions within those groups.
+Through batch 49, the register links **2,284 more source records** to **2,645 additional registered theorems**. The topic library gained 2,645 named proofs in all. The number of groups reached stayed at 2,324. These additions examine more provisions within those groups.
 
-截至第 43 批，新增直接关联原文 **1,034 条**、固定库登记定理 **1,258 项**。专题库新增具名证明共 1,258 项。覆盖的分组仍为 2,324 个，本轮主要深入已覆盖章节中的其他条文。
+截至第 49 批，新增直接关联原文 **2,284 条**、固定库登记定理 **2,645 项**。专题库新增具名证明共 2,645 项。覆盖的分组仍为 2,324 个，本轮主要深入已覆盖章节中的其他条文。
 
 
 ### How many new proofs draw on multiple texts? · 新证明用了几条原文？
@@ -54,14 +60,195 @@ Compare [the current evidence register](data/evidence.csv) with [batch 37](https
 
 | Evidence attached to a new theorem · 新定理关联范围 | Theorems · 定理数 |
 | --- | ---: |
-| One distinct source ID · 一条原文 | 341 |
-| Two or more distinct IDs · 至少两条原文 | 917 |
-| Of those, more than one chapter key · 其中跨分组 | 229 |
-| Of those, both General Laws and CMR · 其中同时涉及州法与州规章 | 201 |
+| One distinct source ID · 一条原文 | 616 |
+| Two or more distinct IDs · 至少两条原文 | 2,029 |
+| Of those, more than one chapter key · 其中跨分组 | 379 |
+| Of those, both General Laws and CMR · 其中同时涉及州法与州规章 | 336 |
 
-The last two rows are nested subsets. Among the 1,034 newly linked records, 528 appear under more than one distinct theorem. These counts describe citations. They establish neither a legal conflict nor the completeness of any translation.
+The last two rows are nested subsets. Among the 2,284 newly linked records, 1,241 appear under more than one distinct theorem. These counts describe citations. They establish neither a legal conflict nor the completeness of any translation.
 
-按定理名去重，分组按证据表的 chapter 字段统计。后两行逐级包含，不能相加。新关联原文中有 528 条分别出现在多个定理下。条文可以提供定义、例外或对照条件，引用多条原文不代表发现冲突，也不意味着整条已验收。
+按定理名去重，分组按证据表的 chapter 字段统计。后两行逐级包含，不能相加。新关联原文中有 1,241 条分别出现在多个定理下。条文可以提供定义、例外或对照条件，引用多条原文不代表发现冲突，也不意味着整条已验收。
+
+
+### What the solver count means · 求解器次数如何解读
+
+In development, Z3 4.13.4 replayed 2,778 queries across batches 38–49. It found 384 satisfiable and 2,394 unsatisfiable. Removing trailing model metadata and comparing the remaining SMT text gives 2,710 distinct inputs. Different statutes sometimes yield the same constraints. Different inputs can also express equivalent propositions. The public release includes the Lean proofs and source references. These replay figures come from separate local checks whose scripts and logs are outside the release.
+
+第 38 至 49 批的本地 Z3 重放共 2,778 次，去除末尾模型元数据后有 2,710 种不同的输入文本。不同法律条件可能对应同一算式，不同写法也可能等价。可满足有时用来构造例子，不可满足有时用来排除反例，两者均不能直接计为法律冲突数。公开包可复验 Lean 证明，未收录本地求解脚本和日志。
+
+
+### Must the finding come first? · 不适宜居住认定与腾退令能同时签发吗？
+
+Take an occupied residence and assume the board has satisfied all other requirements. [Chapter 111, §127B](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter111/Section127B) uses “previously issued” for the written finding of unfitness. [105 CMR 410.650(F)(1), p. 27](https://www.mass.gov/doc/105-cmr-410-minimum-standards-of-fitness-for-human-habitation-state-sanitary-code-chapter-ii/download#page=27) expressly includes issuance at the same time. Let **f** be the instant the board issues the finding and **o** the instant it issues the order to the occupant.
+
+| Sequence · 事件顺序 | Strict reading of statute · 严格先后 f < o | Regulation · 规章 f ≤ o |
+| --- | --- | --- |
+| Finding before order · 认定在前 | Yes | Yes |
+| Simultaneous · 同时 | No | Yes |
+| Order before finding · 命令在前 | No | No |
+
+[Lean isolates the middle row](v5/health49/Health.lean#L52-L65). The result turns on the meaning of prior issuance. If procedural priority suffices within one act, the strict model may overstate the difference. A common calendar date alone does not establish simultaneous issuance.
+
+若把法条中的“先前签发”理解成时间上严格在先，两个时间条件只在同一时刻给出不同判断。若同一程序中先认定后作令就已足够，则应重审严格小于的译法。仅凭同一天的日期无法证明两个时刻相同。这里没有认定规章无效，也没有判断具体腾退令的效力。
+
+### Two different minimums can both be met · 两个门槛不同，能否同时满足？
+
+For a domestic insurance exchange, compare the provisional fund in [chapter 175, §94D](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter175/Section94D) with the continuing surplus in [§94H](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter175/Section94H). Assume both apply to the same surplus, 25 ordinary risks total $1,250,000, reserves are already accounted for, and no higher floor applies. [The model](v5/insurance49/Insurance.lean#L4-L17) passes only the first surplus screen from $100,000 up to but excluding $200,000. At $200,000 both pass. This tests compatibility under those assumptions and leaves the issue of applicability open.
+
+把临时许可与持续经营的盈余要求并列，十万美元至不足二十万美元只过第一关，二十万美元能同时过关。较低的最低额不要求企业恰好只持有该数额。两项门槛是否同时适用、其他许可条件是否满足，需要另查。
+
+### Why one day changes the amount · 同一天通知，为什么结果不同？
+
+[Transfer warranties](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article3/Section3-416) and [presentment warranties](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article3/Section3-417) both use a 30-day notice test. In two separate claims, assume reason to know of the breach on day 0 and notice on day 43. Suppose the claimant has reason to identify the warrantor on day 12 in the first claim and day 13 in the second. Only the first notice misses its deadline.
+
+[The proof](v5/paper49/Paper.lean#L239-L248) also tests the amount. Given gross liability of 100 and a loss of 40 attributable to delay in the late case, the balances are 60 and 100. The 40 is an input to the example.
+
+假设两案在第零日都有理由知道保证已被违反，第 43 日均给出通知。保证人身份分别从第 12 日、第 13 日才有理由知悉。两案的末日分别是第 42、43 日。第一案只按迟延所致损失减责，第二案没有迟延。四十是本例给定的损失额，法律没有规定一律减四成。
+
+
+### When do two deadlines overlap? · 九十日和一百三十五日会同时触发吗？
+
+[Chapter 41, §81U](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter41/Section81U) has two neighboring paragraphs about residential subdivision plans. Assume a preliminary plan has been filed. Let **A** mean that the planning board acted on it and **T** that at least 45 days elapsed before submission of the definitive plan.
+
+| A · 已处理 | T · 已满四十五日 | 90 days · A or T | 135 days · (not A) or (not T) |
+| --- | --- | --- | --- |
+| No | No | No | Yes |
+| No | Yes | Yes | Yes |
+| Yes | No | Yes | Yes |
+| Yes | Yes | Yes | No |
+
+[The literal model](v5/municipal48/Municipal.lean#L512-L524) flags precisely the two rows where A and T differ. Suppose the board acted on day 40 and the definitive plan arrived on day 41. With no extension, final action and filing on day 100 **after definitive submission** miss 90 days but meet 135. Reading the second condition as the complement of the first would instead require both negatives. Choosing the governing interpretation requires legal review.
+
+假设初案已提交，分别把两段的“或”按逻辑析取处理，第二段就不是第一段的否定。初案第 40 日处理、第 41 日交正式案时，两段会同时触发。若从正式案提交另起算，第 100 日才作出最终行动并备案，按九十日与一百三十五日检验会得到不同结果。这里定位的是需要复核的句法选择，未认定任何具体项目已经获批。
+
+### How can one cent change a refund by $1,500? · 一美分的分类错误
+
+Under [§2A-103(1)(e)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article2A/Section2A-103), assume a regular lessor and an individual leasing goods primarily for household use. Count $25,000 in payments. Exclude a hypothetical one-cent renewal option. Under [§2A-504(3)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article2A/Section2A-504), assume justified withholding, no liquidated damages term, $10,000 present value of remaining rent and $2,500 paid. Before offsets, the consumer cap gives $2,000 back. Including the option by mistake would remove the cap and give $500.
+
+[The proof and converse counterexample](v5/lease48/Lease.lean#L281-L298) compare that error with [a separate acceptance scenario](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article2A/Section2A-407). Assume the financing definition can be met only through the disclosures in §2A-103(1)(g)(iii)(D). Misclassification can change the independent-promise test even when a smaller payment leaves both refund calculations at zero.
+
+同一错误有两个后果。把一美分续租选项算进总支付额，恰好将家庭租赁推过消费金额上限。假设正当停交，已付 2,500 美元时，抵销前返还额会从 2,000 被低算为 500。若只付 400，两种算法都返还零。换成已接受货物的独立情景，并假设融资租赁只能靠 D 项告知满足定义，同一分类错误仍会改变承诺独立性的判断。
+
+### Why aggregation matters · 逐人比较如何翻转结论
+
+[Chapter 231, §85](https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleII/Chapter231/Section85) compares a plaintiff's negligence with the combined share of those from whom recovery is sought. [A Lean witness](v5/procedure48/Procedure48.lean#L259-L264) assigns 40% to one plaintiff and 30% to each of two defendants. The plaintiff exceeds each separately but falls below their combined 60%. Other elements of liability remain outside this test.
+
+原告占四成，两名被告各占三成。逐人比较会误判为超过门槛，合并后原告占比低于被告合计。若其他条件均满足，按这一比例扣减后剩六成。
+
+
+### Which date sets the benefit? · 同一笔给付为何有三个金额？
+
+Suppose the same surviving spouse qualifies for one line-of-duty death benefit and funding is available. The project snapshot of [941 CMR 2.07, pp. 4–5](https://www.mass.gov/doc/941-cmr-2-administrative-regulations/download#page=4) lists $100,000. [Chapter 32, §100A(c)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIV/Chapter32/Section100A) lists $300,000. [The first Lean test](v5/pension47/Pension.lean#L4-L13) shows that imposing both amounts on one payment fails. The historical record explains why the test needs another input.
+
+| Application received by the board · 委员会收件日 | Historical amount · 历史金额 | Authority · 核对依据 |
+| --- | ---: | --- |
+| Before 2014-03-24 in the Board's comparison · 首次调整前 | $100,000 | [Retirement Board instructions, p. 1](https://www.mass.gov/doc/line-of-duty-death-benefit/download#page=1) |
+| 2014-03-24 through 2017-03-14 | $150,000 | [2014 Acts, c. 70, §§3–4](https://malegislature.gov/Laws/SessionLaws/Acts/2014/Chapter70) |
+| From 2017-03-15 in those instructions · 该说明所列第三档 | $300,000 | [2017 Acts, c. 5, §9](https://malegislature.gov/Laws/SessionLaws/Acts/2017/Chapter5) and [Board receipt rule](https://www.mass.gov/doc/line-of-duty-death-benefit/download#page=1) |
+
+同一合格配偶的一次性给付，按两个快照同时取值会无解。查修法史后可以看到中间还有十五万美元一档。退休委员会的历史说明按收件日期划分。这里没有认定两份文本同时适用，也没有发现某个家庭实际少领款项。修法和申请说明用于核对版本，未计入新增的固定库原文。
+
+
+[The follow-up proof](v5/receipt48/Receipt.lean#L4-L30) characterizes exactly when replacing receipt with an earlier event date understates the historical figure. If a hypothetical application arrives on March 14, 2017 and is approved a day later, using approval instead of receipt overstates it by $150,000. The session laws and instructions supply context outside the fixed register. Neither model decides a claim.
+
+第二步证明了错用更早的事故日期会低估金额的充要条件。若假设申请在 2017 年 3 月 14 日收到，次日批准，错用批准日会把十五万算成三十万。日期须为有效日历日期，给付资格和拨款均另行判断。
+
+### The two $500 figures · 同样写着五百美元
+
+For a goods sale, assume total performance value equals the price. [Section 2-201](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article2/Section2-201) sets a writing threshold subject to exceptions. Under [§2-718(2)(b)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article2/Section2-718), assume the seller justifiably withholds delivery for breach, with no liquidated damages term. At a price of $500, the default amount subtracted from payments before offsets is $100. The $500 cap first binds at $2,500.
+
+[Lean 证明](v5/sales47/Sales.lean#L4-L18)给出两种金额测试分开的整个区间。售价达到五百但不足二千五百美元时，已进入书面要求的金额范围，默认扣除额却仍低于五百。书面例外、具体违约和后续抵销均须另核。
+
+
+### Can matching totals hide a correction? · 总数相同，各区记录还要改吗？
+
+Compare [chapter 54, §109A(f)–(g)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter54/Section109A) with [950 CMR 46.06–46.07](https://www.mass.gov/doc/950-cmr-46-post-election-audit-procedures/download). Use one candidate and the same two audited precincts in both counts.
+
+| Hypothetical counts · 假设票数 | Precinct A · 甲区 | Precinct B · 乙区 | Total · 合计 |
+| --- | ---: | ---: | ---: |
+| Election night · 选举当晚 | 20 | 30 | 50 |
+| Hand count · 人工复核 | 21 | 29 | 50 |
+
+[A counterexample in Lean](v5/ballot46/Ballot46.lean#L203-L214) shows why checking only the total can miss both corrections. The example concerns the comparison method. It makes no claim about an actual election, an outcome change or a decision to expand an audit.
+
+同一候选人在两区一增一减，合计仍为 50。只核对合计就会漏掉两个分区的差异。是否需要扩大审计另有条件，不能从这两笔假设数字推出。
+
+### Two 45-day tests · 同样是四十五天
+
+Compare separate future-advance scenarios under [chapter 106, §9-323(b) and (d)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article9/Section9-323). In one, a person becomes a lien creditor on day zero. In the other, a buyer outside the ordinary course buys goods on day zero. Exclude commitments and the subsection (c) exceptions. The model compares advances at integer dates. Knowledge at the same time as an advance counts as existing knowledge, while a test requiring strictly later timing excludes a tie.
+
+| Knowledge begins · 知悉日 | First advance passing the lien test · 留置路径首日 | First advance passing the buyer test · 买方路径首日 |
+| ---: | ---: | ---: |
+| 20 | 46 | 21 |
+| 45 | 46 | 46 |
+| 46 | 46 | 46 |
+| 50 | 50 | 46 |
+
+[Lean characterizes both intervals of disagreement](v5/secured46/Secured.lean#L3-L25). Distinct events on the same day require finer time data.
+
+留置债权人路径要同时满足超过四十五日和垫款时已经知悉。买方路径取知悉时间与四十五日界点中较早者，再看垫款是否严格晚于它。在上述整数时点模型内，恰好第 45 或 46 日才知悉时，两个测试才会对每一个垫款日给出相同答案。
+
+
+### A filing the search could not have returned · 查询以后才登记的债权人
+
+In a nonconsumer transaction, [§9-611(c)(3)(B)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article9/Section9-611) looks ten days back from the notification date. Subsection (e) gives a separate compliance path using an earlier inquiry. Assume default before day zero, collateral other than consumer goods, no waiver or notice exception, and no separate claim notice. The search and the filing use the correct office, debtor and collateral.
+
+| Day · 日序 | Event · 事件 |
+| ---: | --- |
+| 0 | Request a search using a same-day snapshot · 查询当天档案 |
+| 2 | Receive the accurate result · 收到准确答复 |
+| 3 | A new creditor files and is indexed · 新债权人登记并编入索引 |
+| 10 | The later filing appears on the direct list · 直接名单已包括新债权人 |
+| 20 | The debtor and any secondary obligor are sent notice · 发出通知，确定基准日 |
+| 30 | Earliest proposed disposition · 计划最早处置日 |
+
+Assume business days 1–3, continuing perfection, a commercially reasonable inquiry and timely authenticated notices to all qualifying parties in the response. Using the ten-day sufficient interval in [§9-612(b)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article9/Section9-612), [Lean fixes the notification date at day 20 and the possible post-response entry dates at days 3–10](v5/filing45/Filing.lean#L206-L236). The endpoints are calendar bounds. They do not imply that the office opens every day.
+
+即使查询答复准确，后来登记的人也可能在十日前的直接名单内，却没有出现在答复里。法条另设查询合规路径，名单不同本身不能证明违反通知义务。若改为提议接受担保物抵债，[§9-621](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article9/Section9-621)用债务人同意日作为另一基准。
+
+### Thirty days and sixty days · 两个起算事件能否视为同一天？
+
+[Chapter 118E, §47](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVII/Chapter118E/Section47) ties thirty days to receipt of official notice of action taken. [130 CMR 610.015(B)(1)](https://www.mass.gov/doc/130-cmr-610000-masshealth-fair-hearing-rules/download) ties sixty days to receipt of written notice of intended action. [The first model](v5/masshealth45/MassHealth45.lean#L21-L28) assumes both notices coincide and both offices receive the appeal on the same day. With no deadline extension the tests differ on days 31–60. The [October 2023 agency memo](https://www.mass.gov/doc/eligibility-operations-memo-23-22-updated-fair-hearing-request-form-0/download#page=1) documents the administrative change to sixty days. That memo is an external cross-check, excluded from the register.
+
+州法说已采取行动的正式通知，规章说拟采取行动的书面通知。假定两个通知同日收到，且上诉申请同日送达两个机构，才得到第 31 至 60 日的这个比较区间。机构操作备忘录另有六十日说明。模型没有裁定规范冲突或个人申请是否及时。
+
+
+**What if the notices arrive on different days? · 如果两封通知分开收到**
+
+[The follow-up proof](v5/notices46/Notices.lean#L3-L35) keeps the two events separate. Assume both texts apply to one matter, no extension and simultaneous receipt of the written appeal by both offices after the two notices. Use day zero for receipt of the intended-action notice.
+
+| Day official notice of action taken arrives · 正式通知收到日 | Statutory test ends · 州法末日 | Regulatory test ends · 规章末日 |
+| ---: | ---: | ---: |
+| 0 | 30 | 60 |
+| 30 | 60 | 60 |
+| 40 | 70 | 60 |
+
+If the second notice arrives on day 40, an appeal received on day 61 passes only the statutory time test. The assumption about the notices can reverse the result. The model does not establish that separate notices actually issue in any particular proceeding.
+
+如果正式通知晚到四十天，第 61 日距它只有 21 天。这时反而只有州法的时限测试通过。按时限末日均开放、两处同日收件的假设，两个测试对所有不早于后通知的日期完全一致，当且仅当通知间隔恰好三十天。六项后续证明使用已登记原文，没有增加原文覆盖数。
+
+
+### How much must the sale bring in? · 售价多少才能追平保留房产时的剩余权益？
+
+[Chapter 60, §1](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIX/Chapter60/Section1) defines excess equity differently when the property is retained and when it is sold. Use an appraised value of $300,000 at judgment, a tax title account of $250,000 and $2,000 in appraisal costs for retention. Assume a sale involves another $10,000 in eligible accruals and $15,000 in total allowable costs, with no double counting.
+
+| Scenario · 情景 | Calculation · 算式 | Excess equity · 剩余权益 |
+| --- | --- | ---: |
+| Retained · 保留 | 300,000 − 250,000 − 2,000 | $48,000 |
+| Sold at appraisal · 按估值出售 | 300,000 − 250,000 − 10,000 − 15,000 | $25,000 |
+| Sold at break-even · 追平 | 323,000 − 250,000 − 10,000 − 15,000 | $48,000 |
+
+[Lean proves both directions of the $323,000 threshold](v5/tax44/TaxTitle.lean#L282-L296). Cost eligibility, actual valuation and the claimant's share remain outside the model.
+
+在表中的费用假设下，按估值出售会少留下 23,000 美元。售价至少达到 323,000 美元，出售时的剩余权益才能追平保留房产的结果。算式只比较非负余额，不判断实际估值、费用是否可扣或个人能领取的金额。
+
+### A certificate delivered in month 5 · 第五个月交券，第七个月补背书
+
+Suppose cash was ready on the designated date for payment against surrender. Count whole months from that date. Interpret the exception in [§8-105(c)(2)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article8/Section8-105) as giving notice of an adverse claim after six months. [§8-203(1)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article8/Section8-203) addresses a different question, notice of issue defects or defenses of the issuer, after one year.
+
+A buyer who already gave value receives a registered certificate in month 5. The buyer's name is absent from the register and the necessary indorsement arrives in month 7. Assume no other notice. Under [§8-304(d)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article8/Section8-304), delivery can complete the transfer against the transferor while protection against competing claims still awaits indorsement. [The model](v5/security44/Securities.lean#L187-L214) isolates the exact interval in which using the longer clock would change the result.
+
+一个时钟针对他人主张的权利，另一个针对发行瑕疵或发行人的抗辩。按上述解释，如果交券与补背书中较晚的一项落在第 7 至 12 个月，误用一年会高估买方获得保护的机会。模型未认定现实中存在相反请求。
 
 
 ### An appeal can be timely after its hearing deadline · 仍能申请，却已过听证期限
@@ -218,7 +405,7 @@ In an off-premises installment sale, assume the buyer receives an incomplete sig
 
 未登记的 12 组包括 8 个宪法标题、2 条注记、第 282 章的废止索引和 252 CMR 1.00 的序言。
 
-第 17 批开始逐项登记法源和定理。历史数字统一按章重算。与第 22 批相比，新增 929 个有证明的分组、2,580 个直接关联原文、4,113 个具名证明。登记了 4,503 个不同定理。整条语义验收仍为零。
+第 17 批开始逐项登记法源和定理。历史数字统一按章重算。与第 22 批相比，新增 929 个有证明的分组、3,830 个直接关联原文、5,500 个具名证明。登记了 5,890 个不同定理。整条语义验收仍为零。
 
 [按组核对](data/coverage.csv) · [逐命题证据](data/evidence.csv) · [本地复验](VERIFY.md)
 

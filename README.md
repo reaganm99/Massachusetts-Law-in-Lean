@@ -8,20 +8,30 @@ To our knowledge, this is the **first public Massachusetts-focused Lean project*
 
 ## What has been proved?
 
-**Snapshot of December 24, 2026 · Batch 43 · Lean 4.24.0**
+**Snapshot of December 24, 2026 · Batch 49 · Lean 4.24.0**
 
 | Source | Units with a proof | Coverage | Pending | Text records linked to proofs |
 |---|---:|---:|---:|---:|
 | Constitution | 223 / 233 | 95.71% | 10 | 223 / 233 |
-| General Laws | 614 / 615 | 99.84% | 1 | 1,976 / 24,620 |
-| Regulations | 1,487 / 1,488 | 99.93% | 1 | 1,842 / 18,133 |
-| **All three** | **2,324 / 2,336** | **99.49%** | **12** | **4,041 / 42,986** |
+| General Laws | 614 / 615 | 99.84% | 1 | 2,993 / 24,620 |
+| Regulations | 1,487 / 1,488 | 99.93% | 1 | 2,075 / 18,133 |
+| **All three** | **2,324 / 2,336** | **99.49%** | **12** | **5,291 / 42,986** |
 
 A unit is a statutory chapter, a regulatory chapter, or one constitutional entry in the snapshot. A unit counts once when at least one substantive proposition or worked example is linked to its text and checked in Lean. [Each of these 2,324 units](data/coverage.csv) has at least one theorem linked only to that unit. Other theorems connect multiple units.
 
-**9.40% of nonempty text records have a direct proof link.** Whole-provision semantic review is a separate milestone. No provision has yet passed that review. The inventory includes historical material, headings and notes. The project makes no claim that every current Massachusetts law has been collected or verified.
+**12.31% of nonempty text records have a direct proof link.** Whole-provision semantic review is a separate milestone. No provision has yet passed that review. The inventory includes historical material, headings and notes. The project makes no claim that every current Massachusetts law has been collected or verified.
 
 **Additional regulations.** A separate collection contains 675 files or extracts, including alternative editions and supporting materials. We linked 609 agency files to 874 additional checked propositions. [Browse these results](PROGRESS.md#additional-regulations). The chapter percentages and text links above use the original snapshot. The build total includes both collections.
+
+## What does Lean actually check?
+
+Consider a student who asks for an appeal on day 5 under [chapter 71, §37H½](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter71/Section37H1~2). The two paragraphs give the same time to request an appeal. One measures the hearing deadline from the request, the other from the expulsion.
+
+1. **Translate.** Write `r` for the request day and `h` for the hearing day. Assume the action takes effect on day zero and a hearing cannot precede its request. Both models require `r ≤ 5` and `r ≤ h`. The suspension paragraph gives `h ≤ r + 3`. The expulsion paragraph gives `h ≤ 3`.
+2. **Prove.** [Lean checks every integer request day](v5/school43/School43.lean#L5-L46). On days 4 and 5, and only those days, a timely request permits a schedule under the suspension paragraph but none under the literal expulsion model. The model also checks the five-day decision period.
+3. **Review.** Check the starting events, the order of events, and the separate grounds for each action against the source. A proof cannot decide what remedy follows, whether an alternative reading controls, or whether a real request is valid.
+
+The [progress report](PROGRESS.md) includes a case where changing the notice dates reverses a timing comparison.
 
 ## Does exactly 1.5% count?
 
@@ -138,8 +148,8 @@ Other examples include [the age of caregiver authorization witnesses](v5/accrual
 | [Inventory](data/inventory.csv) | 45,338 records | 42,986 have text. 2,352 are empty, including status entries. |
 | [Initial translation](v3/stats.json) | 42,100 records with candidates | The other nonempty records comprise 784 text-only and 102 quarantined records. |
 | [Generated Lean](v3/checked.csv) | 364 modules, 500,079 segments | 315,479 segments contain candidate rules. Generated tests use synthetic facts. |
-| [Topic proofs](PROGRESS.md) | 4,503 distinct registered theorems | 6,643 distinct source–theorem pairs, with assumptions and scope. |
-| [Technical verification](VERIFY.md) | 475 modules, 8,730 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
+| [Topic proofs](PROGRESS.md) | 5,890 distinct registered theorems | 9,733 distinct source–theorem pairs, with assumptions and scope. |
+| [Technical verification](VERIFY.md) | 501 modules, 10,117 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
 
 For a searchable offline view, download the repository, extract it and open [the HTML index](data/index.html). It contains the linked source texts and Lean declarations. Many explanatory notes are in Chinese. For a machine-readable breakdown see [the progress report](PROGRESS.md).
 
