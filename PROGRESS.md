@@ -1,4 +1,4 @@
-# Progress through batch 37
+# Progress through batch 40
 
 [English overview](README.md) · [中文说明](README.zh-CN.md)
 
@@ -29,10 +29,88 @@ The table counts only groups with a named proof in the corresponding register. T
 | 35 | 2,324 | 2,972 | 3,145 | 431 | 7,281 |
 | 36 | 2,324 | 2,972 | 3,145 | 441 | 7,367 |
 | 37 | 2,324 | 3,007 | 3,245 | 448 | 7,472 |
+| 38 | 2,324 | 3,098 | 3,395 | 455 | 7,622 |
+| 39 | 2,324 | 3,202 | 3,569 | 459 | 7,796 |
+| 40 | 2,324 | 3,393 | 3,782 | 463 | 8,009 |
 
 The first count of 2,331 units treated the ten articles of General Laws chapter 106 as separate chapters and collapsed 29 whole-chapter regulatory records into 15 titles. The [recount script](verify_snapshot.py) groups entries by their complete chapter path. Historical counts above use the corrected keys. [Registers by batch](history/) allow the calculation to be repeated.
 
-Relative to batch 22, the register now covers 929 additional groups and 1,546 additional source records. The topic library grew by 172 modules and 2,855 named proofs. 4,119 evidence rows represent 4,117 unique source–theorem pairs.
+Relative to batch 22, the register now covers 929 additional groups and 1,932 additional source records. The topic library grew by 187 modules and 3,392 named proofs. 5,139 evidence rows represent 5,137 unique source–theorem pairs.
+
+
+## What changed since batch 37? · 从第 37 批算起
+
+Through batch 40, the register links **386 more source records** to **537 additional registered theorems**. The topic library gained 537 named proofs in all. The number of groups reached stayed at 2,324. These additions examine more provisions within those groups.
+
+截至第 40 批，新增直接关联原文 **386 条**、固定库登记定理 **537 项**。专题库新增具名证明共 537 项。覆盖的分组仍为 2,324 个，本轮主要深入已覆盖章节中的其他条文。
+
+
+### Two missing endpoints in the early voting schedule · 提前投票的两个边界
+
+[Chapter 54, §25B(b)(3)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter54/Section25b) sets out separate bands for weekends and other days. Write *n* for the number of registered voters. The three non-weekend bands use *n* < 5,000, 5,000 < *n* < 40,000, and *n* > 40,000. [Lean proves both directions](v5/election40/Election40.lean#L5-L21). The only missing counts are **5,000 and 40,000**, and the adjacent weekend bands cover both. This result concerns the stated intervals. It leaves open which hours apply in practice.
+
+同一款中，非周末的三个人数区间恰好漏掉登记选民 5,000 人和 40,000 人。周末分档却明确包含两点。若只在周六开放六小时，按周末的时数条件，5,000 人时够，40,000 人时不够。这个证明不推导任何市镇可以免开。
+
+### A reference that only works in reverse · 为什么要反向查引文
+
+[Chapter 106, §4-406(g)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article4/Section4-406) points to §27 of chapter 167D. The [chapter index](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter167D) marks §§26–36 as repealed. [Section 7](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter167D/Section7) itself says §4-406 is subject to it. By comparison, [chapter 171, §31](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter171/Section31) for credit unions is linked both ways.
+
+A covered depositor requests 25 cancelled items in one calendar year and receives 25 legible two-sided copies, one for a fee. [The test](v5/bank40/Bank.lean#L3-L23) shows exactly when following only outgoing references overlooks the minimum free count. It makes no assumption that a court would replace a section number.
+
+第 106 章向前引用第 167D 章第 27 条，后者所在区间已标废止。反向查找会发现第 7 条明文约束前者。符合条件的存户本年首次索取 25 份副本，若全部交付却只给 24 份免费，单向查找会漏检。信用社的对应条文则来回都能查到。
+
+### Two clocks for one hearing · 听证排期
+
+For the medical dispute modeled here, [§10A](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter152/Section10A) sets a 28-day hearing deadline after receipt of an appeal. [§11A](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter152/Section11A) requires a week after the parties receive the medical report. [The scheduling proof](v5/workers40/Workers.lean#L181-L193) takes filing and departmental receipt as day zero and assumes no extensions. If the last party receives the report on day 21, day 28 works. Day 22 would push the earliest hearing to day 29.
+
+在上诉提交日与收件日相同、没有延期的模型中，全部当事人最迟在第 21 日收到医疗报告，两项期限才有交集。第 22 日收到时，哪怕选医及时，排期仍无解。这里检验的是具体进程下的可行性。
+
+### Three grandchildren · 同一份遗产的两种分法
+
+[The inheritance example](v5/probate40/Succession.lean#L98-L122) fixes an estate of 18 units, one living child and two deceased children who left one and two children respectively. The living child takes six in both models. Pooling the other twelve gives each grandchild four. Dividing them by family branch gives six, three and three.
+
+同一个家庭，两支分别有一名和两名孙辈。剩余十二份按代均分是 4、4、4，按支分是 6、3、3。模型证明，在这一族谱及可精确分配的正数金额下，独孙一支的份额会变大，另一支每人的份额会变小。
+
+
+### When a time sheet adds up · 总工时相等，工资就相等吗？
+
+Assume a nonexempt employee earns $18 per hour, starts each shift on a quarter hour and works four eight-hour shifts followed by a variable fifth shift each week. Compare [weekly overtime under chapter 151, §1A](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151/Section1A) with [the rounding rule on page 5](https://www.mass.gov/doc/454-cmr-27-minimum-wage/download#page=5). The rule requires full compensation. This example tests whether a check of total minutes alone can detect a problem.
+
+假设按周计加班，时薪 18 美元，前四班各八小时。最后一班从整刻开始，将下班时间按最近的十五分钟取整。下表中差额为取整后的工资减去按实际分钟计算的工资。
+
+| Week · 周次 | Actual minutes · 实际分钟 | Rounded minutes · 取整后分钟 | Pay difference · 工资差额 |
+|---|---:|---:|---:|
+| 1 | 2,393 | 2,400 | +$2.10 |
+| 2 | 2,407 | 2,400 | −$3.15 |
+| Total · 合计 | 4,800 | 4,800 | −$1.05 |
+
+[The two-week proof](v5/wages38/Wages.lean#L19-L55) finds the maximum difference for this schedule. [A four-week example](v5/wages38/Wages.lean#L215-L239) preserves total minutes, overtime minutes and gross pay, yet one week still comes up short. Neither calculation decides whether offsets between weeks are lawful.
+
+两周总工时都为 80 小时，第二周的七分钟加班却消失了。四周算例还表明，即使总工时、加班分钟和合计工资三项都对上，逐周工资仍可能不同。模型只比较账目，不判断能否跨周抵销。
+
+### Public record fees · 公共记录费用
+
+A requester can afford the fee and seeks records for personal use without a significant public benefit. [Chapter 66, §10(d)(v)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleX/Chapter66/Section10) joins the public-interest and noncommercial tests. [950 CMR 32.07(2)(k)](https://www.mass.gov/doc/950-cmr-32-public-records-access/download#page=8) lists them separately. [Lean identifies where the lists differ](v5/disclosure38/Disclosure38.lean#L5-L29). The officer retains discretion.
+
+若申请人付得起费用，只为私人非商业用途，也不能证明显著公益，按规章分列条件可满足一项，按法条合取条件则不满足。差别在于列举理由，不能据此推出必须减费。
+
+### Used cars · 二手车维修
+
+[201 CMR 11.16(4), pages 10–11](https://www.mass.gov/doc/201-cmr-11-new-and-used-motor-vehicle-arbitration/download#page=10) refers to §11.18 on manufacturer warranties. The parts records appear in §11.17. [The conditional comparison](v5/auto38/Warranty38.lean#L5-L24) retains the [statutory ordering requirements](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter90/Section7N1~4). One qualifying day can change a count of eleven business days to ten. The model leaves the meaning of the cross-reference open.
+
+车辆停用十一个工作日，缺件凭证足以支持其中一天停算，但故障不涉及厂家保修。若对这种情形仍额外要求满足厂家保修条款，就会多计一天，改变是否超过十日的判断。未认定条号有误或经销商必须回购。
+
+### When two damages rules cannot both apply · 两项赔偿限制能否同时满足？
+
+For a business claim under [chapter 93A, §11](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter93A/Section11), suppose the court finds a knowing violation and the damages base is $100. The multiplier gives $200 to $300. Now suppose the plaintiff rejected a written offer of single damages made with the answer, and the court finds the offer reasonable. The cap gives at most $100. [Lean checks both readings](v5/consumer39/Consumer.lean#L77-L98). Applying both constraints unconditionally fails for every positive base. Giving the cap priority restores a possible amount for every base. The proof tests the translation. It does not determine an actual award.
+
+以企业交易为例，损害基数为 100 美元。明知违法的倍数条款给出 200 至 300 美元。若被告随答辩提出单倍书面和解、原告拒绝且法院认定和解合理，另有单倍上限。将两项条件都写成无例外的硬约束，任何正数基数都无解。让单倍上限优先，每个基数就都有可行金额。这个例子展示了翻译时漏掉例外顺序会怎样造成矛盾。
+
+### A delayed copy · 补齐条款的日期
+
+In an off-premises installment sale, assume the buyer receives an incomplete signed copy on business day 1 and the seller supplies the missing term on day 5. A notice on day 6 falls outside three business days from initial delivery but within three from correction. Compare [chapter 255D, §9](https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleIV/Chapter255D/Section9) and [§14](https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleIV/Chapter255D/Section14). If only the corrected document counts as complete, this particular discrepancy disappears.
+
+[算例](v5/consumer39/Consumer.lean#L3-L24)将签约日记为第零日。[一般证明](v5/consumer39/Consumer.lean#L227-L236)说明，在第五个工作日结束之后，若要找到一个通知日，既超过初交付后三日，又落在补正后三日之内，条款补齐日须晚于初交付且至少为第三个工作日。这里专门测试误把缺项文本视作已完整交付会带来的影响。
 
 ## Remaining work
 
@@ -52,7 +130,7 @@ Relative to batch 22, the register now covers 929 additional groups and 1,546 ad
 
 未登记的 12 组包括 8 个宪法标题、2 条注记、第 282 章的废止索引和 252 CMR 1.00 的序言。
 
-第 17 批开始逐项登记法源和定理。历史数字统一按章重算。与第 22 批相比，新增 929 个有证明的分组、1,546 个直接关联原文、2,855 个具名证明。登记了 3,245 个不同定理。整条语义验收仍为零。
+第 17 批开始逐项登记法源和定理。历史数字统一按章重算。与第 22 批相比，新增 929 个有证明的分组、1,932 个直接关联原文、3,392 个具名证明。登记了 3,782 个不同定理。整条语义验收仍为零。
 
 [按组核对](data/coverage.csv) · [逐命题证据](data/evidence.csv) · [本地复验](VERIFY.md)
 
