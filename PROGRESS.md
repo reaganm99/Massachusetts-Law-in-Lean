@@ -1,4 +1,4 @@
-# Progress through batch 40
+# Progress through batch 43
 
 [English overview](README.md) · [中文说明](README.zh-CN.md)
 
@@ -32,17 +32,105 @@ The table counts only groups with a named proof in the corresponding register. T
 | 38 | 2,324 | 3,098 | 3,395 | 455 | 7,622 |
 | 39 | 2,324 | 3,202 | 3,569 | 459 | 7,796 |
 | 40 | 2,324 | 3,393 | 3,782 | 463 | 8,009 |
+| 41 | 2,324 | 3,622 | 4,029 | 467 | 8,256 |
+| 42 | 2,324 | 3,869 | 4,278 | 471 | 8,505 |
+| 43 | 2,324 | 4,041 | 4,503 | 475 | 8,730 |
 
 The first count of 2,331 units treated the ten articles of General Laws chapter 106 as separate chapters and collapsed 29 whole-chapter regulatory records into 15 titles. The [recount script](verify_snapshot.py) groups entries by their complete chapter path. Historical counts above use the corrected keys. [Registers by batch](history/) allow the calculation to be repeated.
 
-Relative to batch 22, the register now covers 929 additional groups and 1,932 additional source records. The topic library grew by 187 modules and 3,392 named proofs. 5,139 evidence rows represent 5,137 unique source–theorem pairs.
+Relative to batch 22, the register now covers 929 additional groups and 2,580 additional source records. The topic library grew by 199 modules and 4,113 named proofs. 6,645 evidence rows represent 6,643 unique source–theorem pairs.
 
 
 ## What changed since batch 37? · 从第 37 批算起
 
-Through batch 40, the register links **386 more source records** to **537 additional registered theorems**. The topic library gained 537 named proofs in all. The number of groups reached stayed at 2,324. These additions examine more provisions within those groups.
+Through batch 43, the register links **1,034 more source records** to **1,258 additional registered theorems**. The topic library gained 1,258 named proofs in all. The number of groups reached stayed at 2,324. These additions examine more provisions within those groups.
 
-截至第 40 批，新增直接关联原文 **386 条**、固定库登记定理 **537 项**。专题库新增具名证明共 537 项。覆盖的分组仍为 2,324 个，本轮主要深入已覆盖章节中的其他条文。
+截至第 43 批，新增直接关联原文 **1,034 条**、固定库登记定理 **1,258 项**。专题库新增具名证明共 1,258 项。覆盖的分组仍为 2,324 个，本轮主要深入已覆盖章节中的其他条文。
+
+
+### How many new proofs draw on multiple texts? · 新证明用了几条原文？
+
+Compare [the current evidence register](data/evidence.csv) with [batch 37](https://github.com/reaganm99/Massachusetts-Law-in-Lean/blob/731a8ef2727a31b1f97bdff3cad58a3cfc731860/data/evidence.csv). Exclude theorem names already in the older file. Count each remaining name once, even if it appears on several rows.
+
+| Evidence attached to a new theorem · 新定理关联范围 | Theorems · 定理数 |
+| --- | ---: |
+| One distinct source ID · 一条原文 | 341 |
+| Two or more distinct IDs · 至少两条原文 | 917 |
+| Of those, more than one chapter key · 其中跨分组 | 229 |
+| Of those, both General Laws and CMR · 其中同时涉及州法与州规章 | 201 |
+
+The last two rows are nested subsets. Among the 1,034 newly linked records, 528 appear under more than one distinct theorem. These counts describe citations. They establish neither a legal conflict nor the completeness of any translation.
+
+按定理名去重，分组按证据表的 chapter 字段统计。后两行逐级包含，不能相加。新关联原文中有 528 条分别出现在多个定理下。条文可以提供定义、例外或对照条件，引用多条原文不代表发现冲突，也不意味着整条已验收。
+
+
+### An appeal can be timely after its hearing deadline · 仍能申请，却已过听证期限
+
+[Chapter 71, §37H½](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter71/Section37H1~2) uses two starting points. In paragraph (1), the suspension appeal hearing runs from the **request**. In paragraph (2), the expulsion appeal hearing runs from the **expulsion**. Each paragraph allows a written request through day 5 after the action takes effect.
+
+Take the action and its effective date as day zero. Count calendar days. Allow a hearing on the request date, never earlier. The decision follows within five days of the hearing. Assume each paragraph's distinct factual conditions separately.
+
+| Day of written request · 申请日 | Suspension hearing · 停学听证 | Expulsion hearing · 开除听证 |
+| --- | --- | --- |
+| 3 | Days 3–6 | Day 3 |
+| 4 | Days 4–7 | No feasible day |
+| 5 | Days 5–8 | No feasible day |
+
+[Lean proves the difference is exactly days 4 and 5](v5/school43/School43.lean#L5-L46). If a hearing must wait until at least the day after the request, the last feasible expulsion request moves back to day 2. This extra waiting day tests sensitivity. The model does not resolve how a school or court would handle a timely appeal.
+
+同一条的两款都给五个日历日申请，但三天的听证期限起点不同。假定处分作出当日生效，听证可以与申请同日，且不得早于申请。第 5 日申请、第 8 日听证、第 13 日决定，符合停学款的时间条件。按开除款字面，听证最迟第 3 日，第 4、5 日申请都无法排期。该结论只针对列明的假设，不判断上诉无效，也没有把原文改成从申请起算。
+
+### Reporting an unauthorized transfer · 迟报后失去什么？
+
+Assume an accepted order was neither authorized nor effective against the customer, payment was collected and the bank gave a sufficiently specific notice on day zero. The customer first reports and objects on day 91. If the delay breaches the ordinary-care duty, [§4A-204](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article4A/Section4A-204) removes interest. The one-year objection period under [§4A-505](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article4A/Section4A-505) has yet to run. [The formal comparison](v5/transfer43/Transfer.lean#L3-L23) distinguishes preserving an objection from establishing a right to repayment.
+
+同一份合格通知触发两个期限。若合理报告期取 90 日，一周年落在第 365 日，则第 91 日到第 365 日共有 275 个整日，可能因迟报失去利息而仍能提出退还本金的异议。合理报告期更短，或周年落在第 366 日，区间还会增加。
+
+
+### Which ages fall in the gap? · 售报年龄与徽章
+
+For street sales of newspapers, suppose the written policy, training, parental permission and other non-age conditions of [chapter 149, §69](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter149/Section69) are met. If [§70](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter149/Section70) also requires a badge below age 16 and [§71](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter149/Section71) requires verification of age 12 or above before issuance, [Lean isolates ages 9 through 11](v5/labor42/Labor.lean#L6-L28). A ten-year-old passes the newspaper age test alone. Applying all three tests leaves no possible badge status at that age. Whether the badge rules apply in this situation remains open.
+
+假定书面政策、培训、家长许可等条件已满足。十岁可以通过售报专款的年龄筛查。若还须领章，发章前又须核实已满十二岁，则有章、无章都无法满足这组条件。证明给出完整分歧区间，没有裁定专款是否排除领章要求。
+
+### Could a warehouse schedule a sale on day 45? · 第 45 日能否排期拍卖？
+
+Compare [chapter 106, §7-206(a)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article7/Section7-206) and [§7-210(b)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article7/Section7-210) for ordinary nonmerchant storage without a fixed term. Assume effective notice on day zero, a 30-day removal period, no emergency, ten days to pay from receipt of sale notice, two ads seven days apart, and sale at least fifteen days after the first ad. Assume all other conditions hold. [Lean compares the schedules](v5/title42/Title.lean#L255-L287). With concurrent notices and early advertising, ads on days 29 and 36 allow a day 45 sale in the model. Waiting until day 31 to advertise moves the earliest sale to day 46.
+
+只改变两套程序能否并行的假设。同步通知且可提前刊登，最早第 31 日出售。同步通知但第 31 日才可首刊，最早第 46 日出售。若移出期届满后才在第 30 日稍晚送达拍卖通知，最早第 56 日出售。定理只核对这些假设下的日期约束。
+
+
+### A dollar in a third quarter · 第三个季度多一美元
+
+[Chapter 151A, §1(w)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151A/Section1) changes the wage formula when reported wages extend into a third quarter. With wages in only two quarters, divide the higher quarter by 13. With wages in three, divide the sum of the two highest by 26. This distinction also appears in the [state guide](https://www.mass.gov/info-details/how-unemployment-insurance-benefits-are-determined).
+
+| Wages over four quarters · 四季工资 | Weekly average · 周均工资 | Weekly benefit · 每周给付 | Annual limit · 年度限额 |
+|---|---:|---:|---:|
+| $13,000 / $6,500 / $0 / $0 | $1,000 | $500 | $7,020 |
+| $13,000 / $6,500 / $1 / $0 | $750 | $375 | $7,020 |
+
+[Lean checks both rows](v5/jobless41/Jobless.lean#L4-L29) under [§29](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151A/Section29) and [§30](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151A/Section30). Assume a statewide weekly average of $1,000, a qualifying wage minimum no greater than $19,500, the ordinary 30-week multiplier, total unemployment, no supplements and all remaining eligibility requirements met.
+
+两季有工资时，取最高季除以 13。第三季哪怕只有一美元计入，公式也改为前两高季之和除以 26。两例的每周给付相差 125 美元，但年度限额都由基期工资的 36% 决定，向下取整后相同。州均工资为设定值，这个算例没有核定任何个人待遇。
+
+### One form and two dates · 表格和证书用哪一天？
+
+[Chapter 156D, §13.22(b)(2)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter156D/Section13.22) allows a certificate deadline no earlier than the form deadline. [Section 13.23(a)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter156D/Section13.23) refers to the subclause setting the form deadline. Suppose the notice goes out on the effective date. It gives day 40 for the form and day 45 for the certificate. The form arrives on day 40 and the certificate on day 41. [Lean identifies the full interval of disagreement](v5/shares41/Shares.lean#L3-L29). Which reading controls remains a legal question.
+
+假设公司行动生效当日发出通知，表格第 40 日到期，股票证书第 45 日交存到期。表格按时收到，证书第 41 日才交。若两项都用表格期限，证书已迟。若按通知分别列期，则仍及时。两个读法出现分歧的充要条件是表格及时、证书晚于表格期限且不晚于证书期限。
+
+### A missing paragraph · 找不到的第（5）项
+
+The version of [801 CMR 1 on file, PDF page 17](https://www.mass.gov/doc/801-cmr-1-standard-adjudicatory-rules/download#page=17) refers to 1.04(5) in 1.03(6)(a)1.b.iv. In this copy the top-level numbering in 1.04 ends at (4). [The check in Lean](v5/agency41/Agency41.lean#L303-L304) tests membership in the transcribed list. It cannot verify the transcription or supply a replacement citation.
+
+本版的单方通信条款援引 1.04(5)，逐行核对同版 1.04 只能找到四项。原文校读和编号集合上的证明分别完成，未猜测起草者想指向哪一项。
+
+### Earlier recording can leave a gap · 提前登记为何可能断档
+
+For the ordinary long-term restriction modeled under [chapter 184, §27(b)(2)](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleI/Chapter184/Section27), assume a term exceeding 50 years and a second notice in year 35. The interval since a first notice in year 10 is 25 years. If the first notice came in year 25, that interval is 10 years. [The comparison](v5/deeds41/Conveyance.lean#L539-L552) holds the hearing in year 50 and assumes no other notices.
+
+取 1961 年末之后设立、存续超过五十年的限制。第二次通知登记都在第 35 年，审理都在第 50 年。第一次登记在第 10 年的情形跨过二十年界线，第一次在第 25 年的情形则两段都未跨过。模型只比较登记时距，未决定是否可获救济。
+
 
 
 ### Two missing endpoints in the early voting schedule · 提前投票的两个边界
@@ -130,7 +218,7 @@ In an off-premises installment sale, assume the buyer receives an incomplete sig
 
 未登记的 12 组包括 8 个宪法标题、2 条注记、第 282 章的废止索引和 252 CMR 1.00 的序言。
 
-第 17 批开始逐项登记法源和定理。历史数字统一按章重算。与第 22 批相比，新增 929 个有证明的分组、1,932 个直接关联原文、3,392 个具名证明。登记了 3,782 个不同定理。整条语义验收仍为零。
+第 17 批开始逐项登记法源和定理。历史数字统一按章重算。与第 22 批相比，新增 929 个有证明的分组、2,580 个直接关联原文、4,113 个具名证明。登记了 4,503 个不同定理。整条语义验收仍为零。
 
 [按组核对](data/coverage.csv) · [逐命题证据](data/evidence.csv) · [本地复验](VERIFY.md)
 
