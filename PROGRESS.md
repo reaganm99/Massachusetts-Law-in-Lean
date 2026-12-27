@@ -1,4 +1,4 @@
-# Progress through batch 50
+# Progress through batch 51
 
 [English overview](README.md) · [中文说明](README.zh-CN.md)
 
@@ -42,17 +42,18 @@ The table counts only groups with a named proof in the corresponding register. T
 | 48 | 2,324 | 5,130 | 5,714 | 497 | 9,941 |
 | 49 | 2,324 | 5,291 | 5,890 | 501 | 10,117 |
 | 50 | 2,324 | 5,452 | 6,121 | 505 | 10,348 |
+| 51 | 2,324 | 6,477 | 7,270 | 517 | 11,497 |
 
 The first count of 2,331 units treated the ten articles of General Laws chapter 106 as separate chapters and collapsed 29 whole-chapter regulatory records into 15 titles. The [recount script](verify_snapshot.py) groups entries by their complete chapter path. Historical counts above use the corrected keys. [Registers by batch](history/) allow the calculation to be repeated.
 
-Relative to batch 22, the register now covers 929 additional groups and 3,991 additional source records. The topic library grew by 229 modules and 5,731 named proofs. 10,189 evidence rows represent 10,187 unique source–theorem pairs.
+Relative to batch 22, the register now covers 929 additional groups and 5,016 additional source records. The topic library grew by 241 modules and 6,880 named proofs. 12,768 evidence rows represent 12,766 unique source–theorem pairs.
 
 
 ## What changed since batch 37? · 从第 37 批算起
 
-Through batch 50, the register links **2,445 more source records** to **2,876 additional registered theorems**. The topic library gained 2,876 named proofs in all. The number of groups reached stayed at 2,324. These additions examine more provisions within those groups.
+Through batch 51, the register links **3,470 more source records** to **4,025 additional registered theorems**. The topic library gained 4,025 named proofs in all. The number of groups reached stayed at 2,324. These additions examine more provisions within those groups.
 
-截至第 50 批，新增直接关联原文 **2,445 条**、固定库登记定理 **2,876 项**。专题库新增具名证明共 2,876 项。覆盖的分组仍为 2,324 个，本轮主要深入已覆盖章节中的其他条文。
+截至第 51 批，新增直接关联原文 **3,470 条**、固定库登记定理 **4,025 项**。专题库新增具名证明共 4,025 项。覆盖的分组仍为 2,324 个，本轮主要深入已覆盖章节中的其他条文。
 
 
 ### How many new proofs draw on multiple texts? · 新证明用了几条原文？
@@ -61,21 +62,21 @@ Compare [the current evidence register](data/evidence.csv) with [batch 37](https
 
 | Evidence attached to a new theorem · 新定理关联范围 | Theorems · 定理数 |
 | --- | ---: |
-| One distinct source ID · 一条原文 | 682 |
-| Two or more distinct IDs · 至少两条原文 | 2,194 |
-| Of those, more than one chapter key · 其中跨分组 | 434 |
-| Of those, both General Laws and CMR · 其中同时涉及州法与州规章 | 359 |
+| One distinct source ID · 一条原文 | 945 |
+| Two or more distinct IDs · 至少两条原文 | 3,080 |
+| Of those, more than one chapter key · 其中跨分组 | 789 |
+| Of those, both General Laws and CMR · 其中同时涉及州法与州规章 | 583 |
 
-The last two rows are nested subsets. Among the 2,445 newly linked records, 1,342 appear under more than one distinct theorem. These counts describe citations. They establish neither a legal conflict nor the completeness of any translation.
+The last two rows are nested subsets. Among the 3,470 newly linked records, 1,902 appear under more than one distinct theorem. These counts describe citations. They establish neither a legal conflict nor the completeness of any translation.
 
-按定理名去重，分组按证据表的 chapter 字段统计。后两行逐级包含，不能相加。新关联原文中有 1,342 条分别出现在多个定理下。条文可以提供定义、例外或对照条件，引用多条原文不代表发现冲突，也不意味着整条已验收。
+按定理名去重，分组按证据表的 chapter 字段统计。后两行逐级包含，不能相加。新关联原文中有 1,902 条分别出现在多个定理下。条文可以提供定义、例外或对照条件，引用多条原文不代表发现冲突，也不意味着整条已验收。
 
 
 ### What the solver count means · 求解器次数如何解读
 
-In development, Z3 4.13.4 replayed 3,023 queries across batches 38–50. It found 441 satisfiable and 2,582 unsatisfiable. Removing trailing model metadata and comparing the remaining SMT text gives 2,954 distinct inputs. Different statutes sometimes yield the same constraints. Different inputs can also express equivalent propositions. The public release includes the Lean proofs and source references. These replay figures come from separate local checks whose scripts and logs are outside the release.
+In development, Z3 4.13.4 replayed 4,236 queries across batches 38–51. It found 728 satisfiable and 3,508 unsatisfiable. Removing trailing model metadata and comparing the remaining SMT text gives 4,156 distinct inputs. Different statutes sometimes yield the same constraints. Different inputs can also express equivalent propositions. The public release includes the Lean proofs and source references. These replay figures come from separate local checks whose scripts and logs are outside the release.
 
-第 38 至 50 批的本地 Z3 重放共 3,023 次，去除末尾模型元数据后有 2,954 种不同的输入文本。不同法律条件可能对应同一算式，不同写法也可能等价。可满足有时用来构造例子，不可满足有时用来排除反例，两者均不能直接计为法律冲突数。公开包可复验 Lean 证明，未收录本地求解脚本和日志。
+第 38 至 51 批的本地 Z3 重放共 4,236 次，去除末尾模型元数据后有 4,156 种不同的输入文本。不同法律条件可能对应同一算式，不同写法也可能等价。可满足有时用来构造例子，不可满足有时用来排除反例，两者均不能直接计为法律冲突数。公开包可复验 Lean 证明，未收录本地求解脚本和日志。
 
 
 ### What happens on day eight? · 第八天接受调房是否及时？
@@ -427,7 +428,7 @@ In an off-premises installment sale, assume the buyer receives an incomplete sig
 
 未登记的 12 组包括 8 个宪法标题、2 条注记、第 282 章的废止索引和 252 CMR 1.00 的序言。
 
-第 17 批开始逐项登记法源和定理。历史数字统一按章重算。与第 22 批相比，新增 929 个有证明的分组、3,991 个直接关联原文、5,731 个具名证明。登记了 6,121 个不同定理。整条语义验收仍为零。
+第 17 批开始逐项登记法源和定理。历史数字统一按章重算。与第 22 批相比，新增 929 个有证明的分组、5,016 个直接关联原文、6,880 个具名证明。登记了 7,270 个不同定理。整条语义验收仍为零。
 
 [按组核对](data/coverage.csv) · [逐命题证据](data/evidence.csv) · [本地复验](VERIFY.md)
 
