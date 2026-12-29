@@ -8,18 +8,18 @@ To our knowledge, this is the **first public Massachusetts-focused Lean project*
 
 ## What has been proved?
 
-**Snapshot of December 30, 2026 · Batch 58 · Lean 4.24.0**
+**Snapshot of December 30, 2026 · Batch 59 · Lean 4.24.0**
 
 | Source | Units with a proof | Coverage | Pending | Text records linked to proofs |
 |---|---:|---:|---:|---:|
 | Constitution | 223 / 233 | 95.71% | 10 | 223 / 233 |
-| General Laws | 614 / 615 | 99.84% | 1 | 10,220 / 24,620 |
-| Regulations | 1,487 / 1,488 | 99.93% | 1 | 8,008 / 18,133 |
-| **All three** | **2,324 / 2,336** | **99.49%** | **12** | **18,451 / 42,986** |
+| General Laws | 614 / 615 | 99.84% | 1 | 12,695 / 24,620 |
+| Regulations | 1,487 / 1,488 | 99.93% | 1 | 8,059 / 18,133 |
+| **All three** | **2,324 / 2,336** | **99.49%** | **12** | **20,977 / 42,986** |
 
 A unit is a statutory chapter, a regulatory chapter, or one constitutional entry in the snapshot. A unit counts once when at least one substantive proposition or worked example is linked to its text and checked in Lean. [Each of these 2,324 units](data/coverage.csv) has at least one theorem linked only to that unit. Other theorems connect multiple units.
 
-**42.92% of nonempty text records have a direct proof link.** Whole-provision semantic review is a separate milestone. No provision has yet passed that review. The inventory includes historical material, headings and notes. The project makes no claim that every current Massachusetts law has been collected or verified.
+**48.80% of nonempty text records have a direct proof link.** Whole-provision semantic review is a separate milestone. No provision has yet passed that review. The inventory includes historical material, headings and notes. The project makes no claim that every current Massachusetts law has been collected or verified.
 
 **Additional regulations.** A separate collection contains 675 files or extracts, including alternative editions and supporting materials. We linked 609 agency files to 874 additional checked propositions. [Browse these results](PROGRESS.md#additional-regulations). The chapter percentages and text links above use the original snapshot. The build total includes both collections.
 
@@ -148,8 +148,8 @@ Other examples include [the age of caregiver authorization witnesses](v5/accrual
 | [Inventory](data/inventory.csv) | 45,338 records | 42,986 have text. 2,352 are empty, including status entries. |
 | [Initial translation](v3/stats.json) | 42,100 records with candidates | The other nonempty records comprise 784 text-only and 102 quarantined records. |
 | [Generated Lean](v3/checked.csv) | 364 modules, 500,079 segments | 315,479 segments contain candidate rules. Generated tests use synthetic facts. |
-| [Topic proofs](PROGRESS.md) | 13,463 distinct registered theorems | 28,247 distinct source–theorem pairs, with assumptions and scope. |
-| [Technical verification](VERIFY.md) | 557 modules, 17,690 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
+| [Topic proofs](PROGRESS.md) | 14,985 distinct registered theorems | 31,442 distinct source–theorem pairs, with assumptions and scope. |
+| [Technical verification](VERIFY.md) | 563 modules, 19,212 named proofs | Includes auxiliary results. Each module has been checked locally and on DGX Spark. |
 
 For a searchable offline view, download the repository, extract it and open [the HTML index](data/index.html). It contains source links, SHA-256 digests and Lean declarations. To include the full texts locally, run `python3 -B v5/browse_topics.py` in the extracted repository. Many explanatory notes are in Chinese. For a machine-readable breakdown see [the progress report](PROGRESS.md).
 
